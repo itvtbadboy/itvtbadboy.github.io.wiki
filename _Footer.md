@@ -19,7 +19,7 @@
 <tr>
 <td>họ tên: dương thành khương</td>
 <td>website <a href="https://duongthanhkhuong.github.io/" target="_blank" title="thương mại trực tuyến brvt">khương itvtbadboy</a></td>
-<td>google <a href="https://hangouts.google.com/call/hqgbfrzomzcgjnfm6mupnqmq3ae" target="_blank" title="thương mại trực tuyến brvt">hangout</a></td>
+<td>google <a href="https://mail.google.com/chat/u/0/#chat/space/AAAABU_-LLA" target="_blank" title="thương mại trực tuyến brvt">hangout</a></td>
 </tr>
 <tr>
 <td>điện thoại: +84 869 202 254</td>
