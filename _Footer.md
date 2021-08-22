@@ -1,4 +1,6 @@
-<h2>thương mại trực tuyến brvt</h2>
+<div vocab="https://schema.org/" typeof="Restaurant">
+
+<h2 property="name">thương mại trực tuyến brvt</h2>
 
 <p>&#10031; Quản lý thương mại: khương itvtbadboy</p>
 
@@ -9,6 +11,8 @@
 <li>An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website</li>
 <li>Điện tử: chuẩn đoán lỗi linh kiện, liên kết lắp camera, định vị, điện năng lượng</li>
 </ul>
+
+</div>
 
 <table>
 <tr>
