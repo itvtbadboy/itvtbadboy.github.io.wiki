@@ -1,6 +1,6 @@
 ## thương mại trực tuyến brvt
 
-> &#10031; Quản lý thương mại: khương itvtbadboy<br>
+> &#10031; Quản lý thương mại: [khương itvtbadboy](https://duongthanhkhuong.github.io/)<br>
 > &#10031; Nghiệp vụ: seo, an ninh mạng, điện tử
 
 - Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
