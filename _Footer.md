@@ -1,12 +1,11 @@
 ## thương mại trực tuyến brvt
 
-&#10031; Quản lý thương mại: khương itvtbadboy
+> &#10031; Quản lý thương mại: khương itvtbadboy<br>
+> &#10031; Nghiệp vụ: seo, an ninh mạng, điện tử
 
-&#10031; Nghiệp vụ: seo, an ninh mạng, điện tử
-
-* Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
-* An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website
-* Điện tử: chuẩn đoán lỗi linh kiện, liên kết lắp camera, định vị, điện năng lượng
+- Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
+- An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website
+- Điện tử: chuẩn đoán lỗi linh kiện, liên kết lắp camera, định vị, điện năng lượng
 
 <table>
 <tr>
