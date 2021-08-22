@@ -1,5 +1,3 @@
-<slot>
-
 <h2>thương mại trực tuyến brvt</h2>
 
 &#10031; Quản lý thương mại: khương itvtbadboy
@@ -32,5 +30,3 @@
 <td>facebook <a href="https://m.me/khuongitvtbadboy" target="_blank" title="thương mại trực tuyến brvt">chat</a></td>
 </tr>
 </table>
-
-</slot>
