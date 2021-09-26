@@ -74,4 +74,29 @@
 <p>&#10031; Cdn backend 13 đô hỗ trợ liên kết mediawiki:common.css, đây là khu vực cấu hình mở rộng cho khương itvtbadboy bổ sung giao diện css mà media wiki không có, cú pháp tạo trang rất đơn giản nhưng nhớ đầu dòng luôn luôn viết hoa, đổi tên trang dùng tính năng move trong menu phụ page tools.</p>
 <p>&#10031; Cdn backend 13 đô cơ bản đã hoàn tất, khương itvtbadboy nhắc nhở người dùng đừng có quên mở robots ra chặn tất cả công cụ thăm dò lên khu vực nhạy cảm (phpmyadmin - localsettings - special:userlogin - server-status).</p>
 </div>
+
+<div property="step" typeof="HowToStep">
+<h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<table>
+<tr>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td><p>Cdn backend 13 đô ngoài cms top 1 hippo thì không còn nền tảng nào có thể thay thế mạng lưới tri thức bách khoa media wiki, bước này hoàn tất thì ma trận cdn backend phải liên kết được với các tài nguyên hỗ trợ seo, hủy quyền tạo tài khoản của người dùng và luôn trong trạng thái seo friendly.</p></td>
+</tr>
+</table>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Cdn backend 13 đô dày hay mỏng đều phụ thuộc thời gian và kỹ năng viết bài của khương itvtbadboy nhưng trước hết cần dựng lên ma trận tri thức media wiki.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Cdn backend 13 đô sau khi nâng cấp php7 sẽ bị lỗi phân quyền root trên phpmyadmin, khương itvtbadboy chạy lại lệnh phân quyền để tạo tài khoản quản lý media wiki.</span></p>
+<p>&#10031; Cấp quyền root ==>echo "UPDATE mysql.user SET plugin = 'mysql_native_password' WHERE user = 'root' AND plugin = 'unix_socket'; FLUSH PRIVILEGES;" | mysql -u root -p</p>
+<p>&#10031; Cdn backend 13 đô sau khi thiết lập phân quyền root khương itvtbadboy truy cập phpmyadmin tạo csdl định dạng utf8_unicode_ci với tài khoản quản lý trực thuộc localhost, cuối cùng giải nén wiki.zip và truy cập liên kết tiến hành cài đặt.</p>
+<blockquote>
+	&#10031; Ngôn ngữ hệ thống media wiki giữ mặc định, chỉ đổi nếu cần thiết.<br>
+	&#10031; Cài cdn backend 13 đô media wiki cần xác minh tài khoản root.<br>
+	&#10031; Khung cơ sở dữ liệu database settings giữ mặc định innodb.<br>
+	&#10031; Nhập thông tin tài khoản quản lý đã tạo trong phpmyadmin.<br>
+	&#10031; Tùy chỉnh mở rộng nhớ skin sử dụng timeless, còn lại sửa sau.<br>
+	&#10031; Hoàn tất cần upload localsettings lên folder media wiki và lưu lại.
+</blockquote>
+<p>&#10031; Cdn backend 13 đô khương itvtbadboy dùng media wiki phiên bản 1.31, cấu hình phiên bản này không thể đem qua phiên bản cao hơn nên khương itvtbadboy sẽ hỗ trợ kỹ thuật cấu hình thực tế khi cần thiết.</p>
+<p>&#10031; Cdn backend 13 đô hỗ trợ liên kết mediawiki:common.css, đây là khu vực cấu hình mở rộng cho khương itvtbadboy bổ sung giao diện css mà media wiki không có, cú pháp tạo trang rất đơn giản nhưng nhớ đầu dòng luôn luôn viết hoa, đổi tên trang dùng tính năng move trong menu phụ page tools.</p>
+<p>&#10031; Cdn backend 13 đô cơ bản đã hoàn tất, khương itvtbadboy nhắc nhở người dùng đừng có quên mở robots ra chặn tất cả công cụ thăm dò lên khu vực nhạy cảm (phpmyadmin - localsettings - special:userlogin - server-status).</p>
+</div>
 </div>
