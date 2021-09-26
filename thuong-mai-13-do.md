@@ -93,8 +93,8 @@
 <h2 property="name">tiềm năng 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
 <table>
 <tr>
-	<td style="width: 30%;"><img property="image" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" height="128px" alt="thuong mai 13 do"/></td>
-	<td><p>Tiềm năng thương mại 13 đô là hệ thống web server apache2 chạy trên linux debian 9 (nhanh nhẹ không ứng dụng, bảo mật 2 lớp let's encrypt và dnssec, chuẩn seo website bootstrap media wiki - di động amp mobile).</p><ul><li>Mạng ảo cdn backend</li><li>Khởi tạo <span property="dateCreated">2021-09-16</span></li><li>Quản lý <span property="director" typeof="Person"><span property="name">itvtbadboy</span></span></li></ul></td>
+	<td style="width: 30%;"><img property="image" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="thuong mai 13 do"/></td>
+	<td><p>Tiềm năng 13 đô nhanh nhẹ không ứng dụng, bảo mật 2 lớp let's encrypt và dnssec, chuẩn seo bootstrap media wiki, di động amp mobile.</p><ul><li>Mạng ảo cdn backend</li><li>Khởi tạo <span property="dateCreated">2021-09-16</span></li><li>Quản lý <span property="director" typeof="Person"><span property="name">itvtbadboy</span></span></li></ul></td>
 </tr>
 </table>
 <div property="review" typeof="Review">
