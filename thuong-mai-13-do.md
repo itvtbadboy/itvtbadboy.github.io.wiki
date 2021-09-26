@@ -9,7 +9,7 @@
 </table>
 
 <div property="step" typeof="HowToStep">
-<h2 id="dammay13do" property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
 <blockquote>
 	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-am-thuc-nha-hang.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> tối ưu nhà hàng.<br>
