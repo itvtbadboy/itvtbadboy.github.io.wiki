@@ -79,8 +79,8 @@
 <h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
-	<td><p>Cdn backend 13 đô ngoài cms top 1 hippo thì không còn nền tảng nào có thể thay thế mạng lưới tri thức bách khoa media wiki, bước này hoàn tất thì ma trận cdn backend phải liên kết được với các tài nguyên hỗ trợ seo, hủy quyền tạo tài khoản của người dùng và luôn trong trạng thái seo friendly.</p></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td><p>Bảo mật 13 đô là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Cdn backend 13 đô dày hay mỏng đều phụ thuộc thời gian và kỹ năng viết bài của khương itvtbadboy nhưng trước hết cần dựng lên ma trận tri thức media wiki.</span></p>
