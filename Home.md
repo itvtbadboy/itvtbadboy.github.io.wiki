@@ -4,7 +4,7 @@
 <p property="alumni"><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="khương itvtbadboy">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="khương itvtbadboy"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <p><span property="slogan">Thương mại không bảo mật</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="telephone">0869 202 254</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="email">itvtbadboy@gmail</span></p>
 <p property="contactPoint" typeof="ContactPoint">Hỗ trợ: <span property="telephone">0869 202 254</span> (<span property="contactType">Technical Support</span> / <span property="contactOption">TollFree</span> / <span property="availableLanguage">Vietnamese</span> / <span property="areaServed">VN</span>)</p>
-<p property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn hữu huân</span>, <span property="addressLocality">Bà rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</p>
+<p property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn Hữu Huân</span>, <span property="addressLocality">Bà Rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</p>
 <p property="aggregateRating" typeof="AggregateRating">Tiềm năng đột phá thương mại toàn cầu: <span property="ratingValue">5</span> / <span property="ratingCount">5</span></p>
 <blockquote>
 	&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
@@ -22,6 +22,11 @@
 <h2 property="name">hiệu ứng mobile&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://duongthanhkhuong.github.io/seo/hieu-ung-seo.html" target="_blank" title="khương itvtbadboy"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Hiệu ứng mobile khương itvtbadboy phát triển tag manager json tối ưu mọi thiết bị nền tảng đột phá ma trận cdn backend.</span></p>
 <ul><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-am-thuc.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> nhà hàng</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-tin-tuc.html" target="_blank" title="khương itvtbadboy">tin tức</a> đại lý</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-huong-dan.html" target="_blank" title="khương itvtbadboy">hướng dẫn</a> điện máy</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-danh-muc.html" target="_blank" title="khương itvtbadboy">danh mục</a> siêu thị</li></ul>
+</div>
+<div property="mainEntity" typeof="Question">
+<h2 property="name">tiềm năng seo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<p property="acceptedAnswer" typeof="Answer"><span property="text">Tiềm năng seo khương itvtbadboy xây dựng ma trận tri thức thương hiệu media wiki, di động amp mobile làm đòn gánh cân bằng mạng xã hội.</span></p>
+<ul><li>Giải pháp <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-seo-anh-pinterest.html" target="_blank" title="khương itvtbadboy">seo ảnh</a> toàn cầu pinterest</li><li>Lưu ảnh seo <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank" title="khương itvtbadboy">hosting 55GB</a> mediafire</li><li>Máy chủ ảo đột phá thương mại <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-thuong-mai-13-do.html" target="_blank" title="khương itvtbadboy">13 đô</a></li><li>Đột phá 3 manh ghép thương hiệu <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank" title="khương itvtbadboy">business</a></li></ul>
 </div>
 </div>
 </div>
