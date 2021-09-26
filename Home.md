@@ -1,9 +1,7 @@
 <div vocab="https://schema.org/" typeof="Organization">
-
 <img property="logo" src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px"/>
 <h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io" target="_blank">duongthanhkhuong.github.io</a></h1>
 <p property="alumni"><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="khương itvtbadboy">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="khương itvtbadboy"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
-
 <p><span property="slogan">Thương mại không bảo mật</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="telephone">0869 202 254</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="email">itvtbadboy@gmail</span></p>
 <p property="contactPoint" typeof="ContactPoint">Hỗ trợ: <span property="telephone">0869 202 254</span> (<span property="contactType">Technical Support</span> / <span property="contactOption">TollFree</span> / <span property="availableLanguage">Vietnamese</span> / <span property="areaServed">VN</span>)</p>
 <p property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn hữu huân</span>, <span property="addressLocality">Bà rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</p>
@@ -14,4 +12,7 @@
 	&#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
 </blockquote>
 
+<div property="archivedAt" typeof="FAQPage">
+## website bootstrap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![khuongitvtbadboy](https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg)](https://duongthanhkhuong.github.io/product/san-pham-thuong-mai.html)
+</div>
 </div>
