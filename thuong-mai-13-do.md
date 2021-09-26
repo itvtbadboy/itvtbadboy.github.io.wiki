@@ -41,7 +41,7 @@
 <h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
 </tr>
 </table>
@@ -50,4 +50,16 @@
 <p>&#10031; Web server 13 đô yêu cầu bước này có 2 vấn đề, let's encrypt khóa cổng 80 http, khương itvtbadboy chỉ có thể truy cập thông qua cổng 443 https với liên kết đầy đủ định dạng www (không có www thì dù là https cũng bị let's encrypt chặn lại).</p>
 </div>
 
+<div property="step" typeof="HowToStep">
+<h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<table>
+<tr>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
+</tr>
+</table>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Web server 13 đô khương itvtbadboy quản lý bằng lamp (apache2, php7, mariadb), media wiki đóng vai trò mạng tri thức ma trận cdn backend, di động amp mobile làm đòn gánh cân bằng xếp hạng từ khóa, tất cả doanh nghiệp phải tự tay làm, khương itvtbadboy chỉ vạch sẵn ra con đường đi hoàn hảo.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Web server 13 đô let's encrypt khương itvtbadboy cấu hình chống công kích cross-site xss, chặn công nghệ cũ http chuyển hướng về https, tại menu instance templates của cloud ce kiểm tra tường lửa phải bật https, không bật xóa hết làm lại, cuối cùng chuyển hướng 2 cổng 80 và 443 hỗ trợ let's encrypt.</span></p>
+<p>&#10031; Web server 13 đô yêu cầu bước này có 2 vấn đề, let's encrypt khóa cổng 80 http, khương itvtbadboy chỉ có thể truy cập thông qua cổng 443 https với liên kết đầy đủ định dạng www (không có www thì dù là https cũng bị let's encrypt chặn lại).</p>
+</div>
 </div>
