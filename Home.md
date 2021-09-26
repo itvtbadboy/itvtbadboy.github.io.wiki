@@ -18,5 +18,10 @@
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
 <ul><li>Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-am-thuc-nha-hang.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> tối ưu nhà hàng</li><li>Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-du-lich-sieu-thi.html" target="_blank" title="khương itvtbadboy">du lịch</a> tối ưu siêu thị</li><li>Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ung-dung-dien-may.html" target="_blank" title="khương itvtbadboy">ứng dụng</a> tối ưu điện máy</li><li>Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ban-le-dai-ly.html" target="_blank" title="khương itvtbadboy">bán lẻ</a> tối ưu đại lý</li></ul>
 </div>
+<div property="mainEntity" typeof="Question">
+<h2 property="name">hiệu ứng mobile&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://duongthanhkhuong.github.io/seo/hieu-ung-seo.html" target="_blank" title="khương itvtbadboy"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
+<p property="acceptedAnswer" typeof="Answer"><span property="text">Hiệu ứng mobile khương itvtbadboy phát triển tag manager json tối ưu mọi thiết bị nền tảng đột phá ma trận cdn backend.</span></p>
+<ul><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-am-thuc.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> nhà hàng</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-tin-tuc.html" target="_blank" title="khương itvtbadboy">tin tức</a> đại lý</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-huong-dan.html" target="_blank" title="khương itvtbadboy">hướng dẫn</a> điện máy</li><li>Đột phá ma trận <a href="https://duongthanhkhuong.github.io/seo/cau-truc-du-lieu-danh-muc.html" target="_blank" title="khương itvtbadboy">danh mục</a> siêu thị</li></ul>
+</div>
 </div>
 </div>
