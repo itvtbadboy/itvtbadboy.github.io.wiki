@@ -14,7 +14,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
-	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí.</p></td>
+	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này yêu cầu nền tảng và tên miền đám mây 13 đô thông suốt.</p></td>
 </tr>
 </table>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
