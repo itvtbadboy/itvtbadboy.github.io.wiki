@@ -16,6 +16,7 @@
 <div property="mainEntity" typeof="Question">
 <h2 property="name">website bootstrap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://duongthanhkhuong.github.io/product/san-pham-thuong-mai.html" target="_blank" title="khương itvtbadboy"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
+<ul><li>Website bootstrap ẩm thực tối ưu nhà hàng</li><li>Website bootstrap du lịch tối ưu siêu thị</li><li>Website bootstrap ứng dụng tối ưu điện máy</li><li>Website bootstrap bán lẻ tối ưu đại lý</li></ul>
 </div>
 </div>
 </div>
