@@ -41,7 +41,7 @@
 </div>
 
 <div property="citation" typeof="Movie">
-<h2 property="name">tri thức bách khoa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Main_Page" target="_blank" title="khương itvtbadboy"><img src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" width="64px" height="64px"></a></h2>
+<h2 property="name">tri thức bách khoa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Main_Page" target="_blank" title="khương itvtbadboy"><img src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" width="32px" height="32px"></a></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Tri thức bách khoa wiki khương itvtbadboy điều phối mạng nội dung ảo cdn backend vận hành trên nền tảng đám mây cloud ce, máy chủ linux debian 9, web server apache2, bảo mật let&#039;s encrypt 2048bit và parrot security.</span></p>
 </div>
 </div>
