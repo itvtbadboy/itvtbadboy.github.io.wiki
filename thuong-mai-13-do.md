@@ -5,7 +5,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/d504/vz9xdsjls04lonu6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></td>
-	<td><p property="description">Thương mại 13 đô mang tư duy khương itvtbadboy, là bước đi chủ lực xây dựng hệ thống thương mại brvt quyết định thành bại trong giai đoạn khởi nghiệp.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply">thương mại</span>, <span property="supply" typeof="HowToSupply">13 đô</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">đám mây</span></span>, <span property="tool" typeof="HowToTool"><span property="name">web server</span></span>, <span property="tool" typeof="HowToTool"><span property="name">cloud ce</span></span>, <span property="tool" typeof="HowToTool"><span property="name">parrot sec</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
+	<td><p property="description">Thương mại 13 đô mang tư duy khương itvtbadboy, là bước đi chủ lực xây dựng hệ thống thương mại brvt quyết định thành bại trong giai đoạn khởi nghiệp.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply"><span property="name">thương mại</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">13 đô</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">đám mây</span></span>, <span property="tool" typeof="HowToTool"><span property="name">web server</span></span>, <span property="tool" typeof="HowToTool"><span property="name">cloud ce</span></span>, <span property="tool" typeof="HowToTool"><span property="name">parrot sec</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
 </tr>
 </table>
 
@@ -17,13 +17,20 @@
 	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này yêu cầu nền tảng và tên miền đám mây 13 đô thông suốt.</p></td>
 </tr>
 </table>
-<p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Đám mây 13 đô khương itvtbadboy sử dụng cloud ce (computer engine) cấu hình f1-micro thấp nhất google hỗ trợ cho tài khoản miễn phí không có g suite (google workspace), tạo ra lợi nhuận cao nhất từ khởi đầu rẻ nhất là trọng tâm bài viết, trọng tâm nền tảng thương mại.</span></p>
 <blockquote>
-	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-am-thuc-nha-hang.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> tối ưu nhà hàng.<br>
-	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-du-lich-sieu-thi.html" target="_blank" title="khương itvtbadboy">du lịch</a> tối ưu siêu thị.<br>
-	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ung-dung-dien-may.html" target="_blank" title="khương itvtbadboy">ứng dụng</a> tối ưu điện máy.<br>
-	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ban-le-dai-ly.html" target="_blank" title="khương itvtbadboy">bán lẻ</a> tối ưu đại lý.
+	&#10031; Chip cpu intel(R) xeon(R) @2.30GHz.<br>
+	&#10031; Model 63, 1 vCore, 46080K cache L3.<br>
+	&#10031; Dimm ram 614MB synchronous 64bit.<br>
+	&#10031; Ổ cứng cơ bản 30GB (persistent disk).<br>
+	&#10031; Hệ điều hành linux server debian 9.<br>
+	&#10031; Khu vực (zone) us-east1 gần nhất.<br>
+	&#10031; Cân bằng tải load balancing https.<br>
+	&#10031; Ma trận cdn backend & frontend.<br>
+	&#10031; Tường lửa http & https (3 cổng).<br>
+	&#10031; Chứng chỉ ssh bảo mật cao 2048bit.
 </blockquote>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Đám mây 13 đô doanh nghiệp tùy ý thay đổi, miễn sao từ lúc xây dựng đến khi thu về lợi nhuận đầu tiên mà khuyến mãi $300 credits của google vẫn còn nguyên thì mới hiểu ý nghĩa bài viết, đối với khương itvtbadboy nó mãi mãi ở đó vì giá trị 13 đô là duy nhất.</span></p>
 </div>
 
 </div>
