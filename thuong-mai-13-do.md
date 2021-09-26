@@ -13,7 +13,7 @@
 <h2 property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này hoàn tất thì nền tảng và tên miền đám mây 13 đô phải thông suốt.</p></td>
 </tr>
 </table>
@@ -41,7 +41,7 @@
 <h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa media wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
 </tr>
 </table>
@@ -54,7 +54,7 @@
 <h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p>Cdn backend 13 đô ngoài cms top 1 hippo thì không còn nền tảng nào có thể thay thế mạng lưới tri thức bách khoa media wiki, bước này hoàn tất thì ma trận cdn backend phải liên kết được với các tài nguyên hỗ trợ seo, hủy quyền tạo tài khoản của người dùng và luôn trong trạng thái seo friendly.</p></td>
 </tr>
 </table>
@@ -79,7 +79,7 @@
 <h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p>Bảo mật 13 đô là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
 </tr>
 </table>
@@ -87,5 +87,20 @@
 <p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Bảo mật 13 đô cơ bản cần nhớ 2 câu lệnh kiểm tra tiềm năng với nmap, giá trị vuln kiểm tra tất cả lỗi trên tên miền www, giá trị dos kiểm tra lỗi tràn bộ đệm trên hệ thống web server, giá trị -d là tính năng debug tự khắc phục 1 số lỗi của phiên bản.</span></p>
 <p>&#10031; Bảo mật 13 đô khương itvtbadboy xây dựng tuy vẫn còn http trong hệ thống nhưng trên thực tế giải thuật này không truy cập được, doanh nghiệp chọn hệ thống như thương mại 13 đô nên xem lại --script từ diễn đàn và các website hỗ trợ nmap.</p>
 <p>&#10031; Bảo mật 13 đô cơ bản nmap đã đưa vấn đề ra trước mắt, đây chỉ mới là khởi đầu, chuyên viên giám sát phải tìm ra và khắc phục nó trong thời gian sớm nhất, khương itvtbadboy gợi ý 1 số ứng dụng thuộc mã nguồn parrot security hoặc kali linux giúp tìm ra câu trả lời (nikto, arachni, sqlmap).</p>
+</div>
+
+<div property="video" typeof="VideoObject">
+<h2 property="name">tiềm năng video 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
+<table>
+<tr><td style="width: 30%;"><img property="image" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" height="128px" alt="thuong mai 13 do"/></td><td><ul><li>Mạng ảo cdn backend</li><li>Khởi tạo <span property="dateCreated">2021-09-16</span></li><li>Quản lý <span property="director" typeof="Person"><span property="name">itvtbadboy</span></span></li></ul></td></tr>
+</table>
+<div property="review" typeof="Review">
+<p property="reviewRating" typeof="Rating">Chấm điểm tiềm năng điều phối từ khóa liên kết đòn gánh di động amp mobile: <span property="ratingValue">5</span>.</p>
+<p property="author" typeof="Person">&#10031; Tri thức bách khoa wiki vận hành từ mã nguồn mở media wiki và chính sách nội dung creative commons zero do <span property="name">khương itvtbadboy</span> phát triển thành ma trận <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_thuong_mai_13_do#cdn_backend_13_.C4.91.C3.B4" target="_blank" title="thương mại 13 đô">cdn backend</a> điều phối mạng nội dung dự án thương mại brvt.</p>
+<p property="reviewBody">&#10031; Tri thức bách khoa wiki mang <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_hosting_55gb_mediafire#ti.E1.BB.81m_n.C4.83ng_bucket" target="_blank" title="thương mại 13 đô">tiềm năng</a> không giới hạn nếu khương itvtbadboy triển khai từ nền tảng <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_thuong_mai_13_do#.C4.91.C3.A1m_m.C3.A2y_13_.C4.91.C3.B4" target="_blank" title="thương mại 13 đô">đám mây</a> google cloud ce, xây dựng máy chủ linux debian 9 quản lý phân quyền thứ cấp <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_thuong_mai_13_do#web_server_13_.C4.91.C3.B4" target="_blank" title="thương mại 13 đô">web server</a> apache2, chống ddos mitm bằng let's encrypt và giám sát an ninh mạng qua parrot security.</p>
+<p>&#10031; Tri thức bách khoa wiki có thể đơn giản hóa cho người dùng khi khương itvtbadboy chọn triển khai với 1 hosting miễn phí infinity, tuy mất nhiều thế mạnh (cân bằng tải load balancing, <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_thuong_mai_13_do#b.E1.BA.A3o_m.E1.BA.ADt_13_.C4.91.C3.B4" target="_blank" title="thương mại 13 đô">bảo mật</a>, tốc độ x2) nhưng vẫn dư sức khiến doanh nghiệp vừa và nhỏ hài lòng.</p>
+<p>&#10031; Tri thức bách khoa wiki trong thực tế được khương itvtbadboy trang bị thêm đòn gánh di động <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_seo_anh_pinterest#seo_.E1.BA.A3nh_amp_mobile" target="_blank" title="thương mại 13 đô">amp mobile</a> (2 phiên bản) chuẩn seo google làm nhiệm vụ cân bằng thư viện từ khóa giữa liên kết ma trận và mạng xã hội.</p>
+<p>&#10031; Tri thức bách khoa wiki sở hữu <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_ban_do_business#b.E1.BA.A3n_.C4.91.E1.BB.93_ch.E1.BB.A7_l.E1.BB.B1c" target="_blank" title="thương mại 13 đô">bản đồ</a> đối tác thương mại brvt 5-in-1 business map hỗ trợ tìm kiếm đa dạng sản phẩm, ngành nghề dịch vụ chính xác tuyệt đối ... và top hiệu ứng cấu trúc dữ liệu khương itvtbadboy viết bằng json tạo sự nổi bật luôn luôn thu hút người dùng.</p>
+</div>
 </div>
 </div>
