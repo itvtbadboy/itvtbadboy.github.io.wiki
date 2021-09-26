@@ -39,4 +39,8 @@
 <ul><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-tre.html" target="_blank" title="khương itvtbadboy">Nhạc trẻ</a> xin một lần được yêu, tiếng sáo phiêu bồng, sai lầm vẫn là anh ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa.html" target="_blank" title="khương itvtbadboy">Nhạc hoa</a> 7 viên kim cương, cuộc chơi vô nghĩa, đao kiếm như mộng ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-quoc-te.html" target="_blank" title="khương itvtbadboy">Nhạc quốc tế</a> circle in the sand, walking in the sun, you will find your way ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa-tau.html" target="_blank" title="khương itvtbadboy">Nhạc hòa tấu</a> còn lại nhớ thương, lỗi lầm đã qua, một nhành mai ...</li></ul>
 </div>
 </div>
+
+<div property="citation" typeof="Movie">
+<h2 property="name">tri thức bách khoa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="//khuongitvtbadboy.great-site.net/wiki/index.php/Main_Page" target="_blank" title="khương itvtbadboy"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
+</div>
 </div>
