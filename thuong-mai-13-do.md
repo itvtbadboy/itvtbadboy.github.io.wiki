@@ -83,20 +83,9 @@
 	<td><p>Bảo mật 13 đô là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
 </tr>
 </table>
-<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Cdn backend 13 đô dày hay mỏng đều phụ thuộc thời gian và kỹ năng viết bài của khương itvtbadboy nhưng trước hết cần dựng lên ma trận tri thức media wiki.</span></p>
-<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Cdn backend 13 đô sau khi nâng cấp php7 sẽ bị lỗi phân quyền root trên phpmyadmin, khương itvtbadboy chạy lại lệnh phân quyền để tạo tài khoản quản lý media wiki.</span></p>
-<p>&#10031; Cấp quyền root ==>echo "UPDATE mysql.user SET plugin = 'mysql_native_password' WHERE user = 'root' AND plugin = 'unix_socket'; FLUSH PRIVILEGES;" | mysql -u root -p</p>
-<p>&#10031; Cdn backend 13 đô sau khi thiết lập phân quyền root khương itvtbadboy truy cập phpmyadmin tạo csdl định dạng utf8_unicode_ci với tài khoản quản lý trực thuộc localhost, cuối cùng giải nén wiki.zip và truy cập liên kết tiến hành cài đặt.</p>
-<blockquote>
-	&#10031; Ngôn ngữ hệ thống media wiki giữ mặc định, chỉ đổi nếu cần thiết.<br>
-	&#10031; Cài cdn backend 13 đô media wiki cần xác minh tài khoản root.<br>
-	&#10031; Khung cơ sở dữ liệu database settings giữ mặc định innodb.<br>
-	&#10031; Nhập thông tin tài khoản quản lý đã tạo trong phpmyadmin.<br>
-	&#10031; Tùy chỉnh mở rộng nhớ skin sử dụng timeless, còn lại sửa sau.<br>
-	&#10031; Hoàn tất cần upload localsettings lên folder media wiki và lưu lại.
-</blockquote>
-<p>&#10031; Cdn backend 13 đô khương itvtbadboy dùng media wiki phiên bản 1.31, cấu hình phiên bản này không thể đem qua phiên bản cao hơn nên khương itvtbadboy sẽ hỗ trợ kỹ thuật cấu hình thực tế khi cần thiết.</p>
-<p>&#10031; Cdn backend 13 đô hỗ trợ liên kết mediawiki:common.css, đây là khu vực cấu hình mở rộng cho khương itvtbadboy bổ sung giao diện css mà media wiki không có, cú pháp tạo trang rất đơn giản nhưng nhớ đầu dòng luôn luôn viết hoa, đổi tên trang dùng tính năng move trong menu phụ page tools.</p>
-<p>&#10031; Cdn backend 13 đô cơ bản đã hoàn tất, khương itvtbadboy nhắc nhở người dùng đừng có quên mở robots ra chặn tất cả công cụ thăm dò lên khu vực nhạy cảm (phpmyadmin - localsettings - special:userlogin - server-status).</p>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Bảo mật 13 đô là kỹ năng cần thiết trong giai đoạn giám sát an ninh mạng web server, khương itvtbadboy chỉ có kiến thức cơ bản, các diễn đàn quốc tế về an ninh mạng linux (nmap, kali, parrot) sẽ giúp doanh nghiệp đi tiếp đoạn đường sau cùng.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Bảo mật 13 đô cơ bản cần nhớ 2 câu lệnh kiểm tra tiềm năng với nmap, giá trị vuln kiểm tra tất cả lỗi trên tên miền www, giá trị dos kiểm tra lỗi tràn bộ đệm trên hệ thống web server, giá trị -d là tính năng debug tự khắc phục 1 số lỗi của phiên bản.</span></p>
+<p>&#10031; Bảo mật 13 đô khương itvtbadboy xây dựng tuy vẫn còn http trong hệ thống nhưng trên thực tế giải thuật này không truy cập được, doanh nghiệp chọn hệ thống như thương mại 13 đô nên xem lại --script từ diễn đàn và các website hỗ trợ nmap.</p>
+<p>&#10031; Bảo mật 13 đô cơ bản nmap đã đưa vấn đề ra trước mắt, đây chỉ mới là khởi đầu, chuyên viên giám sát phải tìm ra và khắc phục nó trong thời gian sớm nhất, khương itvtbadboy gợi ý 1 số ứng dụng thuộc mã nguồn parrot security hoặc kali linux giúp tìm ra câu trả lời (nikto, arachni, sqlmap).</p>
 </div>
 </div>
