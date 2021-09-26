@@ -42,7 +42,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
-	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
+	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa media wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Web server 13 đô khương itvtbadboy quản lý bằng lamp (apache2, php7, mariadb), media wiki đóng vai trò mạng tri thức ma trận cdn backend, di động amp mobile làm đòn gánh cân bằng xếp hạng từ khóa, tất cả doanh nghiệp phải tự tay làm, khương itvtbadboy chỉ vạch sẵn ra con đường đi hoàn hảo.</span></p>
@@ -54,12 +54,24 @@
 <h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
-	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td><p>Cdn backend 13 đô ngoài cms top 1 hippo thì không còn nền tảng nào có thể thay thế tri thức bách khoa media wiki mở rộng mạng lưới từ khóa toàn cầu, bước này hoàn tất thì ma trận cdn backend phải liên kết được với các tài nguyên hỗ trợ seo, hủy quyền tạo tài khoản của người dùng và luôn trong trạng thái seo friendly.</p></td>
 </tr>
 </table>
-<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Web server 13 đô khương itvtbadboy quản lý bằng lamp (apache2, php7, mariadb), media wiki đóng vai trò mạng tri thức ma trận cdn backend, di động amp mobile làm đòn gánh cân bằng xếp hạng từ khóa, tất cả doanh nghiệp phải tự tay làm, khương itvtbadboy chỉ vạch sẵn ra con đường đi hoàn hảo.</span></p>
-<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Web server 13 đô let's encrypt khương itvtbadboy cấu hình chống công kích cross-site xss, chặn công nghệ cũ http chuyển hướng về https, tại menu instance templates của cloud ce kiểm tra tường lửa phải bật https, không bật xóa hết làm lại, cuối cùng chuyển hướng 2 cổng 80 và 443 hỗ trợ let's encrypt.</span></p>
-<p>&#10031; Web server 13 đô yêu cầu bước này có 2 vấn đề, let's encrypt khóa cổng 80 http, khương itvtbadboy chỉ có thể truy cập thông qua cổng 443 https với liên kết đầy đủ định dạng www (không có www thì dù là https cũng bị let's encrypt chặn lại).</p>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Cdn backend 13 đô dày hay mỏng đều phụ thuộc thời gian và kỹ năng viết bài của khương itvtbadboy nhưng trước hết cần dựng lên ma trận tri thức media wiki.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Cdn backend 13 đô sau khi nâng cấp php7 sẽ bị lỗi phân quyền root trên phpmyadmin, khương itvtbadboy chạy lại lệnh phân quyền để tạo tài khoản quản lý media wiki.</span></p>
+<p>&#10031; Cấp quyền root ==>echo "UPDATE mysql.user SET plugin = 'mysql_native_password' WHERE user = 'root' AND plugin = 'unix_socket'; FLUSH PRIVILEGES;" | mysql -u root -p</p>
+<p>&#10031; Cdn backend 13 đô sau khi thiết lập phân quyền root khương itvtbadboy truy cập phpmyadmin tạo csdl định dạng utf8_unicode_ci với tài khoản quản lý trực thuộc localhost, cuối cùng giải nén wiki.zip và truy cập liên kết tiến hành cài đặt.</p>
+<blockquote>
+	&#10031; Ngôn ngữ hệ thống media wiki giữ mặc định, chỉ đổi nếu cần thiết.<br>
+	&#10031; Cài cdn backend 13 đô media wiki cần xác minh tài khoản root.<br>
+	&#10031; Khung cơ sở dữ liệu database settings giữ mặc định innodb.<br>
+	&#10031; Nhập thông tin tài khoản quản lý đã tạo trong phpmyadmin.<br>
+	&#10031; Tùy chỉnh mở rộng nhớ skin sử dụng timeless, còn lại sửa sau.<br>
+	&#10031; Hoàn tất cần upload localsettings lên folder media wiki và lưu lại.
+</blockquote>
+<p>&#10031; Cdn backend 13 đô khương itvtbadboy dùng media wiki phiên bản 1.31, cấu hình phiên bản này không thể đem qua phiên bản cao hơn nên khương itvtbadboy sẽ hỗ trợ kỹ thuật cấu hình thực tế khi cần thiết.</p>
+<p>&#10031; Cdn backend 13 đô hỗ trợ liên kết mediawiki:common.css, đây là khu vực cấu hình mở rộng cho khương itvtbadboy bổ sung giao diện css mà media wiki không có, cú pháp tạo trang rất đơn giản nhưng nhớ đầu dòng luôn luôn viết hoa, đổi tên trang dùng tính năng move trong menu phụ page tools.</p>
+<p>&#10031; Cdn backend 13 đô cơ bản đã hoàn tất, khương itvtbadboy nhắc nhở người dùng đừng có quên mở robots ra chặn tất cả công cụ thăm dò lên khu vực nhạy cảm (phpmyadmin - localsettings - special:userlogin - server-status).</p>
 </div>
 </div>
