@@ -36,17 +36,34 @@
 <div property="mainEntity" typeof="Question">
 <h2 property="name">tiềm năng seo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Tiềm năng seo khương itvtbadboy xây dựng ma trận tri thức thương hiệu media wiki, di động amp mobile làm đòn gánh cân bằng mạng xã hội.</span></p>
-<ul><li>Giải pháp <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-seo-anh-pinterest.html" target="_blank" title="khương itvtbadboy">seo ảnh</a> toàn cầu pinterest</li><li>Lưu ảnh seo <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank" title="khương itvtbadboy">hosting 55GB</a> mediafire</li><li>Máy chủ ảo đột phá thương mại <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-thuong-mai-13-do.html" target="_blank" title="khương itvtbadboy">13 đô</a></li><li>Đột phá 3 manh ghép thương hiệu <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank" title="khương itvtbadboy">business</a></li></ul>
+<blockquote>
+	&#10031; Giải pháp <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-seo-anh-pinterest.html" target="_blank" title="khương itvtbadboy">seo ảnh</a> toàn cầu pinterest.<br>
+	&#10031; Lưu ảnh seo <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank" title="khương itvtbadboy">hosting 55GB</a> mediafire.<br>
+	&#10031; Máy chủ ảo đột phá thương mại <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-thuong-mai-13-do.html" target="_blank" title="khương itvtbadboy">13 đô</a>.<br>
+	&#10031; Đột phá 3 manh ghép thương hiệu <a href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank" title="khương itvtbadboy">business</a>.
+</blockquote>
 </div>
 <div property="mainEntity" typeof="Question">
 <h2 property="name">top seo tiềm năng&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://duongthanhkhuong.github.io/amp/tiem-nang-thuong-mai.amp.html" target="_blank" title="khương itvtbadboy"><img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></a></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Top seo tiềm năng thương mại khương itvtbadboy đột phá mọi nền tảng (media wiki - bootstrap - mobile), mọi giới hạn ma trận cdn backend.</span></p>
-<ul><li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="khương itvtbadboy">Pinterest</a> tối ưu tiềm năng quảng cáo hình ảnh thương hiệu toàn cầu</li><li><a href="https://www.facebook.com/watch/khuongbadboy/" target="_blank" title="khương itvtbadboy">Facebook</a> xây dựng tiềm năng bán hàng trực tuyến video market place</li><li><a href="https://www.youtube.com/channel/UCWxlQXKvU104ylco8XFcoJg" target="_blank" title="khương itvtbadboy">Youtube</a> sở hữu kênh chat độc quyền hỗ trợ tiềm năng top 1 video</li><li><a href="https://twitter.com/i/events/1145163551859855360" target="_blank" title="khương itvtbadboy">Twitter</a> xây dựng kênh di động chuyên dụng khai thác tiềm năng amp</li><li><a href="https://khuongitvtbadboy.tumblr.com/" target="_blank" title="khương itvtbadboy">Tumblr</a> thiết kế web tiềm năng di động amp mobile đột phá hiệu ứng tự do</li><li><a href="https://www.instagram.com/khuongitvtbadboy8383/?hl=en" target="_blank" title="khương itvtbadboy">Instagram</a> liên kết facebook quảng bá tiềm năng thương trường quốc tế</li></ul>
+<blockquote>
+	&#10031; <a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="khương itvtbadboy">Pinterest</a> tối ưu tiềm năng quảng cáo hình ảnh thương hiệu toàn cầu.<br>
+	&#10031; <a href="https://www.facebook.com/watch/khuongbadboy/" target="_blank" title="khương itvtbadboy">Facebook</a> xây dựng tiềm năng bán hàng trực tuyến video market place.<br>
+	&#10031; <a href="https://www.youtube.com/channel/UCWxlQXKvU104ylco8XFcoJg" target="_blank" title="khương itvtbadboy">Youtube</a> sở hữu kênh chat độc quyền hỗ trợ tiềm năng top 1 video.<br>
+	&#10031; <a href="https://twitter.com/i/events/1145163551859855360" target="_blank" title="khương itvtbadboy">Twitter</a> xây dựng kênh di động chuyên dụng khai thác tiềm năng amp.<br>
+	&#10031; <a href="https://khuongitvtbadboy.tumblr.com/" target="_blank" title="khương itvtbadboy">Tumblr</a> thiết kế web tiềm năng di động amp mobile đột phá hiệu ứng tự do.<br>
+	&#10031; <a href="https://www.instagram.com/khuongitvtbadboy8383/?hl=en" target="_blank" title="khương itvtbadboy">Instagram</a> liên kết facebook quảng bá tiềm năng thương trường quốc tế.
+</blockquote>
 </div>
 <div property="mainEntity" typeof="Question">
 <h2 property="name">nhạc chọn lọc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <p property="acceptedAnswer" typeof="Answer"><span property="text">Nhạc trẻ (vpop) - nhạc hoa (cpop) - nhạc quốc tế (pop) - nhạc hòa tấu (guzheng) chất lượng 128kps khương itvtbadboy chọn lọc.</span></p>
-<ul><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-tre.html" target="_blank" title="khương itvtbadboy">Nhạc trẻ</a> xin một lần được yêu, tiếng sáo phiêu bồng, sai lầm vẫn là anh ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa.html" target="_blank" title="khương itvtbadboy">Nhạc hoa</a> 7 viên kim cương, cuộc chơi vô nghĩa, đao kiếm như mộng ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-quoc-te.html" target="_blank" title="khương itvtbadboy">Nhạc quốc tế</a> circle in the sand, walking in the sun, you will find your way ...</li><li><a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa-tau.html" target="_blank" title="khương itvtbadboy">Nhạc hòa tấu</a> còn lại nhớ thương, lỗi lầm đã qua, một nhành mai ...</li></ul>
+<blockquote>
+	&#10031; <a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-tre.html" target="_blank" title="khương itvtbadboy">Nhạc trẻ</a> xin một lần được yêu, tiếng sáo phiêu bồng, sai lầm vẫn là anh ...<br>
+	&#10031; <a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa.html" target="_blank" title="khương itvtbadboy">Nhạc hoa</a> 7 viên kim cương, cuộc chơi vô nghĩa, đao kiếm như mộng ...<br>
+	&#10031; <a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-quoc-te.html" target="_blank" title="khương itvtbadboy">Nhạc quốc tế</a> circle in the sand, walking in the sun, you will find your way ...<br>
+	&#10031; <a href="https://duongthanhkhuong.github.io/nhac-chon-loc/top-1-thoi-nhac-hoa-tau.html" target="_blank" title="khương itvtbadboy">Nhạc hòa tấu</a> còn lại nhớ thương, lỗi lầm đã qua, một nhành mai ...
+</blockquote>
 </div>
 </div>
 
