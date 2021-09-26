@@ -14,7 +14,35 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
-	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này yêu cầu nền tảng và tên miền đám mây 13 đô thông suốt.</p></td>
+	<td><p>Đám mây 13 đô google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này hoàn tất thì nền tảng và tên miền đám mây 13 đô phải thông suốt.</p></td>
+</tr>
+</table>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Đám mây 13 đô khương itvtbadboy sử dụng cloud ce (computer engine) cấu hình f1-micro thấp nhất google hỗ trợ cho tài khoản miễn phí không có g suite (google workspace), tạo ra lợi nhuận cao nhất từ khởi đầu rẻ nhất là trọng tâm bài viết, trọng tâm nền tảng thương mại.</span></p>
+<blockquote>
+	&#10031; Chip cpu intel(R) xeon(R) @2.30GHz.<br>
+	&#10031; Model 63, 1 vCore, 46080K cache L3.<br>
+	&#10031; Dimm ram 614MB synchronous 64bit.<br>
+	&#10031; Ổ cứng cơ bản 30GB (persistent disk).<br>
+	&#10031; Hệ điều hành linux server debian 9.<br>
+	&#10031; Khu vực (zone) us-east1 gần nhất.<br>
+	&#10031; Cân bằng tải load balancing https.<br>
+	&#10031; Ma trận cdn backend & frontend.<br>
+	&#10031; Tường lửa http & https (3 cổng).<br>
+	&#10031; Chứng chỉ ssh bảo mật cao 2048bit.
+</blockquote>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Đám mây 13 đô doanh nghiệp tùy ý thay đổi, miễn sao từ lúc xây dựng đến khi thu về lợi nhuận đầu tiên mà khuyến mãi $300 credits của google vẫn còn nguyên thì mới hiểu ý nghĩa bài viết, đối với khương itvtbadboy nó mãi mãi ở đó vì giá trị 13 đô là duy nhất.</span></p>
+<p>&#10031; Đám mây 13 đô trước khi triển khai khương itvtbadboy nhắc doanh nghiệp phải cân nhắc kỹ 2 tính năng cân bằng tải load balancing và ma trận cdn backend & frontend google tính tiền theo dung lượng băng thông chứ không cung cấp miễn phí.</p>
+<p>&#10031; Đám mây 13 đô bắt đầu khởi tạo từ menu instance templates (firewalls http & https) tới instance groups sẽ hỗ trợ cân bằng tải load balancing và ma trận cloud cdn, làm ngược lại chọn vm instances trước sẽ mất lợi thế này, hoàn tất instance groups sẽ có 1 máy chủ đầy đủ internal và external ipv4 (bỏ qua 2 bước tạo thông tin tài chính billing board và dự án trong google cloud ... quá dễ).</p>
+<p>&#10031; Đám mây 13 đô sau khi tạo xong khương itvtbadboy tiếp tục dựng mạng nội dung ảo (ma trận cdn backend) và cân bằng tải load balancing trong network services, chỉ cần tạo cân bằng tải load balancing thì ma trận cdn backend ở dưới sẽ tích hợp bên trong.</p>
+<p>&#10031; Đám mây 13 đô bước chuẩn bị cuối cùng là liên kết tên miền thương mại từ google domain và mở cửa vào (cổng thứ 3 port 22 sftp), trong network services chọn cloud dns tạo 1 zone mới khai báo 2 thuộc tính @ & www (@ trong cloud là để trống), trở về google domain làm tương tự với external ipv4 của máy chủ ảo, khương itvtbadboy xài ubuntu linux nên cài filezilla tích hợp chứng chỉ 2 chiều.</p>
+</div>
+
+<div property="step" typeof="HowToStep">
+<h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<table>
+<tr>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="khương itvtbadboy"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td><p>Web server 13 đô hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Đám mây 13 đô khương itvtbadboy sử dụng cloud ce (computer engine) cấu hình f1-micro thấp nhất google hỗ trợ cho tài khoản miễn phí không có g suite (google workspace), tạo ra lợi nhuận cao nhất từ khởi đầu rẻ nhất là trọng tâm bài viết, trọng tâm nền tảng thương mại.</span></p>
