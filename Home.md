@@ -3,7 +3,9 @@
 <h1 property="name">duongthanhkhuong.github.io</h1>
 <p property="alumni"><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="khương itvtbadboy">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="khương itvtbadboy"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <p property="slogan">Thương mại không bảo mật</p>
-<blockquote>&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.</blockquote>
-> &#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
-> &#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
+<blockquote>
+	&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
+	&#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
+	&#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
+</blockquote>
 </div>
