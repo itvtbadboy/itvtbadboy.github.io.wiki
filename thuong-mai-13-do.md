@@ -31,6 +31,10 @@
 	&#10031; Chứng chỉ ssh bảo mật cao 2048bit.
 </blockquote>
 <p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Đám mây 13 đô doanh nghiệp tùy ý thay đổi, miễn sao từ lúc xây dựng đến khi thu về lợi nhuận đầu tiên mà khuyến mãi $300 credits của google vẫn còn nguyên thì mới hiểu ý nghĩa bài viết, đối với khương itvtbadboy nó mãi mãi ở đó vì giá trị 13 đô là duy nhất.</span></p>
+<p>&#10031; Đám mây 13 đô trước khi triển khai khương itvtbadboy nhắc doanh nghiệp phải cân nhắc kỹ 2 tính năng cân bằng tải load balancing và ma trận cdn backend & frontend google tính tiền theo dung lượng băng thông chứ không cung cấp miễn phí.</p>
+<p>&#10031; Đám mây 13 đô bắt đầu khởi tạo từ menu instance templates (firewalls http & https) tới instance groups sẽ hỗ trợ cân bằng tải load balancing và ma trận cloud cdn, làm ngược lại chọn vm instances trước sẽ mất lợi thế này, hoàn tất instance groups sẽ có 1 máy chủ đầy đủ internal và external ipv4 (bỏ qua 2 bước tạo thông tin tài chính billing board và dự án trong google cloud ... quá dễ).</p>
+<p>&#10031; Đám mây 13 đô sau khi tạo xong khương itvtbadboy tiếp tục dựng mạng nội dung ảo (ma trận cdn backend) và cân bằng tải load balancing trong network services, chỉ cần tạo cân bằng tải load balancing thì ma trận cdn backend ở dưới sẽ tích hợp bên trong.</p>
+<p>&#10031; Đám mây 13 đô bước chuẩn bị cuối cùng là liên kết tên miền thương mại từ google domain và mở cửa vào (cổng thứ 3 port 22 sftp), trong network services chọn cloud dns tạo 1 zone mới khai báo 2 thuộc tính @ & www (@ trong cloud là để trống), trở về google domain làm tương tự với external ipv4 của máy chủ ảo, khương itvtbadboy xài ubuntu linux nên cài filezilla tích hợp chứng chỉ 2 chiều.</p>
 </div>
 
 </div>
