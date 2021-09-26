@@ -7,12 +7,16 @@
 	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/d504/vz9xdsjls04lonu6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></td>
 	<td><p property="description">Thương mại 13 đô mang tư duy khương itvtbadboy, là bước đi chủ lực xây dựng hệ thống thương mại brvt quyết định thành bại trong giai đoạn khởi nghiệp.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply">thương mại</span>, <span property="supply" typeof="HowToSupply">13 đô</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">đám mây</span></span>, <span property="tool" typeof="HowToTool"><span property="name">web server</span></span>, <span property="tool" typeof="HowToTool"><span property="name">cloud ce</span></span>, <span property="tool" typeof="HowToTool"><span property="name">parrot sec</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td></tr>
 </table>
-<p property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn Hữu Huân</span>, <span property="addressLocality">Bà Rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</p>
-<p property="aggregateRating" typeof="AggregateRating">Tiềm năng đột phá thương mại toàn cầu: <span property="ratingValue">5</span> / <span property="ratingCount">5</span></p>
+
+<div property="step" typeof="HowToStep">
+<h2 id="dammay13do" property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<p property="acceptedAnswer" typeof="Answer"><span property="text">Website bootstrap v4 quảng bá sản phẩm thương mại công - nông - ngư nghiệp thúc đẩy mạng lưới đối tác toàn cầu.</span></p>
 <blockquote>
-	&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
-	&#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
-	&#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
+	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-am-thuc-nha-hang.html" target="_blank" title="khương itvtbadboy">ẩm thực</a> tối ưu nhà hàng.<br>
+	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-du-lich-sieu-thi.html" target="_blank" title="khương itvtbadboy">du lịch</a> tối ưu siêu thị.<br>
+	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ung-dung-dien-may.html" target="_blank" title="khương itvtbadboy">ứng dụng</a> tối ưu điện máy.<br>
+	&#10031; Website bootstrap <a href="https://duongthanhkhuong.github.io/product/website-bootstrap-ban-le-dai-ly.html" target="_blank" title="khương itvtbadboy">bán lẻ</a> tối ưu đại lý.
 </blockquote>
+</div>
 
 </div>
