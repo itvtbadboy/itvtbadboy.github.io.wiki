@@ -6,7 +6,7 @@
 
 <p><span property="slogan">Thương mại không bảo mật</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="telephone">0869 202 254</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="email">itvtbadboy@gmail</span></p>
 <p property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn hữu huân</span>, <span property="addressLocality">Bà rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</p>
-<p property="aggregateRating" typeof="AggregateRating">Tiềm năng: <span property="ratingValue">5</span> / <span property="ratingCount">5</span></p>
+<p property="aggregateRating" typeof="AggregateRating">Tiềm năng đột phá thương mại toàn cầu: <span property="ratingValue">5</span> / <span property="ratingCount">5</span></p>
 <p property="contactPoint" typeof="ContactPoint">Tổng đài trực tuyến: <span property="telephone">0869 202 254</span> / <span property="contactType">Technical Support</span> / <span property="contactOption">TollFree</span> / <span property="availableLanguage">Vietnamese</span> / <span property="areaServed">VN</span></p>
 <blockquote>
 	&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
