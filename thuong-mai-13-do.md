@@ -94,7 +94,7 @@
 <table>
 <tr>
 	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="thuong mai 13 do"/></td>
-	<td><p property="description">Tiềm năng 13 đô nhanh nhẹ không ứng dụng, bảo mật 2 lớp let's encrypt và dnssec, chuẩn seo bootstrap media wiki, di động amp mobile.</p><p>Ngày đăng: <span property="uploadDate">Aug 29, 2021</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span></p></td>
+	<td><p property="description">Tiềm năng 13 đô nhanh nhẹ không ứng dụng, bảo mật 2 lớp let's encrypt và dnssec, chuẩn seo bootstrap media wiki, di động amp mobile.</p><p>Ngày đăng: <span property="uploadDate">Aug 29, 2021</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a property="contentUrl" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô">video 13 đô</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a property="contentUrl" href="https://www.youtube.com/embed/r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô">video tiềm năng</a></p></td>
 </tr>
 </table>
 <div property="review" typeof="Review">
