@@ -5,7 +5,8 @@
 <p property="alumni"><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="khương itvtbadboy">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="khương itvtbadboy"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 
 <p><span property="slogan">Thương mại không bảo mật</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="telephone">0869 202 254</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span property="email">itvtbadboy@gmail</span></p>
-<div property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn hữu huân</span>, <span property="addressLocality">Bà rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</div><br>
+<div property="address" typeof="PostalAddress">Địa chỉ: <span property="streetAddress">56 Nguyễn hữu huân</span>, <span property="addressLocality">Bà rịa</span>, <span property="addressRegion">BRVT</span>, <span property="addressCountry">VN</span> (<span property="postalCode">78110</span>)</div>
+<p property="aggregateRating" typeof="AggregateRating">Tiềm năng: <span property="ratingValue">5</span> / <span property="ratingCount">5</span></p>
 <blockquote>
 	&#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
 	&#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
