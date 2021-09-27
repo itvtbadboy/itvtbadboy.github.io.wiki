@@ -83,7 +83,7 @@
 </div>
 
 <div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do" target="_blank" title="khương itvtbadboy"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/d504/vz9xdsjls04lonu6g.jpg?size_id=8" alt="khuong itvtbadboy"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do" target="_blank" title="thương mại 13 đô"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/d504/vz9xdsjls04lonu6g.jpg?size_id=8" alt="khuong itvtbadboy"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RG-U0D2_pDs" target="_blank" title="khương itvtbadboy"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/590b/smmvqffantao1xw5g.jpg?size_id=8" alt="khuong itvtbadboy"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RMdUgLC2W5o" target="_blank" title="khương itvtbadboy"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/c6bd/w8gbapoqbjj52i96g.jpg?size_id=8" alt="khuong itvtbadboy"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=jLE48Whhrg0" target="_blank" title="khương itvtbadboy"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/f5d8/a84kbltd9aqikzw6g.jpg?size_id=8" alt="khuong itvtbadboy"></a></span>
