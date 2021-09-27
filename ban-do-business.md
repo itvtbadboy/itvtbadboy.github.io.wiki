@@ -14,7 +14,7 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">bản đồ chủ lực&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
@@ -42,7 +42,7 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">bản đồ tự động&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
@@ -55,7 +55,7 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">top video bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
@@ -80,7 +80,21 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">top product bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<table>
+<tr>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td><p><span property="video" resource="clip_baomat13do">Bảo mật 13 đô</span> là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
+</tr>
+</table>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Bảo mật 13 đô là kỹ năng cần thiết trong giai đoạn giám sát an ninh mạng web server, khương itvtbadboy chỉ có kiến thức cơ bản, các diễn đàn quốc tế về an ninh mạng linux (nmap, kali, parrot) sẽ giúp doanh nghiệp đi tiếp đoạn đường sau cùng.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Bảo mật 13 đô cơ bản cần nhớ 2 câu lệnh kiểm tra tiềm năng với nmap, giá trị vuln kiểm tra tất cả lỗi trên tên miền www, giá trị dos kiểm tra lỗi tràn bộ đệm trên hệ thống web server, giá trị -d là tính năng debug tự khắc phục 1 số lỗi của phiên bản.</span></p>
+<p>&#10031; Bảo mật 13 đô khương itvtbadboy xây dựng tuy vẫn còn http trong hệ thống nhưng trên thực tế giải thuật này không truy cập được, doanh nghiệp chọn hệ thống như thương mại 13 đô nên xem lại --script từ diễn đàn và các website hỗ trợ nmap.</p>
+<p>&#10031; Bảo mật 13 đô cơ bản nmap đã đưa vấn đề ra trước mắt, đây chỉ mới là khởi đầu, chuyên viên giám sát phải tìm ra và khắc phục nó trong thời gian sớm nhất, khương itvtbadboy gợi ý 1 số ứng dụng thuộc mã nguồn parrot security hoặc kali linux giúp tìm ra câu trả lời (nikto, arachni, sqlmap).</p>
+</div>
+
+<div property="step" typeof="HowToStep">
+<h2 property="name">top ưu đãi bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
