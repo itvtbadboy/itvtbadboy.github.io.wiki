@@ -48,7 +48,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-mobile" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/a6c6/7zf0ol44zu5y6js5g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
-	<td><p><span property="video" resource="clip_seoanhmobile">Seo ảnh mobile</span> tương tự bootstrap nhưng đơn giản hơn và danh mục carousel chuyên nghiệp hơn so với suy nghĩ vì google amp mang tính năng tự động triển khai vào pinterest.</p></td>
+	<td><p><span property="video" resource="clip_seoanhmobile">Seo ảnh mobile</span> tương tự bootstrap nhưng đơn giản hơn và danh mục carousel chuyên nghiệp hơn so với suy nghĩ vì google amp mang tính năng tự động triển khai vào pinterest, hoàn tất bước này thì seo ảnh mobile phải có 2 đòn gánh cân bằng xếp hạng.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Seo ảnh mobile khương itvtbadboy chỉ cần thiết kế website di động chuẩn google accelerated mobile pages và triển khai cấu trúc dữ liệu seo json, mọi thứ đều đặc biệt đều tự động khi liên kết vào mạng xã hội pinterest.</span></p>
