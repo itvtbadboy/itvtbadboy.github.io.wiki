@@ -35,7 +35,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-bootstrap" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/43f1/5lqkz9jsv3ruzin6g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
-	<td><p><span property="video" resource="clip_seoanhbootstrap">Seo ảnh bootstrap</span> 1 bước đột phá thư viện pinterest tương tự như ổ cứng trực tuyến 55GB, hoàn tất bước này thì website bootstrap và mạng xã hội pinterest phải mở ra liên kết 2 chiều.</p></td>
+	<td><p><span property="video" resource="clip_seoanhbootstrap">Seo ảnh bootstrap</span> 1 bước đột phá thư viện pinterest tương tự như ổ cứng trực tuyến 55GB, hoàn tất bước này thì website bootstrap và mạng xã hội pinterest phải mở ra liên kết 2 chiều, bootstrap tích hợp hình ảnh chất lượng cao và trả về hiệu ứng cho pinterest hiển thị.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Seo ảnh bootstrap như khương itvtbadboy đề cập phần cơ bản, rất dễ thực hiện và chỉ xuất hiện khó khăn khi doanh nghiệp triển khai cấu trúc dữ liệu, mạng xã hội pinterest chỉ hỗ trợ 4 chuyên đề seo json nên kinh doanh cái nào thì chọn cái đó (ứng dụng application, tin tức article, sản phẩm product, ẩm thực recipe).</span></p>
