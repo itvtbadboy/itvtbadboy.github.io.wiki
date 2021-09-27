@@ -81,4 +81,15 @@
 <p>&#10031; Tri thức bách khoa wiki sở hữu <a href="http://khuongitvtbadboy.great-site.net/wiki/index.php/Tiem_nang_ban_do_business#b.E1.BA.A3n_.C4.91.E1.BB.93_ch.E1.BB.A7_l.E1.BB.B1c" target="_blank" title="khương itvtbadboy">bản đồ</a> đối tác thương mại brvt 5-in-1 business map hỗ trợ tìm kiếm đa dạng sản phẩm, ngành nghề dịch vụ chính xác tuyệt đối ... và top hiệu ứng cấu trúc dữ liệu khương itvtbadboy viết bằng json tạo sự nổi bật luôn luôn thu hút người dùng.</p>
 </div>
 </div>
+
+<div property="accessModeSufficient" typeof="ItemList">
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=-KlusH1loj4" target="_blank" title="thương mại 13 đô"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/4fbb/lgttpfs2gowkr5j6g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RG-U0D2_pDs" target="_blank" title="thương mại 13 đô"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/590b/smmvqffantao1xw5g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RMdUgLC2W5o" target="_blank" title="thương mại 13 đô"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/c6bd/w8gbapoqbjj52i96g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=jLE48Whhrg0" target="_blank" title="thương mại 13 đô"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/f5d8/a84kbltd9aqikzw6g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=0R5BSdV3aO0" target="_blank" title="thương mại 13 đô"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/10a3/r3uad54hymerff16g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=46poENpIVnc" target="_blank" title="thương mại 13 đô"><img property="position" content=6 width="69px" src="https://www.mediafire.com/convkey/4e1d/3if40knl62fko3a6g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=JgWlDwKhyck" target="_blank" title="thương mại 13 đô"><img property="position" content=7 width="69px" src="https://www.mediafire.com/convkey/5b1f/p29mltgmaj9y41k6g.jpg" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=3SqSu0qK38w" target="_blank" title="thương mại 13 đô"><img property="position" content=8 width="69px" src="https://www.mediafire.com/convkey/28f4/1z2xbyvetzh0e0r6g.jpg" alt="thuong mai 13 do"></a></span>
+</div>
 </div>
