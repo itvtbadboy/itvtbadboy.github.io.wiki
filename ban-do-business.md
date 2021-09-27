@@ -70,14 +70,21 @@
 <h2 property="name">top product bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
-	<td><p><span property="video" resource="clip_baomat13do">Bảo mật 13 đô</span> là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#top-product-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/2047/nmeja4glxgu3huv5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td><p><span property="video" resource="clip_topproductbando">Top product bản đồ</span> rất nhiều doanh nghiệp lầm tưởng trong khai thác hiệu ứng đặc biệt là danh mục carousel, website bootstrap khó lòng hiển thị nếu tên miền không liên kết bản đồ business, hoàn tất bước này doanh nghiệp chỉ cần đảm bảo chất lượng top product.</p></td>
 </tr>
 </table>
-<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Bảo mật 13 đô là kỹ năng cần thiết trong giai đoạn giám sát an ninh mạng web server, khương itvtbadboy chỉ có kiến thức cơ bản, các diễn đàn quốc tế về an ninh mạng linux (nmap, kali, parrot) sẽ giúp doanh nghiệp đi tiếp đoạn đường sau cùng.</span></p>
-<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Bảo mật 13 đô cơ bản cần nhớ 2 câu lệnh kiểm tra tiềm năng với nmap, giá trị vuln kiểm tra tất cả lỗi trên tên miền www, giá trị dos kiểm tra lỗi tràn bộ đệm trên hệ thống web server, giá trị -d là tính năng debug tự khắc phục 1 số lỗi của phiên bản.</span></p>
-<p>&#10031; Bảo mật 13 đô khương itvtbadboy xây dựng tuy vẫn còn http trong hệ thống nhưng trên thực tế giải thuật này không truy cập được, doanh nghiệp chọn hệ thống như thương mại 13 đô nên xem lại --script từ diễn đàn và các website hỗ trợ nmap.</p>
-<p>&#10031; Bảo mật 13 đô cơ bản nmap đã đưa vấn đề ra trước mắt, đây chỉ mới là khởi đầu, chuyên viên giám sát phải tìm ra và khắc phục nó trong thời gian sớm nhất, khương itvtbadboy gợi ý 1 số ứng dụng thuộc mã nguồn parrot security hoặc kali linux giúp tìm ra câu trả lời (nikto, arachni, sqlmap).</p>
+<p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Top product bản đồ business map khương itvtbadboy tận dụng tài nguyên merchant xây dựng cửa hàng riêng có thể kinh doanh với youtube, facebook market place hoặc trỏ về bản đồ business (đầy đủ tính năng chat và gọi điện), tương lai khương itvtbadboy có thể chạy quảng cáo trực tiếp trên bản đồ business và nó sẽ tiếp thêm 1 lực cho cửa hàng merchant.</span></p>
+<p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Top product bản đồ business map trên cửa hàng merchant đơn giản vô cùng nhưng khương itvtbadboy phải đảm bảo 2 giá trị gtin (mã sản phẩm) và sku (mã lưu kho) nếu không muốn google xóa hết thông tin.</span></p>
+<p>&#10031; Mã gtin top product bản đồ business map có cú pháp 8-12-13-14 số là dãy id nhận dạng toàn quốc hay toàn cầu do cơ quan có thẩm quyền công nhận, mã gtin cũng chính là mã vạch được hỗ trợ bởi các loại máy quét mã chuyên dụng, trong đó gtin12 là dạng phổ thông với 2 chữ số đầu cuối là ký hiệu đại diện cho khu vực (khương itvtbadboy trích <a href="http://vi.wikipedia.org/wiki/M%C3%A3_v%E1%BA%A1ch" target="_blank" title="bản đồ business">wiki</a>).</p>
+<p>&#10031; Mã lưu kho top product bản đồ business map là dãy id, tên hay ký hiệu do khương itvtbadboy tạo ra để phân biệt khi cất giữ bảo quản, cửa hàng merchant có thể bỏ qua gtin nhưng bắt buộc phải có sku nên cách dễ nhất là lấy 10 chữ số ở giữa (bỏ qua 2 giá trị đặc biệt đầu cuối) của gtin kèm theo ứng dụng excel để tạo và quản lý sku.</p>
+<p>&#10031; Top product bản đồ business map khi đăng lên cửa hàng merchant chỉ cần rê chuột đến dấu chấm hỏi (?) sẽ được hướng dẫn chi tiết từng thông tin, khương itvtbadboy không cần bật tính năng nâng cao (advanced) mà chỉ đặt thông tin chuẩn theo yêu cầu, riêng đồng phục và áo quần thời trang cần thêm 4 giá trị bên dưới detailed product description (màu sắc - kích cỡ - giới tính - độ tuổi).</p>
+<p>&#10031; Top product bản đồ business map phần hình ảnh khương itvtbadboy chụp từ điện thoại (kích thước 4218x3096 - dung lượng 3.4MB) nhưng đăng cửa hàng merchant đã tối ưu hơn 65% dung lượng chỉ giữ lại kích thước để mediafire nén chuẩn seo 1600x1200 (kích thước 4218x3096 - dung lượng 293.4KB), khương itvtbadboy không yêu cầu doanh nghiệp có kỹ năng này mà muốn nhấn mạnh 2 vấn đề.</p>
+<blockquote>
+	&#10031; Ảnh thương hiệu phải là bản quyền và chuẩn khung 4:3.<br>
+	&#10031; Chụp 2 loại mã nhận dạng nằm ở mặt tiền (khỏe đẹp).
+</blockquote>
+<p>&#10031; Top product bản đồ business sau khi hoàn tất cần chờ 3 đến 7 ngày google kiểm tra chất lượng, khương itvtbadboy khuyên doanh nghiệp hạn chế đừng chỉnh sửa nội dung làm ảnh hưởng tới cửa hàng merchant.</p>
 </div>
 
 <div property="step" typeof="HowToStep">
@@ -85,7 +92,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
-	<td><p><span property="video" resource="clip_baomat13do">Bảo mật 13 đô</span> là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
+	<td><p><span property="video" resource="clip_topproductbando">Bảo mật 13 đô</span> là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Bảo mật 13 đô là kỹ năng cần thiết trong giai đoạn giám sát an ninh mạng web server, khương itvtbadboy chỉ có kiến thức cơ bản, các diễn đàn quốc tế về an ninh mạng linux (nmap, kali, parrot) sẽ giúp doanh nghiệp đi tiếp đoạn đường sau cùng.</span></p>
