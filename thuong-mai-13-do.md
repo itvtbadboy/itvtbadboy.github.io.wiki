@@ -108,7 +108,7 @@
 </div>
 
 <div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business" target="_blank" title="bản đồ business"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/3b0f/y1shyjanrvu6axx6g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
+<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business" target="_blank" title="bản đồ business"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/e5a0/s6bicyz3troky2b5g.jpg" alt="thuong mai 13 do"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RG-U0D2_pDs" target="_blank" title="thương mại 13 đô"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/590b/smmvqffantao1xw5g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=RMdUgLC2W5o" target="_blank" title="thương mại 13 đô"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/c6bd/w8gbapoqbjj52i96g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
 <span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=jLE48Whhrg0" target="_blank" title="thương mại 13 đô"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/f5d8/a84kbltd9aqikzw6g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
