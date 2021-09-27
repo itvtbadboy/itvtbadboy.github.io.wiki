@@ -19,7 +19,7 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-c%C6%A1-b%E1%BA%A3n" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/08a5/i8mho97sus13u2c5g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
-	<td><p><span property="video" resource="clip_seoanhcoban">Seo ảnh cơ bản</span> là nền tảng vững chắc quyết định thành bại, dễ dàng triển khai thu về kết quả tuyệt đối, hoàn tất bước này thì seo ảnh pinterest phải sở hữu hiệu ứng đa ngôn ngữ độc lập.</p></td>
+	<td><p><span property="video" resource="clip_seoanhcoban">Seo ảnh cơ bản</span> là nền tảng vững chắc quyết định thành bại, dễ dàng triển khai dễ dàng bức phá tiềm năng toàn cầu thu về kết quả tuyệt đối, hoàn tất bước này thì seo ảnh pinterest phải sở hữu hiệu ứng đa ngôn ngữ độc lập.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Seo ảnh cơ bản khương itvtbadboy seo ảnh trên mạng xã hội pinterest rất đơn giản, yêu cầu website bootstrap tích hợp mã nhận dạng pinterest-rich-pin, trường hợp doanh nghiệp dùng nền tảng cms phải tự tìm cách chèn vào khu vực header.</span></p>
