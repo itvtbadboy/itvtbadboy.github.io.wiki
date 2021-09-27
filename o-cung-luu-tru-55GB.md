@@ -82,7 +82,7 @@
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Lưu trữ 500MB github là nền tảng ứng dụng đa năng khương itvtbadboy có thể sử dụng như cánh tay phải cho website thương hiệu (không đa năng với người dùng miễn phí).</span></p>
 <p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Lưu trữ 500MB github khương itvtbadboy chỉ tạo duy nhất 1 repository định dạng github.io với ngôn ngữ html và giấy phép phát triển nội dung GPL v2.0 (general public license), đây là ý nghĩa cụm từ không đa năng vì github sẽ khóa tài khoản vĩnh viễn khi doanh nghiệp chọn GPL v3.0 mà vi phạm nội dung.</span></p>
-<p>&#10031; Lưu trữ 500MB github tuy chỉ cung cấp 500MB dung lượng lưu trữ nhưng khương itvtbadboy chọn xây dựng dự án trang cá nhân đủ thấy hosting 55GB mediafire hỗ trợ github tốt đến mức nào.</p>
+<p>&#10031; Lưu trữ 500MB github tuy dung lượng thấp nhất nhưng khương itvtbadboy chọn xây dựng dự án trang cá nhân đủ thấy tiềm năng github lớn đến mức nào, nếu doanh nghiệp chọn sử dụng repository theo dạng organization thì github hỗ trợ 2GB dung lượng ổ cứng trực tuyến.</p>
 </div>
 
 <div property="video" typeof="VideoObject">
