@@ -1,6 +1,6 @@
 <div vocab="https://schema.org/" typeof="HowTo">
 <img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="o cung luu tru 55GB"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank">ổ cứng lưu trữ 55GB</a></h1>
+<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank">ổ cứng lưu trữ 55GB</a></h1>
 <p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="ổ cứng lưu trữ 55GB">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="ổ cứng lưu trữ 55GB"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
