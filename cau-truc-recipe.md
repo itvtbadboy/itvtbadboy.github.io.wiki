@@ -46,22 +46,31 @@
 <table>
 <tr>
 	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/cau-truc-recipe#%C4%91%E1%BB%99t-ph%C3%A1-recipe" target="_blank" title="cấu trúc recipe"><img property="image" src="https://www.mediafire.com/convkey/b9cb/woxgzg2w0bizwit6g.jpg?size_id=8" width="350px" alt="cau truc recipe"/></a></td>
-	<td><p><span property="video" resource="clip_dotpharecipe">Đột phá recipe</span> là kỹ năng cao nhất khương itvtbadboy tạo hiệu ứng đa mệnh đề độc lập xen kẽ vào sổ tay ẩm thực, doanh nghiệp nên xem cho kỹ yêu cầu kỹ thuật google developer hướng dẫn.</p></td>
+	<td><p><span property="video" resource="clip_dotpharecipe">Đột phá recipe</span> là kỹ năng cao nhất khương itvtbadboy tạo hiệu ứng đa mệnh đề độc lập xen kẽ vào sổ tay ẩm thực, doanh nghiệp nên xem cho kỹ yêu cầu kỹ thuật google developer hướng dẫn trước khi tiến hành đột phá recipe.</p></td>
 </tr>
 </table>
 <p property="itemListElement" typeof="HowToTip"><span property="text">&#10031; Đột phá recipe khương itvtbadboy chỉ cần thiết kế website di động chuẩn google accelerated mobile pages và triển khai cấu trúc dữ liệu seo json, mọi thứ đều đặc biệt đều tự động khi liên kết vào mạng xã hội pinterest.</span></p>
+<blockquote>
+	&#10031; Phải có ít nhất 2 bước thực hiện.<br>
+	&#10031; Các bước phải có url nhận dạng.<br>
+	&#10031; Tên các bước không trùng lặp.<br>
+	&#10031; Các bước không thống kê.<br>
+	&#10031; Ảnh đại diện không trùng lặp.<br>
+	&#10031; Kích thước ảnh phải chuẩn 4:3.<br>
+	&#10031; Không quảng cáo trong gia vị.
+</blockquote>
 <p property="itemListElement" typeof="HowToDirection"><span property="text">&#10031; Đột phá recipe quá đơn giản với khương itvtbadboy nhưng đa phần doanh nghiệp không có nhân lực và 1 số đang dùng hàng giả di động thì thật sự phức tạp, tốt nhất là bỏ ý tưởng sở hữu hiệu ứng đặc biệt mà hãy chú tâm giữ tính năng thân thiện thiết bị di động để đừng trắng tay ở phút cuối.</span></p>
 </div>
 
 <div property="video" typeof="VideoObject">
-<h2 property="name">tiềm năng seo pinterest&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">tiềm năng recipe&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="cau truc recipe"/></td>
-	<td><p property="description">Tiềm năng seo pinterest tuy không phải nền tảng cms nhưng cho phép người dùng giám sát truy vấn sản phẩm, hiệu ứng chuyên nghiệp, quảng cáo đa ngôn ngữ.</p><p>Ngày đăng: <span property="uploadDate">Mar 19, 2020</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">191</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=OvKhfapnJt0" target="_blank" title="cấu trúc recipe">pinterest</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/OvKhfapnJt0" target="_blank" title="cấu trúc recipe">embed</a></p></td>
+	<td><p property="description">Tiềm năng recipe khai thác danh mục carousel trang di động amp mobile tăng trưởng doanh thu nhà hàng, đột phá du lịch tứ phương.</p><p>Ngày đăng: <span property="uploadDate">Mar 19, 2020</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">191</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=sMn7eqepS_g" target="_blank" title="cấu trúc recipe">pinterest</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/sMn7eqepS_g" target="_blank" title="cấu trúc recipe">embed</a></p></td>
 </tr>
 </table>
-<p>&#10031; Tiềm năng seo pinterest gồm 3 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_googlerecipeguidance"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=1s" target="_blank" title="cấu trúc recipe">hình ảnh</a></span> (<span property="startOffset">1</span>=><span property="endOffset">20</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_reciperichsnippets"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=21s" target="_blank" title="cấu trúc recipe">bootstrap</a></span> (<span property="startOffset">21</span>=><span property="endOffset">40</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_dotpharecipe"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=41s" target="_blank" title="cấu trúc recipe">di động</a></span> (<span property="startOffset">41</span>=><span property="endOffset">60</span>)</span>.</p>
+<p>&#10031; Tiềm năng seo pinterest gồm 3 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_googlerecipeguidance"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=sMn7eqepS_g&t=1s" target="_blank" title="cấu trúc recipe">cơ bản</a></span> (<span property="startOffset">1</span>=><span property="endOffset">20</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_reciperichsnippets"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=sMn7eqepS_g&t=21s" target="_blank" title="cấu trúc recipe">cấu trúc</a></span> (<span property="startOffset">21</span>=><span property="endOffset">40</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_dotpharecipe"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=sMn7eqepS_g&t=41s" target="_blank" title="cấu trúc recipe">yeu cầu</a></span> (<span property="startOffset">41</span>=><span property="endOffset">60</span>)</span>.</p>
 </div>
 
 <div property="accessModeSufficient" typeof="ItemList">
