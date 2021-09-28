@@ -1,4 +1,4 @@
-<h2>&#127991; tiếp thị</h2>
+<h2>&#127991; tiếp thị - quảng cáo</h2>
 <h3><a href="https://www.youtube.com/channel/UCWxlQXKvU104ylco8XFcoJg" target="_blank">youtube</a></h3>
 <h3><a href="https://www.pinterest.com/itvtbadboy/" target="_blank">pinterest</a></h3>
 <h3><a href="https://twitter.com/badboyvt83" target="_blank">twitter</a></h3>
