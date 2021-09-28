@@ -1,6 +1,6 @@
 <div vocab="https://schema.org/" typeof="HowTo">
 <img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="seo anh pinterest"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank">seo ảnh pinterest</a></h1>
+<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-seo-anh-pinterest.html" target="_blank">seo ảnh pinterest</a></h1>
 <p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="seo ảnh pinterest">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="seo ảnh pinterest"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
