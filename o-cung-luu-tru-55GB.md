@@ -1,10 +1,10 @@
 <div vocab="https://schema.org/" typeof="HowTo">
-<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="o cung luu tru 55GB"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank">ổ cứng lưu trữ 55GB</a></h1>
-<p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="ổ cứng lưu trữ 55GB">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="ổ cứng lưu trữ 55GB"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
+<img src="https://www.itvtbadboy.com/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="o cung luu tru 55GB"/>
+<h1 property="name"><a property="url" href="https://www.itvtbadboy.com/seo/tiem-nang-hosting-55gb-mediafire.html" target="_blank">ổ cứng lưu trữ 55GB</a></h1>
+<p>KHƯƠNG ITVTBADBOY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="ổ cứng lưu trữ 55GB"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
-	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/5a4d/15cqxd4v5jbxysh5g.jpg?size_id=8" width="350px" alt="o cung luu tru 55GB"/></td>
+	<td style="width: 40%;"><img property="image" src="https://i.pinimg.com/originals/63/95/d8/6395d8c5faa834293bd69abcafcf15ab.jpg" width="350px" alt="o cung luu tru 55GB"/></td>
 	<td><p property="description">Ổ cứng lưu trữ 55GB khương itvtbadboy mở mảnh ghép bí mật cho ổ cứng trực tuyến đột phá yêu cầu chất lượng seo ảnh.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply"><span property="name">ổ cứng</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">lưu trữ</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">55gb</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">mediafire</span></span>, <span property="tool" typeof="HowToTool"><span property="name">g drive</span></span>, <span property="tool" typeof="HowToTool"><span property="name">bucket</span></span>, <span property="tool" typeof="HowToTool"><span property="name">github</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
 </tr>
 </table>
@@ -15,10 +15,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">lưu trữ 55GB mediafire&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">lưu trữ 55GB mediafire&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-55gb-mediafire" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://www.mediafire.com/convkey/cfbd/63uas7thwyl3alo5g.jpg?size_id=8" width="350px" alt="o cung luu tru 55GB"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-55gb-mediafire" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://i.pinimg.com/originals/3d/ef/9f/3def9f77a046c5abd1b1896300c381a2.png" width="350px" alt="o cung luu tru 55GB"/></a></td>
 	<td><p><span property="video" resource="clip_luutru55gbmediafire">Lưu trữ 55GB mediafire</span> dễ dàng lấy liên kết, bảo mật cao, thông dụng với cả 2 định dạng http & https, sự kiện nhiều, là ổ cứng trực tuyến hoàn hảo nhất khương itvtbadboy sử dụng cho mọi dự án, hoàn tất bước này thì ổ cứng trực tuyến mediafire bắt đầu hoạt động.</p></td>
 </tr>
 </table>
@@ -33,10 +33,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">lưu trữ 15GB g drive&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">lưu trữ 15GB g drive&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-15gb-g-drive" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://www.mediafire.com/convkey/84e0/o17melcgep0vl8u5g.jpg?size_id=8" width="350px" alt="o cung luu tru 55GB"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-15gb-g-drive" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://i.pinimg.com/originals/80/7f/f1/807ff119cf3a30550b69a1b523362845.jpg" width="350px" alt="o cung luu tru 55GB"/></a></td>
 	<td><p><span property="video" resource="clip_luutru15gbgdrive">Lưu trữ 15GB g drive</span> là chiến lược tiếp thị kèm hộp thư gmail của google, khương itvtbadboy không cần nói đến tính ưu việt sẵn có mà chỉ đi sâu vào hiệu quả, hoàn tất bước này thì ổ cứng trực tuyến g drive bắt đầu hoạt động.</p></td>
 </tr>
 </table>
@@ -54,10 +54,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">lưu trữ 5GB bucket&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">lưu trữ 5GB bucket&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-5gb-bucket" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://www.mediafire.com/convkey/ed32/xj8gcd67ubneeii5g.jpg?size_id=8" width="350px" alt="o cung luu tru 55GB"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-5gb-bucket" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://i.pinimg.com/originals/d1/91/6c/d1916cb7ac45419a3df6122df007c66e.jpg" width="350px" alt="o cung luu tru 55GB"/></a></td>
 	<td><p><span property="video" resource="clip_luutru5gbbucket">Lưu trữ 5GB bucket</span> là dự án nhỏ không tên miền google hỗ trợ cân bằng tải load balancing điện toán đám mây, dễ phân quyền, dễ sử dụng giúp khương itvtbadboy thao tác nhanh, hoàn tất bước này thì ổ cứng trực tuyến bucket bắt đầu hoạt động.</p></td>
 </tr>
 </table>
@@ -73,10 +73,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">lưu trữ 500MB github&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">lưu trữ 500MB github&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-500mb-github" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://www.mediafire.com/convkey/4906/h1b5k5t3qg3m6hg6g.jpg?size_id=8" width="350px" alt="o cung luu tru 55GB"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/o-cung-luu-tru-55GB#l%C6%B0u-tr%E1%BB%AF-500mb-github" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="image" src="https://i.pinimg.com/originals/f0/bf/e6/f0bfe679f6d65800374ca96249760287.jpg" width="350px" alt="o cung luu tru 55GB"/></a></td>
 	<td><p><span property="video" resource="clip_luutru500mbgithub">Lưu trữ 500MB github</span> được khương itvtbadboy chọn dùng trong top 4 tài nguyên vì không chỉ đơn giản là 1 ổ cứng trực tuyến, github là công cụ phát triển all-in-one hỗ trợ tốt nhất cho tài khoản miễn phí, hoàn tất bước này thì ổ cứng trực tuyến github bắt đầu hoạt động.</p></td>
 </tr>
 </table>
@@ -86,24 +86,13 @@
 </div>
 
 <div property="video" typeof="VideoObject">
-<h2 property="name">tiềm năng lưu trữ 55GB&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">tiềm năng lưu trữ 55GB&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="o cung luu tru 55GB"/></td>
+	<td style="width: 30%;"><img property="thumbnailUrl" src="https://i.pinimg.com/originals/8f/6c/39/8f6c39ddb80e3b2d911b24861382775a.jpg" width="128px" alt="o cung luu tru 55GB"/></td>
 	<td><p property="description">Tiềm năng lưu trữ 55GB mediafire xây dựng thư viện ảnh chuẩn seo google snippets đột phá mọi chuyên đề cấu trúc dữ liệu json.</p><p>Ngày đăng: <span property="uploadDate">Feb 01, 2021</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">26</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=IR74KYDfRZQ" target="_blank" title="ổ cứng lưu trữ 55GB">55GB</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/IR74KYDfRZQ" target="_blank" title="ổ cứng lưu trữ 55GB">embed</a></p></td>
 </tr>
 </table>
 <p>&#10031; Tiềm năng lưu trữ 55GB gồm 4 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_luutru55gbmediafire"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=IR74KYDfRZQ&t=1s" target="_blank" title="ổ cứng lưu trữ 55GB">mediafire</a></span> (<span property="startOffset">1</span>=><span property="endOffset">15</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_luutru15gbgdrive"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=IR74KYDfRZQ&t=16s" target="_blank" title="ổ cứng lưu trữ 55GB">drive</a></span> (<span property="startOffset">16</span>=><span property="endOffset">30</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_luutru5gbbucket"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=IR74KYDfRZQ&t=31s" target="_blank" title="ổ cứng lưu trữ 55GB">github</a></span> (<span property="startOffset">31</span>=><span property="endOffset">45</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_luutru500mbgithub"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=IR74KYDfRZQ&t=46s" target="_blank" title="ổ cứng lưu trữ 55GB">bucket</a></span> (<span property="startOffset">46</span>=><span property="endOffset">60</span>)</span>.</p>
-</div>
-
-<div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do" target="_blank" title="thương mại 13 đô"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business" target="_blank" title="bản đồ business"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest" target="_blank" title="seo ảnh pinterest"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/cau-truc-recipe" target="_blank" title="cấu trúc recipe"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=0R5BSdV3aO0" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/10a3/r3uad54hymerff16g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=46poENpIVnc" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=6 width="69px" src="https://www.mediafire.com/convkey/4e1d/3if40knl62fko3a6g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=JgWlDwKhyck" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=7 width="69px" src="https://www.mediafire.com/convkey/5b1f/p29mltgmaj9y41k6g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=3SqSu0qK38w" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=8 width="69px" src="https://www.mediafire.com/convkey/28f4/1z2xbyvetzh0e0r6g.jpg?size_id=8" alt="o cung luu tru 55GB"></a></span>
 </div>
 </div>
