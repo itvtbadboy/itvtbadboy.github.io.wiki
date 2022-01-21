@@ -1,10 +1,10 @@
 <div vocab="https://schema.org/" typeof="HowTo">
-<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="seo anh pinterest"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-seo-anh-pinterest.html" target="_blank">seo ảnh pinterest</a></h1>
-<p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="seo ảnh pinterest">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="seo ảnh pinterest"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
+<img src="https://www.itvtbadboy.com/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="seo anh pinterest"/>
+<h1 property="name"><a property="url" href="https://www.itvtbadboy.com/seo/tiem-nang-seo-anh-pinterest.html" target="_blank">seo ảnh pinterest</a></h1>
+<p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="seo ảnh pinterest">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="seo ảnh pinterest"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
-	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/16f7/z8awrydeh3h47pa6g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></td>
+	<td style="width: 40%;"><img property="image" src="https://i.pinimg.com/originals/86/bb/fa/86bbfaf49dd96c1186a3af694d3a57d9.jpg" width="350px" alt="seo anh pinterest"/></td>
 	<td><p property="description">Seo ảnh pinterest khương itvtbadboy khai thác dung lượng thư viện ảnh chất lượng cao và 4 hiệu ứng tương tác đa ngôn ngữ toàn cầu.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply"><span property="name">seo ảnh</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">pinterest</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">pinterest</span></span>, <span property="tool" typeof="HowToTool"><span property="name">bootstrap</span></span>, <span property="tool" typeof="HowToTool"><span property="name">mobile</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
 </tr>
 </table>
@@ -15,10 +15,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">seo ảnh cơ bản&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">seo ảnh cơ bản&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-c%C6%A1-b%E1%BA%A3n" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/08a5/i8mho97sus13u2c5g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-c%C6%A1-b%E1%BA%A3n" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://i.pinimg.com/originals/3c/f1/3c/3cf13c66477eaebb5b767b4190879316.jpg" width="350px" alt="seo anh pinterest"/></a></td>
 	<td><p><span property="video" resource="clip_seoanhcoban">Seo ảnh cơ bản</span> là nền tảng vững chắc quyết định thành bại, dễ dàng triển khai dễ dàng bức phá tiềm năng toàn cầu thu về kết quả tuyệt đối, hoàn tất bước này thì seo ảnh pinterest phải sở hữu hiệu ứng đa ngôn ngữ độc lập.</p></td>
 </tr>
 </table>
@@ -31,10 +31,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">seo ảnh bootstrap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">seo ảnh bootstrap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-bootstrap" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/43f1/5lqkz9jsv3ruzin6g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-bootstrap" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://i.pinimg.com/originals/6c/81/53/6c8153e398731dc361afdb79660703f1.jpg" width="350px" alt="seo anh pinterest"/></a></td>
 	<td><p><span property="video" resource="clip_seoanhbootstrap">Seo ảnh bootstrap</span> 1 bước đột phá thư viện pinterest tương tự như ổ cứng trực tuyến 55GB, hoàn tất bước này thì website bootstrap và mạng xã hội pinterest phải mở ra liên kết 2 chiều, bootstrap tích hợp hình ảnh chất lượng cao và trả về hiệu ứng cho pinterest hiển thị.</p></td>
 </tr>
 </table>
@@ -44,10 +44,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">seo ảnh mobile&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">seo ảnh mobile&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-mobile" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://www.mediafire.com/convkey/a6c6/7zf0ol44zu5y6js5g.jpg?size_id=8" width="350px" alt="seo anh pinterest"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/seo-anh-pinterest#seo-%E1%BA%A3nh-mobile" target="_blank" title="seo ảnh pinterest"><img property="image" src="https://i.pinimg.com/originals/c6/e5/5f/c6e55fc37308e0f1f4aa6c73b8275239.jpg" width="350px" alt="seo anh pinterest"/></a></td>
 	<td><p><span property="video" resource="clip_seoanhmobile">Seo ảnh mobile</span> tương tự bootstrap nhưng đơn giản hơn và danh mục carousel chuyên nghiệp hơn so với suy nghĩ vì google amp mang tính năng tự động triển khai vào pinterest, hoàn tất bước này thì seo ảnh mobile phải có 2 đòn gánh cân bằng xếp hạng.</p></td>
 </tr>
 </table>
@@ -56,24 +56,13 @@
 </div>
 
 <div property="video" typeof="VideoObject">
-<h2 property="name">tiềm năng seo pinterest&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">tiềm năng seo pinterest&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="seo anh pinterest"/></td>
+	<td style="width: 30%;"><img property="thumbnailUrl" src="https://i.pinimg.com/originals/8f/6c/39/8f6c39ddb80e3b2d911b24861382775a.jpg" width="128px" alt="seo anh pinterest"/></td>
 	<td><p property="description">Tiềm năng seo pinterest tuy không phải nền tảng cms nhưng cho phép người dùng giám sát truy vấn sản phẩm, hiệu ứng chuyên nghiệp, quảng cáo đa ngôn ngữ.</p><p>Ngày đăng: <span property="uploadDate">Mar 19, 2020</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">191</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=OvKhfapnJt0" target="_blank" title="seo ảnh pinterest">pinterest</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/OvKhfapnJt0" target="_blank" title="seo ảnh pinterest">embed</a></p></td>
 </tr>
 </table>
 <p>&#10031; Tiềm năng seo pinterest gồm 3 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_seoanhcoban"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=1s" target="_blank" title="seo ảnh pinterest">hình ảnh</a></span> (<span property="startOffset">1</span>=><span property="endOffset">20</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_seoanhbootstrap"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=21s" target="_blank" title="seo ảnh pinterest">bootstrap</a></span> (<span property="startOffset">21</span>=><span property="endOffset">40</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_seoanhmobile"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=OvKhfapnJt0&t=41s" target="_blank" title="seo ảnh pinterest">di động</a></span> (<span property="startOffset">41</span>=><span property="endOffset">60</span>)</span>.</p>
-</div>
-
-<div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do" target="_blank" title="thương mại 13 đô"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business" target="_blank" title="bản đồ business"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB" target="_blank" title="seo ảnh pinterest"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/cau-truc-recipe" target="_blank" title="cấu trúc recipe"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=0R5BSdV3aO0" target="_blank" title="seo ảnh pinterest"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/10a3/r3uad54hymerff16g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=46poENpIVnc" target="_blank" title="seo ảnh pinterest"><img property="position" content=6 width="69px" src="https://www.mediafire.com/convkey/4e1d/3if40knl62fko3a6g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=JgWlDwKhyck" target="_blank" title="seo ảnh pinterest"><img property="position" content=7 width="69px" src="https://www.mediafire.com/convkey/5b1f/p29mltgmaj9y41k6g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=3SqSu0qK38w" target="_blank" title="seo ảnh pinterest"><img property="position" content=8 width="69px" src="https://www.mediafire.com/convkey/28f4/1z2xbyvetzh0e0r6g.jpg?size_id=8" alt="seo anh pinterest"></a></span>
 </div>
 </div>
