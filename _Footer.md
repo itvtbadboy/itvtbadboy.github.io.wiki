@@ -1,6 +1,6 @@
 ## thương mại trực tuyến brvt
 
-> &#10031; Quản lý thương mại: [khương itvtbadboy](https://duongthanhkhuong.github.io/)<br>
+> &#10031; Quản lý thương mại: [khương itvtbadboy](https://www.itvtbadboy.com/)<br>
 > &#10031; Nghiệp vụ: seo, an ninh mạng, điện tử
 
 - Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td>điện thoại: +84 869 202 254</td>
-<td>youtube <a href="https://www.youtube.com/live_chat?v=tzdC3wWVmIQ&embed_domain=duongthanhkhuong.github.io" target="_blank" title="thương mại trực tuyến brvt">live</a></td>
+<td>youtube <a href="https://www.youtube.com/live_chat?v=tzdC3wWVmIQ&embed_domain=www.itvtbadboy.com" target="_blank" title="thương mại trực tuyến brvt">live</a></td>
 </tr>
 <tr>
 <td>hộp thư: <a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương mại trực tuyến brvt">khương itvtbadboy</a></td>
