@@ -103,7 +103,7 @@
 <h2 property="name">tiềm năng bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="ban do business"/></td>
+	<td style="width: 30%;"><img property="thumbnailUrl" src="https://i.pinimg.com/originals/8f/6c/39/8f6c39ddb80e3b2d911b24861382775a.jpg" width="128px" alt="ban do business"/></td>
 	<td><p property="description">Tiềm năng bản đồ tương tác được tất cả ứng dụng mạng xã hội, hiệu ứng chuyên nghiệp, sở hữu nhiều mảnh ghép bí mật.</p><p>Ngày đăng: <span property="uploadDate">Mar 23, 2020</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">207</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=0qZlSeGdCac" target="_blank" title="bản đồ business">bản đồ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/0qZlSeGdCac" target="_blank" title="bản đồ business">embed</a></p></td>
 </tr>
 </table>
