@@ -1,10 +1,10 @@
 <div vocab="https://schema.org/" typeof="HowTo">
-<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="thuong mai 13 do"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-thuong-mai-13-do.html" target="_blank">thương mại 13 đô</a></h1>
-<p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="thương mại 13 đô">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="thương mại 13 đô"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
+<img src="https://www.itvtbadboy.com/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="thuong mai 13 do"/>
+<h1 property="name"><a property="url" href="https://www.itvtbadboy.com/seo/tiem-nang-thuong-mai-13-do.html" target="_blank">thương mại 13 đô</a></h1>
+<p>KHƯƠNG ITVTBADBOY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="thương mại 13 đô"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
-	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/d504/vz9xdsjls04lonu6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></td>
+	<td style="width: 40%;"><img property="image" src="https://i.pinimg.com/originals/dd/98/ff/dd98ffd21860c79abda860575d1c9e89.png" width="350px" alt="thuong mai 13 do"/></td>
 	<td><p property="description">Thương mại 13 đô mang tư duy khương itvtbadboy, là bước đi chủ lực xây dựng hệ thống thương mại brvt quyết định thành bại trong giai đoạn khởi nghiệp.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply"><span property="name">thương mại</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">13 đô</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">đám mây</span></span>, <span property="tool" typeof="HowToTool"><span property="name">web server</span></span>, <span property="tool" typeof="HowToTool"><span property="name">cloud ce</span></span>, <span property="tool" typeof="HowToTool"><span property="name">parrot sec</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
 </tr>
 </table>
@@ -17,10 +17,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">đám mây 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/40aa/5kls61wppsoj0yj5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/thuong-mai-13-do#%C4%91%C3%A1m-m%C3%A2y-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://i.pinimg.com/originals/b0/f8/f0/b0f8f01c31a9543a0298e1d3bc864e96.jpg" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p><span property="video" resource="clip_dammay13do">Đám mây 13 đô</span> google computer engine yêu cầu người dùng phải có thông tin tài chính billing board trước khi tạo dự án, điện toán đám mây có nhiều mảng trong đó cân bằng tải load balancing không hỗ trợ miễn phí, bước này hoàn tất thì nền tảng và tên miền đám mây 13 đô phải thông suốt.</p></td>
 </tr>
 </table>
@@ -45,10 +45,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">web server 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/c6b0/k59rmdgpprf7v6q6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/thuong-mai-13-do#web-server-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://i.pinimg.com/originals/87/df/4b/87df4bea76aeb1311ab8a89bd2b8ce70.png" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p><span property="video" resource="clip_webserver13do">Web server 13 đô</span> hoàn hảo với apache2, mariadb, let's encrypt và video mp4 plugin, riêng phiên bản php7 phụ thuộc nền tảng tri thức bách khoa media wiki người dùng sử dụng, bước này hoàn tất thì let's encrypt phải thực hiện được nhiệm vụ đánh chặn mitm cả 2 định dạng http và https.</p></td>
 </tr>
 </table>
@@ -58,10 +58,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">cdn backend 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/68c1/ut3z9eqqq32v0wg5g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/thuong-mai-13-do#cdn-backend-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://i.pinimg.com/originals/b2/61/c6/b261c60904f064e2e04b3cba05e0f969.png" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p><span property="video" resource="clip_cdnbackend13do">Cdn backend 13 đô</span> ngoài cms top 1 hippo thì không còn nền tảng nào có thể thay thế mạng lưới tri thức bách khoa media wiki, bước này hoàn tất thì ma trận cdn backend phải liên kết được với các tài nguyên hỗ trợ seo, hủy quyền tạo tài khoản của người dùng và luôn trong trạng thái seo friendly.</p></td>
 </tr>
 </table>
@@ -83,10 +83,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">bảo mật 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://www.mediafire.com/convkey/4e29/zdimoc9bls6psnn6g.jpg?size_id=8" width="350px" alt="thuong mai 13 do"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/thuong-mai-13-do#b%E1%BA%A3o-m%E1%BA%ADt-13-%C4%91%C3%B4" target="_blank" title="thương mại 13 đô"><img property="image" src="https://i.pinimg.com/originals/06/69/e2/0669e2590b035bc2de142ed43da6d658.png" width="350px" alt="thuong mai 13 do"/></a></td>
 	<td><p><span property="video" resource="clip_baomat13do">Bảo mật 13 đô</span> là 1 chặng đường dài người dùng cần kiên nhẫn duy trì đến cùng trước những làn sóng mitm, hãy tận dụng linux (nmap - nikto - sqlmap - arachni - kali - parrot), bước này hoàn tất thì ít nhiều người dùng cũng phải tự ra vào hệ thống do mình quản lý.</p></td>
 </tr>
 </table>
@@ -97,24 +97,13 @@
 </div>
 
 <div property="video" typeof="VideoObject">
-<h2 property="name">tiềm năng 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">tiềm năng 13 đô&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="thuong mai 13 do"/></td>
+	<td style="width: 30%;"><img property="thumbnailUrl" src="https://i.pinimg.com/originals/8f/6c/39/8f6c39ddb80e3b2d911b24861382775a.jpg" width="128px" alt="thuong mai 13 do"/></td>
 	<td><p property="description">Tiềm năng 13 đô nhanh nhẹ không ứng dụng, bảo mật 2 lớp let's encrypt và dnssec, chuẩn seo bootstrap media wiki, di động amp mobile.</p><p>Ngày đăng: <span property="uploadDate">Aug 29, 2021</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lượt xem: <span property="interactionStatistic" typeof="InteractionCounter"><span property="interactionType" typeof="WatchAction"></span><span property="userInteractionCount">4</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thời lượng: <span property="duration">PT1M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="contentUrl" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô">13 đô</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;video: <a property="embedUrl" href="https://www.youtube.com/embed/r1Bsq_bQVVo" target="_blank" title="thương mại 13 đô">embed</a></p></td>
 </tr>
 </table>
 <p>&#10031; Tiềm năng 13 đô gồm 5 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_dammay13do"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo&t=1s" target="_blank" title="thương mại 13 đô">domain www</a></span> (<span property="startOffset">1</span>=><span property="endOffset">12</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_webserver13do"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo&t=13s" target="_blank" title="thương mại 13 đô">cloud dns</a></span> (<span property="startOffset">13</span>=><span property="endOffset">24</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_cdnbackend13do"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo&t=25s" target="_blank" title="thương mại 13 đô">let's encrypt</a></span> (<span property="startOffset">25</span>=><span property="endOffset">36</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_baomat13do"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo&t=37s" target="_blank" title="thương mại 13 đô">media wiki</a></span> (<span property="startOffset">37</span>=><span property="endOffset">48</span>)</span>, <span property="hasPart" typeof="Clip"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo&t=49s" target="_blank" title="thương mại 13 đô">parrot sec</a></span> (<span property="startOffset">49</span>=><span property="endOffset">60</span>)</span>.</p>
-</div>
-
-<div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business" target="_blank" title="bản đồ business"><img property="position" content=2 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest" target="_blank" title="seo ảnh pinterest"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/cau-truc-recipe" target="_blank" title="cấu trúc recipe"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=0R5BSdV3aO0" target="_blank" title="thương mại 13 đô"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/10a3/r3uad54hymerff16g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=46poENpIVnc" target="_blank" title="thương mại 13 đô"><img property="position" content=6 width="69px" src="https://www.mediafire.com/convkey/4e1d/3if40knl62fko3a6g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=JgWlDwKhyck" target="_blank" title="thương mại 13 đô"><img property="position" content=7 width="69px" src="https://www.mediafire.com/convkey/5b1f/p29mltgmaj9y41k6g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=3SqSu0qK38w" target="_blank" title="thương mại 13 đô"><img property="position" content=8 width="69px" src="https://www.mediafire.com/convkey/28f4/1z2xbyvetzh0e0r6g.jpg?size_id=8" alt="thuong mai 13 do"></a></span>
 </div>
 </div>
