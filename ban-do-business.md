@@ -1,10 +1,10 @@
 <div vocab="https://schema.org/" typeof="HowTo">
-<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="ban do business"/>
-<h1 property="name"><a property="url" href="https://duongthanhkhuong.github.io/seo/tiem-nang-ban-do-business.html" target="_blank">bản đồ business</a></h1>
-<p><a href="https://vi.wikipedia.org/wiki/Thành_viên:Dương_Thành_Khương" target="_blank" title="bản đồ business">KHƯƠNG ITVTBADBOY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="bản đồ business"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
+<img src="https://www.itvtbadboy.com/anh-thuong-hieu/logoamp.png" align="right" width="128px" height="128px" alt="ban do business"/>
+<h1 property="name"><a property="url" href="https://www.itvtbadboy.com/seo/tiem-nang-ban-do-business.html" target="_blank">bản đồ business</a></h1>
+<p>KHƯƠNG ITVTBADBOY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"> <a href="https://twitter.com/badboyvt83" target="_blank" title="bản đồ business"><img src="https://img.shields.io/twitter/follow/badboyvt83.svg?style=social"></a></p>
 <table>
 <tr>
-	<td style="width: 40%;"><img property="image" src="https://www.mediafire.com/convkey/3b0f/y1shyjanrvu6axx6g.jpg?size_id=8" width="350px" alt="ban do business"/></td>
+	<td style="width: 40%;"><img property="image" src="https://i.pinimg.com/originals/57/15/98/5715981aaaee2883d7f8eaf74d13db5f.jpg" width="350px" alt="ban do business"/></td>
 	<td><p property="description">Bản đồ business khương itvtbadboy khai thác trọn bộ tài nguyên google map hỗ trợ miễn phí, mở ra tất cả mảnh ghép bí mật đột phá thương hiệu doanh nghiệp.</p><p>Chuẩn bị: <span property="prepTime">PT30M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thực hiện: <span property="performTime">PT10M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tổng cộng: <span property="totalTime">PT40M</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;phát sinh: <span property="estimatedCost" typeof="MonetaryAmount"><span property="value">30000</span> <span property="currency">VND</span></span></p><p>Tài liệu: <span property="supply" typeof="HowToSupply"><span property="name">bản đồ</span></span>, <span property="supply" typeof="HowToSupply"><span property="name">business</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dụng cụ: <span property="tool" typeof="HowToTool"><span property="name">my map</span></span>, <span property="tool" typeof="HowToTool"><span property="name">thương hiệu</span></span>, <span property="tool" typeof="HowToTool"><span property="name">vị trí</span></span>, <span property="tool" typeof="HowToTool"><span property="name">điện thoại</span></span></p><p>Hỗ trợ: 0869 202 254 (Technical Support / TollFree / Vietnamese / VN).</p></td>
 </tr>
 </table>
@@ -14,10 +14,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">bản đồ chủ lực&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">bản đồ chủ lực&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#b%E1%BA%A3n-%C4%91%E1%BB%93-ch%E1%BB%A7-l%E1%BB%B1c" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/e41f/bt53phvafr3esqy5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/ban-do-business#b%E1%BA%A3n-%C4%91%E1%BB%93-ch%E1%BB%A7-l%E1%BB%B1c" target="_blank" title="bản đồ business"><img property="image" src="https://i.pinimg.com/originals/f7/bd/b2/f7bdb29b54838170b117c19798cfdb00.jpg" width="350px" alt="ban do business"/></a></td>
 	<td><p><span property="video" resource="clip_bandochuluc">Bản đồ chủ lực</span> có thể đảm nhiệm vai trò ma trận cdn backend nếu doanh nghiệp không có thư viện tri thức bách khoa media wiki, bước này hoàn tất thì bản đồ business phải mở được tiềm năng từ khóa thương hiệu.</p></td>
 </tr>
 </table>
@@ -40,10 +40,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">bản đồ tự động&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">bản đồ tự động&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#b%E1%BA%A3n-%C4%91%E1%BB%93-t%E1%BB%B1-%C4%91%E1%BB%99ng" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/3002/2k95sebb96z2lym6g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/ban-do-business#b%E1%BA%A3n-%C4%91%E1%BB%93-t%E1%BB%B1-%C4%91%E1%BB%99ng" target="_blank" title="bản đồ business"><img property="image" src="https://i.pinimg.com/originals/94/b8/87/94b8875270488694b614151020aab3a8.jpg" width="350px" alt="ban do business"/></a></td>
 	<td><p><span property="video" resource="clip_bandotudong">Bản đồ tự động</span> là hiệu ứng và tính năng mặc định google hỗ trợ doanh nghiệp quảng cáo từ khóa thương hiệu, bước này hoàn tất thì bản đồ business phải sở hữu 1 trong 2 mảnh ghép bí mật cho dù khuyết quảng cáo.</p></td>
 </tr>
 </table>
@@ -54,10 +54,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">top video bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">top video bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#top-video-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/e5a0/s6bicyz3troky2b5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/ban-do-business#top-video-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://i.pinimg.com/originals/b5/61/11/b5611175313ba0847d2da7caa1f8abe0.jpg" width="350px" alt="ban do business"/></a></td>
 	<td><p><span property="video" resource="clip_topvideobando">Top video bản đồ</span> là nguồn lực quan trọng cho quảng cáo cũng là hiệu ứng chính liên kết mảng cấu trúc dữ liệu đa mệnh đề, bước này hoàn tất thì nội dung top video mạng xã hội phải seo độc lập mở ra đòn gánh cân bằng ma trận cdn backend.</p></td>
 </tr>
 </table>
@@ -67,10 +67,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">top product bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">top product bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#top-product-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/2047/nmeja4glxgu3huv5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/ban-do-business#top-product-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://i.pinimg.com/originals/40/1b/ff/401bffa5517d3e5ecca003bfdb884fb6.jpg" width="350px" alt="ban do business"/></a></td>
 	<td><p><span property="video" resource="clip_topproductbando">Top product bản đồ</span> rất nhiều doanh nghiệp lầm tưởng trong khai thác hiệu ứng đặc biệt là danh mục carousel, website bootstrap khó lòng hiển thị nếu tên miền không liên kết bản đồ business, hoàn tất bước này doanh nghiệp chỉ cần đảm bảo chất lượng top product.</p></td>
 </tr>
 </table>
@@ -88,10 +88,10 @@
 </div>
 
 <div property="step" typeof="HowToStep">
-<h2 property="name">top ưu đãi bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">top ưu đãi bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
-	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/ban-do-business#top-%C6%B0u-%C4%91%C3%A3i-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://www.mediafire.com/convkey/4254/hf2ire2yeplmrcc5g.jpg?size_id=8" width="350px" alt="ban do business"/></a></td>
+	<td style="width: 40%;"><a property="url" href="https://github.com/duongthanhkhuong/www.itvtbadboy.com/wiki/ban-do-business#top-%C6%B0u-%C4%91%C3%A3i-b%E1%BA%A3n-%C4%91%E1%BB%93" target="_blank" title="bản đồ business"><img property="image" src="https://i.pinimg.com/originals/89/58/a4/8958a4f8db18654bd8a3f8746cbd0507.jpg" width="350px" alt="ban do business"/></a></td>
 	<td><p><span property="video" resource="clip_topuudaibando">Top ưu đãi bản đồ</span> là chiến lược quảng cáo thu hút khách hàng, top ưu đãi do doanh nghiệp chủ động giữa tài chính và nội dung, không cần đặt ra yêu cầu tự làm khổ bản thân nhưng cũng đừng bỏ phế nó mà mất điểm phong phú với bản đồ business.</p></td>
 </tr>
 </table>
@@ -100,7 +100,7 @@
 </div>
 
 <div property="video" typeof="VideoObject">
-<h2 property="name">tiềm năng bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://duongthanhkhuong.github.io/anh-thuong-hieu/awesome.svg"></h2>
+<h2 property="name">tiềm năng bản đồ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.itvtbadboy.com/anh-thuong-hieu/awesome.svg"></h2>
 <table>
 <tr>
 	<td style="width: 30%;"><img property="thumbnailUrl" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" width="128px" alt="ban do business"/></td>
@@ -108,16 +108,5 @@
 </tr>
 </table>
 <p>&#10031; Tiềm năng bản đồ gồm 5 đoạn video riêng biệt: <span property="hasPart" typeof="Clip" resource="clip_bandochuluc"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=0qZlSeGdCac&t=1s" target="_blank" title="bản đồ business">yêu cầu</a></span> (<span property="startOffset">1</span>=><span property="endOffset">12</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_bandotudong"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=0qZlSeGdCac&t=13s" target="_blank" title="bản đồ business">gợi ý</a></span> (<span property="startOffset">13</span>=><span property="endOffset">24</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_topvideobando"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=0qZlSeGdCac&t=25s" target="_blank" title="bản đồ business">video</a></span> (<span property="startOffset">25</span>=><span property="endOffset">36</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_topproductbando"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=0qZlSeGdCac&t=37s" target="_blank" title="bản đồ business">product</a></span> (<span property="startOffset">37</span>=><span property="endOffset">48</span>)</span>, <span property="hasPart" typeof="Clip" resource="clip_topuudaibando"><span property="name"><a property="url" href="https://www.youtube.com/watch?v=0qZlSeGdCac&t=49s" target="_blank" title="bản đồ business">offer</a></span> (<span property="startOffset">49</span>=><span property="endOffset">60</span>)</span>.</p>
-</div>
-
-<div property="accessModeSufficient" typeof="ItemList">
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/thuong-mai-13-do" target="_blank" title="thương mại 13 đô"><img property="position" content=1 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/o-cung-luu-tru-55GB" target="_blank" title="ổ cứng lưu trữ 55GB"><img property="position" content=3 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/seo-anh-pinterest" target="_blank" title="seo ảnh pinterest"><img property="position" content=4 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://github.com/duongthanhkhuong/duongthanhkhuong.github.io/wiki/cau-truc-recipe" target="_blank" title="cấu trúc recipe"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/5ab8/u5f4886rjjtony55g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=0R5BSdV3aO0" target="_blank" title="bản đồ business"><img property="position" content=5 width="69px" src="https://www.mediafire.com/convkey/10a3/r3uad54hymerff16g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=46poENpIVnc" target="_blank" title="bản đồ business"><img property="position" content=6 width="69px" src="https://www.mediafire.com/convkey/4e1d/3if40knl62fko3a6g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=JgWlDwKhyck" target="_blank" title="bản đồ business"><img property="position" content=7 width="69px" src="https://www.mediafire.com/convkey/5b1f/p29mltgmaj9y41k6g.jpg?size_id=8" alt="ban do business"></a></span>
-<span property="itemListElement" typeof="ListItem"><a property="url" href="https://www.youtube.com/watch?v=3SqSu0qK38w" target="_blank" title="bản đồ business"><img property="position" content=8 width="69px" src="https://www.mediafire.com/convkey/28f4/1z2xbyvetzh0e0r6g.jpg?size_id=8" alt="ban do business"></a></span>
 </div>
 </div>
