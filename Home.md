@@ -1,10 +1,10 @@
 <img src="https://www.itvtbadboy.com/image/itvtbadboy.jpg" align="right" width="128px" height="128px"/>
 
 ## IT VUNG TAU BADBOY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/) [![itvtbadboy](https://img.shields.io/twitter/follow/badboyvt83.svg?style=social)](https://twitter.com/badboyvt83)
+> &#10031; It vũng tàu badboy chuyên gia điện toán đám mây cloud engine 869 202 254.<br>
 > &#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
 > &#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
-> &#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.<br>
-> &#10031; It vũng tàu badboy chuyên gia điện toán đám mây cloud engine 869 202 254.
+> &#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
 
 ### đối tác công nghệ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/search/label/doi%20tac)
 > &#10031; Đối tác công nghệ khương it github liên kết nhiều doanh nghiệp chuyên bảo mật, linh kiện điện máy, thiết kế website, lập trình ứng dụng và đặc biệt ... khả năng phát triển dự án thông minh toàn tỉnh brvt.<br>
