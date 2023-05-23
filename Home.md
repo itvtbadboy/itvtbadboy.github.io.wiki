@@ -4,7 +4,7 @@
 > &#10031; Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
 > &#10031; Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
 > &#10031; Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.<br>
-> &#10031; Itvtbadboy chia sẻ toàn bộ dự án điện toán đám mây vận hành web server apache2 bảo mật và an ninh mạng kali linux giúp khách hàng khởi nghiệp kinh doanh top 1 hoàn hảo 869 202 254.
+> &#10031; It vũng tàu badboy chuyên gia điện toán đám mây cloud engine 869 202 254.
 
 ### đối tác công nghệ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/search/label/doi%20tac)
 > &#10031; Đối tác công nghệ khương it github liên kết nhiều doanh nghiệp chuyên bảo mật, linh kiện điện máy, thiết kế website, lập trình ứng dụng và đặc biệt ... khả năng phát triển dự án thông minh toàn tỉnh brvt.<br>
