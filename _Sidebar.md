@@ -4,6 +4,9 @@
   ✯ <a href="https://www.itvtbadboy.com/#congngheyoutubeitvtbadboy" target="_blank" title="công nghệ itvtbadboy">Công nghệ</a> itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
   <ul>
     <li><a href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
+    <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
+    <li><a href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
+    <li><a href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
   </ul>
 </p>
 <hr>
