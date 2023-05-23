@@ -1,7 +1,7 @@
 <h2>itvtbadboy</h2>
 <h3>công nghệ itvtbadboy</h3>
 <p>
-  ✯ <a href="https://www.itvtbadboy.com/#congngheyoutubeitvtbadboy" target="_blank" title="công nghệ itvtbadboy">Công nghệ</a> itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
+  ✯ <a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">Công nghệ</a> itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
   <ul>
     <li><a href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
     <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
@@ -11,7 +11,16 @@
 </p>
 <hr>
 <h3>thương hiệu itvtbadboy</h3>
-<p>✯ <a href="https://www.itvtbadboy.com/#thuonghieuitvtbadboy" target="_blank" title="thương hiệu itvtbadboy">Thương hiệu</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.</p>
+<p>
+  ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương hiệu</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
+  <ul>
+    <li>khương itvtbadboy</li>
+    <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương hiệu itvtbadboy">thời trang satin brvt</a></li>
+    <li>56 Nguyễn hữu huân</li>
+    <li><a href="https://zalo.me/0869202254" target="_blank" title="thương hiệu itvtbadboy">(+84) 869-202-254</a></li>
+    <li><a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương hiệu itvtbadboy">it vũng tàu badboy</a></li>
+  </ul>
+</p>
 <hr>
 <h3>lập trình itvtbadboy</h3>
 <p>✯ <a href="https://www.itvtbadboy.com/#laptrinhitvtbadboy" target="_blank" title="lập trình itvtbadboy">Lập trình</a> itvtbadboy chuyên tối ưu website bách khoa html5 và di động amp trên mã nguồn linux debian 64bit.</p>
