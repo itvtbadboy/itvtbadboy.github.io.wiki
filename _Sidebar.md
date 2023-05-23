@@ -1,6 +1,6 @@
 <h2>itvtbadboy</h2>
 <h3>công nghệ itvtbadboy</h3>
-<embed width="560" height="315" src="https://www.youtube.com/embed/Vxb9chH-cvY" title="công nghệ itvtbadboy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></embed>
+<embed type="video/webm" src="https://www.youtube.com/embed/Vxb9chH-cvY" width="560" height="315">
 <p>✯ <a href="https://www.itvtbadboy.com/#congngheyoutubeitvtbadboy" target="_blank" title="công nghệ itvtbadboy">Công nghệ</a> itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.</p>
 <hr>
 <h3>thương hiệu itvtbadboy</h3>
