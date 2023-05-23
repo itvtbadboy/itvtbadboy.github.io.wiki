@@ -23,10 +23,26 @@
 </p>
 <hr>
 <h3>lập trình itvtbadboy</h3>
-<p>✯ <a href="https://www.itvtbadboy.com/#laptrinhitvtbadboy" target="_blank" title="lập trình itvtbadboy">Lập trình</a> itvtbadboy chuyên tối ưu website bách khoa html5 và di động amp trên mã nguồn linux debian 64bit.</p>
+<p>
+  ✯ Lập trình itvtbadboy chuyên tối ưu website bách khoa html5 và di động amp trên mã nguồn linux debian 64bit.
+  <ul>
+    <li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="lập trình itvtbadboy">ảnh đẹp itvtbadboy</a></li>
+    <li><a href="https://www.youtube.com/@thuongmaibrvt/community" target="_blank" title="lập trình itvtbadboy">cảm hứng itvtbadboy</a></li>
+    <li><a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw" target="_blank" title="lập trình itvtbadboy">tin nóng itvtbadboy</a></li>
+    <li><a href="https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k" target="_blank" title="lập trình itvtbadboy">quảng cáo itvtbadboy</a></li>
+  </ul>
+</p>
 <hr>
 <h3>thời trang itvtbadboy</h3>
-<p>✯ <a href="https://www.itvtbadboy.com/#thoitrangitvtbadboy" target="_blank" title="thời trang itvtbadboy">Thời trang</a> itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.</p>
+<p>
+  ✯ <a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">Thời trang</a> itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
+  <ul>
+    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-trang-satin.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
+    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
+    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
+    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
+  </ul>
+</p>
 <hr>
 <h3>tuổi trẻ itvtbadboy</h3>
-<p>✯ <a href="https://www.itvtbadboy.com/#tuoitreitvtbadboy" target="_blank" title="tuổi trẻ itvtbadboy">Tuổi trẻ</a> itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
+<p>✯ <a href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">Tuổi trẻ</a> itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
