@@ -12,7 +12,7 @@
 - cân bằng tải x2
 - tiếp thị podcast
 
-### bảo mật mạng it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/product/san-pham-thuong-mai.html)
+### bảo mật mạng it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/#baomatmangit)
 > ✯ Bảo mật mạng it là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm phát triển nền tảng điện toán đám mây tiếp thị toàn cầu sử dụng 100% tài nguyên miễn phí (web server apache, bách khoa wiki, tin tức, cửa hàng bootstrap, bảo mật parrot, mạng xã hội).
 - điện toán đám mây
 - web server apache
