@@ -1,7 +1,7 @@
-## thương mại trực tuyến brvt
+## thuong mai brvt
 
-> &#10031; Quản lý thương mại: [khương itvtbadboy](https://www.itvtbadboy.com/)<br>
-> &#10031; Nghiệp vụ: seo, an ninh mạng, điện tử
+> &#10031; Chuyên gia: [khương itvtbadboy](https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Kh%C6%B0%C6%A1ng_Itvtbadboy)<br>
+> &#10031; Lập trình: wiki, di động html5
 
 - Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
 - An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website
