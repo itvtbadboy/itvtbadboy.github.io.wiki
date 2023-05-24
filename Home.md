@@ -33,9 +33,9 @@
 - google 30GB linux
 - oracle 100GB linux
 
-### nhạc chọn lọc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)
+### nhạc chọn lọc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/music/)
 > ✯ Nhạc trẻ (vpop) - nhạc hoa (cpop) - nhạc quốc tế (pop) - nhạc hòa tấu (guzheng) chất lượng 128kps khương itvtbadboy chọn lọc.
-- [nhạc trẻ](https://www.itvtbadboy.com/music/nhac-tre-top-1-thoi.html) - Xin một lần được yêu, tiếng sáo phiêu bồng, sai lầm vẫn là anh ...
-- [nhạc hoa](https://www.itvtbadboy.com/music/nhac-hoa-top-1-thoi.html) - 7 viên kim cương, cuộc chơi vô nghĩa, đao kiếm như mộng ...
-- [nhạc quốc tế](https://www.itvtbadboy.com/music/nhac-quoc-te-top-1-thoi.html) - Circle in the sand, walking in the sun, you will find your way ...
-- [nhạc hòa tấu](https://www.itvtbadboy.com/music/nhac-hoa-tau-top-1-thoi.html) - Còn lại nhớ thương, lỗi lầm đã qua, một nhành mai ...
+- nhạc trẻ
+- nhạc hoa
+- quốc tế
+- hòa tấu
