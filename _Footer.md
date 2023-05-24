@@ -1,7 +1,7 @@
 ## thuong mai brvt
 
-> &#10031; Chuyên gia: [khương itvtbadboy](https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Kh%C6%B0%C6%A1ng_Itvtbadboy)<br>
-> &#10031; Lập trình: wiki, di động html5
+> &#10031; Quản lý: [khương itvtbadboy](https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Kh%C6%B0%C6%A1ng_Itvtbadboy)<br>
+> &#10031; Chuyên: wiki, di động html5, bảo mật
 
 - Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
 - An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website
