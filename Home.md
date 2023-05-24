@@ -55,5 +55,21 @@
 - quốc tế
 - hòa tấu
 - kiếm hiệp
-| nhạc trẻ | nhạc hoa | quốc tế |
-| ------------- | ------------- | ------------- |
+<table>
+<tr>
+<th>thông tin</th>
+<th>tư vấn</th>
+</tr>
+<tr>
+<td>họ tên: dương thành khương</td>
+<td>google <a href="https://mail.google.com/chat/u/0/#chat/space/AAAABU_-LLA" target="_blank" title="thương mại trực tuyến brvt">hangout</a></td>
+</tr>
+<tr>
+<td>điện thoại: +84 869 202 254</td>
+<td>youtube <a href="https://www.youtube.com/live_chat?v=tzdC3wWVmIQ&embed_domain=www.itvtbadboy.com" target="_blank" title="thương mại trực tuyến brvt">live</a></td>
+</tr>
+<tr>
+<td>hộp thư: <a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương mại trực tuyến brvt">khương itvtbadboy</a></td>
+<td>facebook <a href="https://m.me/khuongitvtbadboy" target="_blank" title="thương mại trực tuyến brvt">chat</a></td>
+</tr>
+</table>
