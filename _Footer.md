@@ -1,4 +1,4 @@
-## thuong mai brvt
+## thương mại brvt
 
 > &#10031; Quản lý: [khương itvtbadboy](https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Kh%C6%B0%C6%A1ng_Itvtbadboy)<br>
 > &#10031; Chuyên: lập trình, bảo mật
