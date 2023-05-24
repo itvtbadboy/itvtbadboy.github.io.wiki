@@ -3,9 +3,8 @@
 > &#10031; Quản lý: [khương itvtbadboy](https://vi.wikipedia.org/wiki/Th%C3%A0nh_vi%C3%AAn:Kh%C6%B0%C6%A1ng_Itvtbadboy)<br>
 > &#10031; Chuyên: lập trình, bảo mật
 
-- Seo: thiết kế website, dựng ma trận cdn backends thương mại trực tuyến brvt
-- An ninh mạng: kiểm tra và khắc phục lỗi anh ninh mạng trong tài nguyên website
-- Điện tử: chuẩn đoán lỗi linh kiện, liên kết lắp camera, định vị, điện năng lượng
+- Lập trình: php media wiki, di động html5, hiệu ứng seo json microdata
+- Bảo mật: linux server chống mitm bằng parrot, tường lửa let's encrypt
 
 <table>
 <tr>
