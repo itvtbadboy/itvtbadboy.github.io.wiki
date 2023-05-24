@@ -55,16 +55,14 @@
 - quốc tế
 - hòa tấu
 - kiếm hiệp
-<table>
+<table style="width: 100%;">
 <tr>
 <td>nhạc trẻ</td>
 <td>nhạc hoa</td>
-</tr>
-<tr>
 <td>quốc tế</td>
-<td>hòa tấu</td>
 </tr>
 <tr>
+<td>hòa tấu</td>
 <td>kiếm hiệp</td>
 <td></td>
 </tr>
