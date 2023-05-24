@@ -37,7 +37,7 @@
 - google 30GB linux
 - oracle 100GB linux
 
-[[https://i.pinimg.com/originals/c5/2f/3e/c52f3ee68a4a7cc9c52bbd7cb30fd558.jpg|alt=nhac chon loc]]
+[[https://i.pinimg.com/originals/c5/2f/3e/c52f3ee68a4a7cc9c52bbd7cb30fd558.jpg|alt=nhac chon loc|logo]]
 ### nhạc chọn lọc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/music/)
 > ✯ Nhạc trẻ (vpop) - nhạc hoa (cpop) - nhạc quốc tế (pop) - nhạc hòa tấu (guzheng) chất lượng 128kps khương itvtbadboy chọn lọc.
 - nhạc trẻ
