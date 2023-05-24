@@ -55,5 +55,5 @@
 - quốc tế
 - hòa tấu
 - kiếm hiệp
-nhạc trẻ | nhạc hoa | quốc tế
+| nhạc trẻ | nhạc hoa | quốc tế |
 | ------------- | ------------- | ------------- |
