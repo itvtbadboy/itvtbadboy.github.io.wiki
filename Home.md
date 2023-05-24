@@ -6,12 +6,16 @@
 > ✯ Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
 > ✯ Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
 
+<hr />
+
 [[https://www.itvtbadboy.com/image/thuong-hieu-itvtbadboy.jpg|thuong hieu top it]]
 ### thương hiệu top it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/#thuonghieutopit)
 > ✯ Thương hiệu top it là bước đệm quan trọng itvtbadboy thông qua chiến lược tiếp thị podcast bẻ khóa mọi mảnh ghép bí mật seo google carousel trao tay đối tác, tổng hợp thành tích nhắm thẳng google bing coccoc lấy về lợi ích cho mạng lưới.
 - bảo mật hai lớp
 - cân bằng tải x2
 - tiếp thị podcast
+
+<hr />
 
 [[https://www.itvtbadboy.com/image/oracle-brvt-security-header.jpg|baomat mang it]]
 ### bảo mật mạng it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/#baomatmangit)
@@ -24,12 +28,16 @@
 - bảo mật web parrot
 - top mạng xã hội ảo
 
+<hr />
+
 [[https://www.itvtbadboy.com/image/oracle-brvt-ssllab.jpg|bang vang hang it]]
 ### bảng vàng hạng it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/#bangvanghangit)
 > ✯ Bảng vàng hạng it là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc, điểm A+ là chìa khóa vàng giúp itvtbadboy kéo giãn các chính sách tiếp cận hiệu ứng seo cho phép triển khai ma trận cdn backend hiển thị theo nhiều khía cạnh.
 - lets encrypt 2048bit
 - giảm tấn công mitm
 - certificate authority
+
+<hr />
 
 [[https://www.itvtbadboy.com/image/oracle-brvt-load-balancer.jpg|ten mien top it]]
 ### tên miền top it&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.com/image/awesome.svg)](https://www.itvtbadboy.com/#tenmientopit)
@@ -47,3 +55,4 @@
 - quốc tế
 - hòa tấu
 - kiếm hiệp
+nhạc trẻ | nhạc hoa | quốc tế
