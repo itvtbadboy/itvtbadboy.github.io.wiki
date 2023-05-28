@@ -8,8 +8,10 @@
     <li><a href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
     <li><a href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
   </ul>
-</p>
+</p
+
 <hr>
+
 <h3>thương hiệu itvtbadboy</h3>
 <p>
   ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương hiệu</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
@@ -21,7 +23,9 @@
     <li><a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương hiệu itvtbadboy">it vũng tàu badboy</a></li>
   </ul>
 </p>
+
 <hr>
+
 <h3>lập trình itvtbadboy</h3>
 <p>
   ✯ Lập trình itvtbadboy chuyên tối ưu website bách khoa html5 và di động amp trên mã nguồn linux debian 64bit.
@@ -32,7 +36,9 @@
     <li><a href="https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k" target="_blank" title="lập trình itvtbadboy">quảng cáo itvtbadboy</a></li>
   </ul>
 </p>
+
 <hr>
+
 <h3>thời trang itvtbadboy</h3>
 <p>
   ✯ <a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">Thời trang</a> itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
@@ -43,6 +49,10 @@
     <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
   </ul>
 </p>
+<div class="ecsp ec-Product-558794852" itemscope itemtype="http://schema.org/Product" data-single-product-id="558794852"><div itemprop="image"></div><div class="ecsp-title" itemprop="name" content="áo dài satin nhung"></div><div itemtype="http://schema.org/Offer" itemscope itemprop="offers"><div class="ecsp-productBrowser-price ecsp-price" itemprop="price" content="3000000" data-spw-price-location="button"><div itemprop="priceCurrency" content="VND"></div></div></div><div customprop="options"></div><div customprop="qty"></div><div customprop="addtobag"></div></div>
+<script data-cfasync="false" type="text/javascript" src="https://app.ecwid.com/script.js?61164650&data_platform=singleproduct_v2" charset="utf-8"></script><script type="text/javascript">xProduct()</script>
+
 <hr>
+
 <h3>tuổi trẻ itvtbadboy</h3>
 <p>✯ <a href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">Tuổi trẻ</a> itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
