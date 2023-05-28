@@ -8,7 +8,7 @@
     <li><a href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
     <li><a href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
   </ul>
-</p
+</p>
 
 <hr>
 
