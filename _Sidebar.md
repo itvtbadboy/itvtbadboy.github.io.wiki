@@ -49,8 +49,6 @@
     <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
   </ul>
 </p>
-<div class="ecsp ec-Product-558794852" itemscope itemtype="http://schema.org/Product" data-single-product-id="558794852"><div itemprop="image"></div><div class="ecsp-title" itemprop="name" content="áo dài satin nhung"></div><div itemtype="http://schema.org/Offer" itemscope itemprop="offers"><div class="ecsp-productBrowser-price ecsp-price" itemprop="price" content="3000000" data-spw-price-location="button"><div itemprop="priceCurrency" content="VND"></div></div></div><div customprop="options"></div><div customprop="qty"></div><div customprop="addtobag"></div></div>
-<script data-cfasync="false" type="text/javascript" src="https://app.ecwid.com/script.js?61164650&data_platform=singleproduct_v2" charset="utf-8"></script><script type="text/javascript">xProduct()</script>
 
 <hr>
 
