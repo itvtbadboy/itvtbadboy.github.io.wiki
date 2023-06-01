@@ -12,9 +12,9 @@
 
 <hr>
 
-<h3>thương hiệu itvtbadboy</h3>
+<h3>thương mại itvtbadboy</h3>
 <p>
-  ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương hiệu</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
+  ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương mại</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
   <ul>
     <li>khương itvtbadboy</li>
     <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương hiệu itvtbadboy">thời trang satin brvt</a></li>
