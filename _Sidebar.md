@@ -17,10 +17,10 @@
   ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương mại</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
   <ul>
     <li>khương itvtbadboy</li>
-    <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="thương hiệu itvtbadboy">thời trang satin brvt</a></li>
+    <li><a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thương mại itvtbadboy">thời trang satin brvt</a></li>
     <li>56 Nguyễn hữu huân</li>
-    <li><a href="https://zalo.me/0869202254" target="_blank" title="thương hiệu itvtbadboy">(+84) 869-202-254</a></li>
-    <li><a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương hiệu itvtbadboy">it vũng tàu badboy</a></li>
+    <li><a href="https://zalo.me/0869202254" target="_blank" title="thương mại itvtbadboy">(+84) 869-202-254</a></li>
+    <li><a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương mại itvtbadboy">it vũng tàu badboy</a></li>
   </ul>
 </p>
 
