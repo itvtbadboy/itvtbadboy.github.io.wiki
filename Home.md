@@ -63,7 +63,7 @@
 
 <hr />
 
-[[https://www.itvtbadboy.com/image/thuong-hieu-itvtbadboy.jpg|thuong hieu top it]]
+[[https://www.itvtbadboy.com/wiki/images/b/bd/Thuong-hieu-itvtbadboy.jpg|thuong hieu top it]]
 
 ### thương hiệu it badboy&nbsp;&nbsp;&nbsp;[![thương hiệu it badboy](https://www.itvtbadboy.com/image/google.svg)](https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw)
 > ✯ Thương hiệu it badboy là bước đệm quan trọng itvtbadboy thông qua chiến lược tiếp thị podcast bẻ khóa mọi mảnh ghép bí mật seo google carousel trao tay đối tác, tổng hợp thành tích nhắm thẳng google bing coccoc lấy về lợi ích cho mạng lưới.
