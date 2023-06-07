@@ -87,7 +87,7 @@
 
 <hr />
 
-[[https://www.itvtbadboy.com/image/oracle-brvt-ssllab.jpg|bang vang hang it]]
+[[https://www.itvtbadboy.com/wiki/images/0/06/Oracle-brvt-ssllab.jpg|bang vang hang it]]
 
 ### bảng vàng it badboy&nbsp;&nbsp;&nbsp;[![bảng vàng it badboy](https://www.itvtbadboy.com/image/google.svg)](https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k)
 > ✯ Bảng vàng it badboy là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc, điểm A+ là chìa khóa vàng giúp itvtbadboy kéo giãn các chính sách tiếp cận hiệu ứng seo cho phép triển khai ma trận cdn backend hiển thị theo nhiều khía cạnh.
