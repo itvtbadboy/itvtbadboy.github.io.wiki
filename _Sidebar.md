@@ -1,5 +1,5 @@
 <h2>itvtbadboy</h2>
-<h3><a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">công nghệ</a> itvtbadboy</h3>
+<h3><a rel="tag" href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">công nghệ</a> itvtbadboy</h3>
 <p>
   ✯ Công nghệ itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
   <ul>
@@ -12,7 +12,7 @@
 
 <hr>
 
-<h3><a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">thương mại</a> itvtbadboy</h3>
+<h3><a rel="tag" href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">thương mại</a> itvtbadboy</h3>
 <p>
   ✯ Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
   <ul>
@@ -39,7 +39,7 @@
 
 <hr>
 
-<h3><a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">thời trang</a> itvtbadboy</h3>
+<h3><a rel="tag" href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">thời trang</a> itvtbadboy</h3>
 <p>
   ✯ Thời trang itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
   <ul>
@@ -52,5 +52,5 @@
 
 <hr>
 
-<h3><a href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">tuổi trẻ</a> itvtbadboy</h3>
+<h3><a rel="tag" href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">tuổi trẻ</a> itvtbadboy</h3>
 <p>✯ Tuổi trẻ itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
