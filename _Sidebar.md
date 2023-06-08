@@ -3,15 +3,8 @@
 <div class="hlisting">
   <div class="item hentry">
     <h3 class="entry-title"><a rel="tag" href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">Áo dài</a> satin nhung</h3>
-    <p class="entry-content">Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.
-      <ul>
-        <li><a rel="bookmark" href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
-        <li><a rel="bookmark" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
-        <li><a rel="bookmark" href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
-        <li><a rel="bookmark" href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
-      </ul>
-    </p>
-    <img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%"/>
+    <p class="entry-content">Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.</p>
+    <img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%" height="120px"/>
   </div>
 
 <hr>
