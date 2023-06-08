@@ -28,16 +28,12 @@
 
 ### satin nhung sang trọng&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
-- Cổ điển sang trọng
 
 <table style="width: 100%;">
+  <th>cổ điển sang trọng</th>
   <tr>
     <td style="width: 50%;"><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td>
     <td><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td>
-    <td><img src="https://www.itvtbadboy.com/wiki/images/b/be/Ao-dai-satin-nhung-do-co-dien.jpg" width="100%" height="100px" /></td>
-    <td><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="100%" height="100px" /></td>
-  </tr>
-  <tr>
     <td><img src="https://www.itvtbadboy.com/wiki/images/b/be/Ao-dai-satin-nhung-do-co-dien.jpg" width="100%" height="100px" /></td>
     <td><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="100%" height="100px" /></td>
   </tr>
