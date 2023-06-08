@@ -3,7 +3,7 @@
 <div class="hlisting">
   <div class="item hentry">
     <div class="author vcard" align="center">
-      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Áo dài satin thời trang lấy nền tảng blogger làm trọng tâm, oracle cloud làm ma trận cdn backend di động amp liên kết quảng cáo 0 đồng pinterest youtube twitter tumblr linkedin, instagram tạo qrcode nhóm sản phẩm tương tác facebook market place và whatsapp business bán hàng trực tuyến, đặc biệt google my map là tủ trưng bày áo dài thời trang toàn cầu" />
+      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Áo dài satin trắng itvtbadboy đột phá từ khóa thời trang chất liệu lụa satin trên nền trắng, thiết kế cổ điển sáng bóng hay trong suốt tinh khôi với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình thiếu nữ" />
       <a class="fn url" rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="áo dài satin">
         <span class="category">áo dài</span> satin itvtbadboy
       </a>
