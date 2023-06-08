@@ -30,7 +30,7 @@
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
 
 <table style="width: 100%;">
-  <thead>cổ điển sang trọng</thead>
+  <thead style="text-align: center;">cổ điển sang trọng</thead>
   <tbody>
     <tr>
       <td style="width: 25%;"><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td>
