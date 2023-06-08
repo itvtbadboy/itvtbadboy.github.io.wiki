@@ -20,7 +20,6 @@
 </div>
 
 ## áo dài satin nhung&nbsp;&nbsp;&nbsp;[![áo dài satin nhung](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
-
 Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.
 
 <hr />
@@ -31,6 +30,10 @@
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
 - Cổ điển sang trọng
 
+<table style="width: 100%;">
+  <tr style="width: 50%;"><td><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td></tr>
+  <tr style="width: 50%;"><td><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td></tr>
+</table>
 <hr />
 
 <img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="center" width="100%" height="500px"/>
