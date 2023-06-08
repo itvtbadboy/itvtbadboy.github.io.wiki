@@ -1,7 +1,7 @@
 <h2>itvtbadboy</h2>
-<h3>công nghệ itvtbadboy</h3>
+<h3><a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">công nghệ</a> itvtbadboy</h3>
 <p>
-  ✯ <a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">Công nghệ</a> itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
+  ✯ Công nghệ itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
   <ul>
     <li><a href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
     <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
@@ -12,9 +12,9 @@
 
 <hr>
 
-<h3>thương mại itvtbadboy</h3>
+<h3><a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">thương mại</a> itvtbadboy</h3>
 <p>
-  ✯ <a href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="thương hiệu itvtbadboy">Thương mại</a> itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
+  ✯ Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
   <ul>
     <li>khương itvtbadboy</li>
     <li><a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thương mại itvtbadboy">thời trang satin brvt</a></li>
@@ -39,9 +39,9 @@
 
 <hr>
 
-<h3>thời trang itvtbadboy</h3>
+<h3><a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">thời trang</a> itvtbadboy</h3>
 <p>
-  ✯ <a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thời trang itvtbadboy">Thời trang</a> itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
+  ✯ Thời trang itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
   <ul>
     <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-trang-satin.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
     <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
@@ -52,5 +52,5 @@
 
 <hr>
 
-<h3>tuổi trẻ itvtbadboy</h3>
-<p>✯ <a href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">Tuổi trẻ</a> itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
+<h3><a href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">tuổi trẻ</a> itvtbadboy</h3>
+<p>✯ Tuổi trẻ itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
