@@ -2,14 +2,14 @@
 
 <div class="hlisting">
   <div class="item hentry">
-    <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+thoi+trang&title=Special%3ASearch&go=Go" target="_blank" title="áo dài thời trang">Áo dài</a> thời trang</h3>
-    <p class="entry-content">✯ Áo dài thời trang satin tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
     <div class="author vcard">
       <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Áo dài thời trang satin lấy nền tảng blogger làm trọng tâm, oracle cloud làm ma trận cdn backend di động amp liên kết quảng cáo 0 đồng pinterest youtube twitter tumblr linkedin, instagram tạo qrcode nhóm sản phẩm tương tác facebook market place và whatsapp business bán hàng trực tuyến, đặc biệt google my map là tủ trưng bày áo dài thời trang toàn cầu" />
       <a class="fn url" rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" title="áo dài thời trang">
         <h4><span class="category">áo dài</span> thời trang</h4>
       </a>
     </div>
+    <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+thoi+trang&title=Special%3ASearch&go=Go" target="_blank" title="áo dài thời trang">Áo dài</a> thời trang</h3>
+    <p class="entry-content">✯ Áo dài thời trang satin tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
   </div>
 
 <hr>
