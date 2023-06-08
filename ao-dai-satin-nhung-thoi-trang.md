@@ -7,14 +7,14 @@
 <div class="item hentry">
   <div class="author vcard">
     <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="center" width="100%" height="500px"/>
-    <div style="display: none;">
+    <div display="none">
       <span class="fn"><span class="category">áo dài</span> satin nhung</span>
       <a class="url" href="https://github.com/itvtbadboy/itvtbadboy.github.io/wiki/ao-dai-satin-nhung-thoi-trang#satin-nhung-sang-tr%E1%BB%8Dng"></a>
       <span class="published">Jun 08, 2023</span> <span class="updated">Jun 08, 2023</span>
     </div>
   </div>
 
-  ### <span class="entry-title">satin nhung sang trọng</span>&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
+  ### satin nhung sang trọng&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
   > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
 
   <table width="100%" align="center">
