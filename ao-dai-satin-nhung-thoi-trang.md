@@ -1,8 +1,6 @@
 <div class="hlisting">
 
-<h2>áo dài satin nhung</h2>
-
-[![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
+<h2>áo dài satin nhung</h2> [![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.
 
 <hr />
