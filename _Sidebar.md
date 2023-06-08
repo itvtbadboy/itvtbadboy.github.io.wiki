@@ -5,10 +5,8 @@
     <h3 class="entry-title"><a rel="tag" href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">Áo dài</a> thời trang</h3>
     <p class="entry-content">✯ Áo dài thời trang satin nhung itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu, thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.</p>
     <div class="author vcard">
-      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%" height="170px" /><br>
+      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="Thời trang áo dài satin nhung thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ)" align="center" width="100%" height="170px" /><br>
       <a class="fn url" itemprop="url" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-nhung-satin.html#satinnhungsangtrong" title="thời trang áo dài nhung satin"><span class="category">satin nhung</span> sang trọng</a>
-      <img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="right" width="58px" height="58px" alt="Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ" />
-      <img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="right" width="58px" height="58px" alt="Áo dài satin nhung thời trang thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ)" />
     </div>
   </div>
 
