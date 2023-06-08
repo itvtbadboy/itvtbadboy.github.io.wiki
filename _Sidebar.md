@@ -5,7 +5,7 @@
     <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+thoi+trang&title=Special%3ASearch&go=Go" target="_blank" title="áo dài thời trang">Áo dài</a> thời trang</h3>
     <p class="entry-content">✯ Áo dài thời trang satin nhung itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu, <span class="entry-summary">thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
     <div class="author vcard">
-      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" alt="Thời trang áo dài satin nhung thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ)" align="center" width="100%" height="170px" /><br>
+      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Thời trang áo dài satin nhung thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ)" /><br>
       <a class="fn url" rel="bookmark" href="https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852" title="thời trang áo dài nhung satin">
         <h4><span class="category">áo dài</span> thời trang</h4>
       </a>
