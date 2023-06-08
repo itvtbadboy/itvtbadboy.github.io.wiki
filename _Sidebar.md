@@ -3,10 +3,10 @@
 <p>
   ✯ Công nghệ itvtbadboy top 4 tiềm năng it là tên miền thương hiệu bảo mật xếp hạng chi phí siêu thấp.
   <ul>
-    <li><a href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
-    <li><a href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
-    <li><a href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
-    <li><a href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
+    <li><a rel="bookmark" href="https://www.youtube.com/watch?v=cEb0dbBQT-w" target="_blank" title="công nghệ itvtbadboy">công nghệ backends</a></li>
+    <li><a rel="bookmark" href="https://www.youtube.com/watch?v=r1Bsq_bQVVo" target="_blank" title="công nghệ itvtbadboy">công nghệ seo 13 đô</a></li>
+    <li><a rel="bookmark" href="https://www.youtube.com/watch?v=KV7H0tv0gaM" target="_blank" title="công nghệ itvtbadboy">công nghệ quảng cáo</a></li>
+    <li><a rel="bookmark" href="https://www.youtube.com/watch?v=pTFVuBS1Y_k" target="_blank" title="công nghệ itvtbadboy">thời trang áo dài satin</a></li>
   </ul>
 </p>
 
@@ -17,10 +17,10 @@
   ✯ Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
   <ul>
     <li>khương itvtbadboy</li>
-    <li><a href="https://itvtbadboy.blogspot.com/" target="_blank" title="thương mại itvtbadboy">thời trang satin brvt</a></li>
+    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/" target="_blank" title="thương mại itvtbadboy">thời trang satin brvt</a></li>
     <li>56 Nguyễn hữu huân</li>
-    <li><a href="https://zalo.me/0869202254" target="_blank" title="thương mại itvtbadboy">(+84) 869-202-254</a></li>
-    <li><a href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương mại itvtbadboy">it vũng tàu badboy</a></li>
+    <li><a rel="bookmark" href="https://zalo.me/0869202254" target="_blank" title="thương mại itvtbadboy">(+84) 869-202-254</a></li>
+    <li><a rel="bookmark" href="mailto:itvtbadboy@gmail.com" target="_blank" title="thương mại itvtbadboy">it vũng tàu badboy</a></li>
   </ul>
 </p>
 
@@ -30,10 +30,10 @@
 <p>
   ✯ Lập trình itvtbadboy chuyên tối ưu website bách khoa html5 và di động amp trên mã nguồn linux debian 64bit.
   <ul>
-    <li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="lập trình itvtbadboy">ảnh đẹp itvtbadboy</a></li>
-    <li><a href="https://www.youtube.com/@thuongmaibrvt/community" target="_blank" title="lập trình itvtbadboy">cảm hứng itvtbadboy</a></li>
-    <li><a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw" target="_blank" title="lập trình itvtbadboy">tin nóng itvtbadboy</a></li>
-    <li><a href="https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k" target="_blank" title="lập trình itvtbadboy">quảng cáo itvtbadboy</a></li>
+    <li><a rel="bookmark" href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="lập trình itvtbadboy">ảnh đẹp itvtbadboy</a></li>
+    <li><a rel="bookmark" href="https://www.youtube.com/@thuongmaibrvt/community" target="_blank" title="lập trình itvtbadboy">cảm hứng itvtbadboy</a></li>
+    <li><a rel="bookmark" href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw" target="_blank" title="lập trình itvtbadboy">tin nóng itvtbadboy</a></li>
+    <li><a rel="bookmark" href="https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k" target="_blank" title="lập trình itvtbadboy">quảng cáo itvtbadboy</a></li>
   </ul>
 </p>
 
@@ -43,10 +43,10 @@
 <p>
   ✯ Thời trang itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
   <ul>
-    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-trang-satin.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
-    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
-    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
-    <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
+    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-trang-satin.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
+    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
+    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
+    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
   </ul>
 </p>
 
