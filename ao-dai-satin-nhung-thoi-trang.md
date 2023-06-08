@@ -1,5 +1,5 @@
-<img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="right" width="58px" height="58px" alt="satin nhung sang trong" />
-<img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="right" width="58px" height="58px" alt="thoi trang ao dai nu" />
+<img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="right" width="58px" height="58px" alt="Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ" />
+<img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="right" width="58px" height="58px" alt="Áo dài satin nhung thời trang thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ)" />
 
 ## áo dài satin nhung&nbsp;&nbsp;&nbsp;[![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 
