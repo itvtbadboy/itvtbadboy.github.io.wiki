@@ -31,8 +31,14 @@
 - Cổ điển sang trọng
 
 <table style="width: 100%;">
-  <tr style="width: 50%;"><td><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td></tr>
-  <tr style="width: 50%;"><td><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td></tr>
+  <tr style="width: 50%;">
+    <td><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td>
+    <td><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td>
+  </tr>
+  <tr style="width: 50%;">
+    <td><img src="https://www.itvtbadboy.com/wiki/images/b/be/Ao-dai-satin-nhung-do-co-dien.jpg" width="100%" height="100px" /></td>
+    <td><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="100%" height="100px" /></td>
+  </tr>
 </table>
 <hr />
 
