@@ -5,10 +5,8 @@
     <h3 class="entry-title"><a rel="tag" href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="công nghệ itvtbadboy">Áo dài</a> thời trang</h3>
     <p class="entry-content">Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.</p>
     <div class="author vcard">
-      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%" height="170px"/>
-      <div style="display: none;">
-        <span class="fn"><span class="category">satin nhung</span> sang trọng</span> <a class="url" itemprop="url" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-nhung-satin.html#satinnhungsangtrong" title="thời trang áo dài nhung satin"></a>
-      </div>
+      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%" height="170px" /><br>
+      <a class="fn url" itemprop="url" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-ao-dai-nhung-satin.html#satinnhungsangtrong" title="thời trang áo dài nhung satin"><span class="category">satin nhung</span> sang trọng</a>
     </div>
   </div>
 
