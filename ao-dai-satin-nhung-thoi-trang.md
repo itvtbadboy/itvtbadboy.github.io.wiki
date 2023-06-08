@@ -8,7 +8,7 @@
 <div class="item hentry">
   <div class="author vcard">
     <img class="photo" src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="center" width="100%" height="500px"/>
-    <div display="none">
+    <div style="display: none;">
       <span class="fn"><span class="category">áo dài</span> satin nhung</span>
       <a class="url" href="https://github.com/itvtbadboy/itvtbadboy.github.io/wiki/ao-dai-satin-nhung-thoi-trang#satin-nhung-sang-tr%E1%BB%8Dng"></a>
       <span class="published">Jun 08, 2023</span> <span class="updated">Jun 08, 2023</span>
