@@ -1,6 +1,8 @@
 <div class="hlisting">
 
-## áo dài satin nhung&nbsp;&nbsp;&nbsp;[![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
+<h2>áo dài satin nhung</h2>
+
+[![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.
 
 <hr />
@@ -11,7 +13,7 @@
     <div style="display: none;">
       <span class="fn"><span class="category">áo dài</span> satin nhung</span>
       <a class="url" href="https://github.com/itvtbadboy/itvtbadboy.github.io/wiki/ao-dai-satin-nhung-thoi-trang#satin-nhung-sang-tr%E1%BB%8Dng"></a>
-      <span class="published">Jun 08, 2023</span> <span class="updated">Jun 08, 2023</span>
+      <span class="published updated">Jun 08, 2023</span>
     </div>
   </div>
 
