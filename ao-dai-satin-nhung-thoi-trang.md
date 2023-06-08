@@ -24,7 +24,7 @@
 
 <hr />
 
-<img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="center" width="100%" height="500px"/>
+<img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" alt="satin nhung sang trong" align="center" width="100%" height="500px"/>
 
 ### satin nhung sang trọng&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
@@ -42,7 +42,7 @@
 </table>
 <hr />
 
-<img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="center" width="100%" height="500px"/>
+<img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" alt="thoi trang ao dai nu" align="center" width="100%" height="500px"/>
 
 ### thời trang áo dài nữ&nbsp;&nbsp;&nbsp;[![thời trang áo dài nữ](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 > ✯ Áo dài satin nhung thời trang thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ).
