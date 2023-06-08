@@ -19,14 +19,14 @@
   </div>
 </div>
 
-## áo dài satin nhung&nbsp;&nbsp;&nbsp;[![áo dài satin nhung](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
+## áo dài satin nhung&nbsp;&nbsp;&nbsp;[![áo dài satin nhung](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 Áo dài satin nhung thời trang itvtbadboy đột phá từ khóa chất liệu lụa satin trên nền nhung đa sắc màu.
 
 <hr />
 
 <img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" align="center" width="100%" height="500px"/>
 
-### satin nhung sang trọng&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/wiki/images/7/72/Logo_itvtbadboy.png)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
+### satin nhung sang trọng&nbsp;&nbsp;&nbsp;[![satin nhung sang trọng](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
 
 <table width="100%" align="center">
@@ -44,7 +44,7 @@
 
 <img src="https://www.itvtbadboy.com/wiki/images/7/70/Ao-dai-satin-nhung-hong.jpg" align="center" width="100%" height="500px"/>
 
-### thời trang áo dài nữ&nbsp;&nbsp;&nbsp;[![thời trang áo dài nữ](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
+### thời trang áo dài nữ&nbsp;&nbsp;&nbsp;[![thời trang áo dài nữ](https://www.itvtbadboy.com/image/awesome.svg)](https://itvtbadboy.company.site/products/ao-dai-satin-nhung-p558794852)
 > ✯ Áo dài satin nhung thời trang thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ).
 
 <table width="100%" align="center">
