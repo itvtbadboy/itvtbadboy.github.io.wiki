@@ -33,7 +33,7 @@
 <table style="width: 100%;">
   <tr>
     <td style="width: 50%;"><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td>
-    <td style="width: 50%;"><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td>
+    <td><img src="https://www.itvtbadboy.com/wiki/images/b/b3/Ao-dai-satin-nhung-do-bong.jpg" width="100%" height="100px" /></td>
   </tr>
   <tr>
     <td><img src="https://www.itvtbadboy.com/wiki/images/b/be/Ao-dai-satin-nhung-do-co-dien.jpg" width="100%" height="100px" /></td>
