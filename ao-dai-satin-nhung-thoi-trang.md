@@ -30,7 +30,7 @@
 > ✯ Áo dài satin nhung thời trang thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.
 
 <table width="100%" align="center">
-  <thead><div align="center"><h3>cổ điển sang trọng</h3></div></thead>
+  <thead><div align="center">cổ điển sang trọng</div></thead>
   <tbody>
     <tr>
       <td width="25%"><img src="https://www.itvtbadboy.com/wiki/images/f/f1/Ao-dai-satin-nhung-do-bordeaux.jpg" width="100%" height="100px" /></td>
@@ -46,4 +46,15 @@
 
 ### thời trang áo dài nữ&nbsp;&nbsp;&nbsp;[![thời trang áo dài nữ](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
 > ✯ Áo dài satin nhung thời trang thiết kế đa dạng phá cách website thương mại áo dài nhung thông dụng cho mọi lứa tuổi (thiếu nữ, phụ nữ).
-- Quý phái nữ tính
+
+<table width="100%" align="center">
+  <thead><div align="center">quý phái nữ tính</div></thead>
+  <tbody>
+    <tr>
+      <td width="25%"><img src="https://www.itvtbadboy.com/wiki/images/0/0c/Ao-dai-satin-nhung-do-min.jpg" width="100%" height="100px" /></td>
+      <td width="25%"><img src="https://www.itvtbadboy.com/wiki/images/4/42/Ao-dai-satin-nhung-tim.jpg" width="100%" height="100px" /></td>
+      <td width="25%"><img src="https://www.itvtbadboy.com/wiki/images/4/4b/Ao-dai-satin-nhung-den.jpg" width="100%" height="100px" /></td>
+      <td width="25%"><img src="https://www.itvtbadboy.com/wiki/images/8/83/Ao-dai-satin-nhung-xanh.jpg" width="100%" height="100px" /></td>
+    </tr>
+  </tbody>
+</table>
