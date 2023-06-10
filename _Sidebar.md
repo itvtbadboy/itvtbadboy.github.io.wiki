@@ -14,11 +14,6 @@
       <tr>
         <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
         <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
         <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
       </tr>
     </table></div>
