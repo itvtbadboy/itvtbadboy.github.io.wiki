@@ -1,4 +1,4 @@
-<img src="https://www.itvtbadboy.com/wiki/images/0/0e/Podcast.jpg" align="right" width="58px" height="58px" alt="It vũng tàu badboy thời trang công nghệ lập trình di động miễn phí dịch vụ bảo mật thương hiệu quảng cáo áo dài quần vớ váy đầm tuổi trẻ" />
+[<img src="https://www.itvtbadboy.com/wiki/images/0/0e/Podcast.jpg" align="right" width="58px" height="58px" alt="It vũng tàu badboy thời trang công nghệ lập trình di động miễn phí dịch vụ bảo mật thương hiệu quảng cáo áo dài quần vớ váy đầm tuổi trẻ" />
 <img src="https://www.itvtbadboy.com/wiki/images/b/bd/Thuong-hieu-itvtbadboy.jpg" align="right" width="58px" height="58px" alt="Thương hiệu it badboy là bước đệm quan trọng itvtbadboy thông qua chiến lược tiếp thị podcast bẻ khóa mọi mảnh ghép bí mật seo google carousel trao tay đối tác, tổng hợp thành tích nhắm thẳng google bing coccoc lấy về lợi ích cho mạng lưới" />
 <img src="https://www.itvtbadboy.com/wiki/images/c/ce/Oracle-brvt-security-header.jpg" align="right" width="58px" height="58px" alt="Bảo mật it badboy là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm phát triển nền tảng điện toán đám mây tiếp thị toàn cầu sử dụng 100% tài nguyên miễn phí (web server apache, bách khoa wiki, tin tức, cửa hàng bootstrap, bảo mật parrot, mạng xã hội)" />
 <img src="https://www.itvtbadboy.com/wiki/images/0/06/Oracle-brvt-ssllab.jpg" align="right" width="58px" height="58px" alt="Bảng vàng it badboy là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc, điểm A+ là chìa khóa vàng giúp itvtbadboy kéo giãn các chính sách tiếp cận hiệu ứng seo cho phép triển khai ma trận cdn backend hiển thị theo nhiều khía cạnh" />
@@ -65,3 +65,4 @@
 - quốc tế
 - hòa tấu
 - kiếm hiệp
+](https://itvtbadboy.github.io/thoi-trang/ao-dai-satin-nhung.html)
