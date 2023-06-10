@@ -12,9 +12,9 @@
     <p class="entry-content">✯ Áo dài satin thời trang tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
     <div align="center"><table width="100%">
       <tr>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
-        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="88px" height="88px" alt="ao dai satin" /></th>
+        <th><img src="https://www.itvtbadboy.com/wiki/images/3/3e/Ao-dai-satin-nhung-do-hoa.jpg" width="80px" height="80px" alt="ao dai satin" /></th>
+        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="80px" height="80px" alt="ao dai satin" /></th>
+        <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="80px" height="80px" alt="ao dai satin" /></th>
       </tr>
     </table></div>
   </div>
