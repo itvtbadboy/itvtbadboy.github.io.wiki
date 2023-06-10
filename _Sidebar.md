@@ -2,14 +2,8 @@
 
 <div class="hlisting">
   <div class="item hentry">
-    <div class="author vcard" align="center" style="position: relative;">
+    <div class="author vcard" align="center">
       <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Áo dài satin trắng itvtbadboy đột phá từ khóa thời trang chất liệu lụa satin trên nền trắng, thiết kế cổ điển sáng bóng hay trong suốt tinh khôi với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình thiếu nữ" />
-      <div align="center" style="position: absolute; bottom: 3px; left: 10px;"><table width="100%">
-        <tr>
-          <th><img src="https://www.itvtbadboy.com/wiki/images/1/1f/Ao-dai-satin-nhung-do.jpg" width="55px" height="70px" alt="ao dai satin" /></th>
-          <th><img src="https://www.itvtbadboy.com/wiki/images/e/e4/Ao-dai-satin-xanh-la-min.jpg" width="55px" height="70px" alt="ao dai satin" /></th>
-        </tr>
-      </table></div>
       <a class="fn url" rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="áo dài satin">
         <span class="category">áo dài</span> satin itvtbadboy
       </a>
