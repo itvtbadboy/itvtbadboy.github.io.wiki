@@ -8,7 +8,7 @@
         <span class="category">áo dài</span> satin itvtbadboy
       </a>
     </div>
-    <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+thoi+trang&title=Special%3ASearch&go=Go" target="_blank" title="áo dài satin">áo dài</a> satin</h3>
+    <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+satin&title=Special%3ASearch&go=Go" target="_blank" title="áo dài satin">áo dài</a> satin</h3>
     <p class="entry-content">✯ Áo dài satin thời trang tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
   </div>
 
