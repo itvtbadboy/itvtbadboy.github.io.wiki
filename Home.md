@@ -23,7 +23,7 @@
 
 <hr />
 
-[[https://www.itvtbadboy.com/image/oracle-brvt-security-header.jpg|baomat mang it]]
+[[https://www.itvtbadboy.com/wiki/images/c/ce/Oracle-brvt-security-header.jpg|baomat mang it]]
 
 ### bảo mật it badboy&nbsp;&nbsp;&nbsp;[![bảo mật it badboy](https://www.itvtbadboy.com/image/google.svg)](https://groups.google.com/g/itvtbadboy)
 > ✯ Bảo mật it badboy là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm phát triển nền tảng điện toán đám mây tiếp thị toàn cầu sử dụng 100% tài nguyên miễn phí (web server apache, bách khoa wiki, tin tức, cửa hàng bootstrap, bảo mật parrot, mạng xã hội).
@@ -47,7 +47,7 @@
 
 <hr />
 
-[[https://www.itvtbadboy.com/image/oracle-brvt-load-balancer.jpg|ten mien top it]]
+[[https://www.itvtbadboy.com/wiki/images/e/e2/Oracle-brvt-load-balancer.jpg|ten mien top it]]
 
 ### tên miền it badboy&nbsp;&nbsp;&nbsp;[![tên miền it badboy](https://www.itvtbadboy.com/image/google.svg)](https://didong.itvtbadboy.com/)
 > ✯ Tên miền it badboy có dung lượng lưu trữ chênh lệch từ 30GB tới 100GB, itvtbadboy chọn lọc ra 2 nền tảng tiêu chuẩn giúp trải nghiệm thực hành và hoàn hảo cho xây dựng kinh doanh từ 4 thương hiệu đứng đầu thế giới (google ce - oracle cloud - amazon aws - microsoft azure).
