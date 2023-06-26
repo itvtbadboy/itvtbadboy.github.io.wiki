@@ -58,8 +58,22 @@
     </ul>
   </div>
 
-<hr>
+  <hr>
 
-<h3><a rel="tag" href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">tuổi trẻ</a> itvtbadboy</h3>
-<p>✯ Tuổi trẻ itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh.</p>
+  <div class="item hentry">
+    <div class="author vcard" align="center">
+      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/3/35/Tuoi-tre-itbadboy.jpg" align="center" width="100%" height="250px" alt="Tuổi trẻ itvtbadboy chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh" />
+      <a class="fn url" rel="bookmark" href="https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon" target="_blank" title="tuổi trẻ itvtbadboy">
+        <span class="category">tuổi trẻ</span> itvtbadboy
+      </a>
+    </div>
+    <h3 class="entry-title">tuổi trẻ itvtbadboy</h3>
+    <p class="entry-content">✯ Tuổi trẻ itvtbadboy <span class="entry-summary">chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh</span>.</p>
+    <ul>
+      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/p/ao-dai.html" target="_blank" title="tuổi trẻ itvtbadboy">thời trang áo dài</a></li>
+      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="tuổi trẻ itvtbadboy">thời trang váy ngắn</a></li>
+      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="tuổi trẻ itvtbadboy">thời trang vớ da</a></li>
+      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="tuổi trẻ itvtbadboy">thời trang đồ lót</a></li>
+    </ul>
+  </div>
 </div>
