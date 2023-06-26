@@ -57,16 +57,6 @@
       <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
     </ul>
   </div>
-<h3><a rel="tag" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="thời trang itvtbadboy">thời trang</a> itvtbadboy</h3>
-<p>
-  ✯ Thời trang itvtbadboy thiết kế google blogger quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo chuyên nghiệp.
-  <ul>
-    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/p/ao-dai.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
-    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
-    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
-    <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
-  </ul>
-</p>
 
 <hr>
 
