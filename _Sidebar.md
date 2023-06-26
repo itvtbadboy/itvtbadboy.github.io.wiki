@@ -51,10 +51,10 @@
     <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=thoi+trang&title=Special%3ASearch&go=Go" target="_blank" title="thời trang itvtbadboy">thời trang</a> itvtbadboy</h3>
     <p class="entry-content">✯ Thời trang itvtbadboy thiết kế google blogger <span class="entry-summary">quảng cáo áo dài vớ váy đầm đồ lót ngủ quần áo</span> chuyên nghiệp.</p>
     <ul>
-      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/p/ao-dai.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
-      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
-      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
-      <li><a rel="bookmark" href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
+      <li><a href="https://itvtbadboy.blogspot.com/p/ao-dai.html" target="_blank" title="thời trang itvtbadboy">thời trang áo dài</a></li>
+      <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vay-ngan-luoi-trang-xanh-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang váy ngắn</a></li>
+      <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-vo-da-luoi-den-bong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang vớ da</a></li>
+      <li><a href="https://itvtbadboy.blogspot.com/2023/05/thoi-trang-do-lot-luoi-hong-trong-wangyuchun.html" target="_blank" title="thời trang itvtbadboy">thời trang đồ lót</a></li>
     </ul>
   </div>
 
@@ -70,10 +70,10 @@
     <h3 class="entry-title">tuổi trẻ itvtbadboy</h3>
     <p class="entry-content">✯ Tuổi trẻ itvtbadboy <span class="entry-summary">chia sẻ các ca khúc top 1 thời thể loại nhạc hoa nhạc trẻ nhạc quốc tế nhạc hòa tấu đàn tranh</span>.</p>
     <ul>
-      <li><a rel="bookmark" href="https://www.itvtbadboy.com/music/nhac-hoa-tau-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">hòa tấu</a></li>
-      <li><a rel="bookmark" href="https://www.itvtbadboy.com/music/nhac-hoa-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">nhạc hoa</a></li>
-      <li><a rel="bookmark" href="https://www.itvtbadboy.com/music/nhac-quoc-te-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">quốc tế</a></li>
-      <li><a rel="bookmark" href="https://www.itvtbadboy.com/music/nhac-tre-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">nhạc trẻ</a></li>
+      <li><a href="https://www.itvtbadboy.com/music/nhac-hoa-tau-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">hòa tấu</a></li>
+      <li><a href="https://www.itvtbadboy.com/music/nhac-hoa-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">nhạc hoa</a></li>
+      <li><a href="https://www.itvtbadboy.com/music/nhac-quoc-te-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">quốc tế</a></li>
+      <li><a href="https://www.itvtbadboy.com/music/nhac-tre-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">nhạc trẻ</a></li>
     </ul>
   </div>
 </div>
