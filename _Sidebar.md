@@ -1,6 +1,20 @@
 <h2>it vũng tàu badboy</h2>
 
-<div class="hlisting">
+<img src="https://wiki.thuongmai.blog/images/a/a8/Wikibadboy-acb.png" align="center" width="100%" height="250px" alt="itvtbadboy" />
+<h3><a rel="tag" href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="itvtbadboy">thương mại</a></h3>
+<p>
+	Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
+	<ul>
+		<li>khương itvtbadboy</li>
+		<li><a rel="bookmark" href="https://blog.itvtbadboy.io.vn/" target="_blank" title="itvtbadboy">top thời trang satin</a></li>
+		<li>Nguyễn hữu huân</li>
+		<li><a rel="bookmark" href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
+		<li><a rel="bookmark" href="mailto:itvtbadboy@gmail.com" target="_blank" title="itvtbadboy">it vũng tàu badboy</a></li>
+	</ul>
+</p>
+
+<hr>
+
 <div align="center">
 	<img src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="itvtbadboy" />
 	<a rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="áo dài satin">
@@ -9,20 +23,6 @@
 </div>
 <h3><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+satin&title=Special%3ASearch&go=Go" target="_blank" title="itvtbadboy">áo dài satin</a></h3>
 <p>Áo dài satin thời trang tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ.</p>
-
-  <hr>
-
-<h3><a rel="tag" href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="itvtbadboy">thương mại</a></h3>
-<p>
-  Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
-  <ul>
-    <li>khương itvtbadboy</li>
-    <li><a rel="bookmark" href="https://blog.itvtbadboy.io.vn/" target="_blank" title="itvtbadboy">top thời trang satin</a></li>
-    <li>Nguyễn hữu huân</li>
-    <li><a rel="bookmark" href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
-    <li><a rel="bookmark" href="mailto:itvtbadboy@gmail.com" target="_blank" title="itvtbadboy">it vũng tàu badboy</a></li>
-  </ul>
-</p>
 
 <hr>
 
@@ -74,4 +74,3 @@
       <li><a href="https://www.itvtbadboy.com/music/nhac-tre-top-1-thoi.html" target="_blank" title="tuổi trẻ itvtbadboy">nhạc trẻ</a></li>
     </ul>
   </div>
-</div>
