@@ -6,7 +6,7 @@
 - Lập trình: php media wiki, di động html5, hiệu ứng seo json microdata
 - Bảo mật: linux server chống mitm bằng parrot, tường lửa let's encrypt
 
-<p>✯ Thương mại brvt sử dụng mã nguồn mediawiki vận hành trên điện toán đám mây oracle cloud engine (kali linux, debian server, apache2 lamp) được itvtbadboy xây dựng và giám sát bảo mật qua parrot security nhằm thay thế tiềm năng thương mại trực tuyến bách khoa toàn thư.</p>
+<p>Thương mại brvt sử dụng mã nguồn mediawiki vận hành trên điện toán đám mây oracle cloud engine (kali linux, debian server, apache2 lamp) được itvtbadboy xây dựng và giám sát bảo mật qua parrot security nhằm thay thế tiềm năng thương mại trực tuyến bách khoa toàn thư.</p>
 
 <table>
 <tr>
