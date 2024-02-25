@@ -18,7 +18,7 @@
   <ul>
     <li>khương itvtbadboy</li>
     <li><a rel="bookmark" href="https://blog.itvtbadboy.io.vn/" target="_blank" title="itvtbadboy">thời trang satin brvt</a></li>
-    <li>56 Nguyễn hữu huân</li>
+    <li>Nguyễn hữu huân</li>
     <li><a rel="bookmark" href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
     <li><a rel="bookmark" href="mailto:itvtbadboy@gmail.com" target="_blank" title="itvtbadboy">it vũng tàu badboy</a></li>
   </ul>
