@@ -1,16 +1,14 @@
-<h2>itvtbadboy</h2>
+<h2>it vũng tàu badboy</h2>
 
 <div class="hlisting">
-  <div class="item hentry">
-    <div class="author vcard" align="center">
-      <img class="photo" src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="Áo dài satin trắng itvtbadboy đột phá từ khóa thời trang chất liệu lụa satin trên nền trắng, thiết kế cổ điển sáng bóng hay trong suốt tinh khôi với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình thiếu nữ" />
-      <a class="fn url" rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="áo dài satin">
-        <span class="category">áo dài</span> satin itvtbadboy
-      </a>
-    </div>
-    <h3 class="entry-title"><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+satin&title=Special%3ASearch&go=Go" target="_blank" title="áo dài satin">áo dài</a> satin</h3>
-    <p class="entry-content">✯ Áo dài satin thời trang tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
-  </div>
+<div align="center">
+	<img src="https://www.itvtbadboy.com/wiki/images/6/60/Thoi-trang-ao-dai-lua.jpg" align="center" width="100%" height="250px" alt="itvtbadboy" />
+	<a rel="bookmark" href="https://itvtbadboy.company.site/products/thoi-trang-c143721532" target="_blank" title="áo dài satin">
+		<span class="category">áo dài</span> satin itvtbadboy
+	</a>
+</div>
+<h3><a rel="tag" href="https://www.itvtbadboy.com/wiki/index.php?search=ao+dai+satin&title=Special%3ASearch&go=Go" target="_blank" title="itvtbadboy">áo dài</a> satin</h3>
+<p>Áo dài satin thời trang tất cả gam màu đen xanh vàng tím đỏ hồng trắng chất liệu nhung lụa satin hiệu ứng ảnh chuẩn seo chỉ 102 itvtbadboy đột phá thời trang trực tuyến, <span class="entry-summary">áo dài thiết kế cổ điển sang trọng hay quý phái nữ tính với đường thêu ren hoa văn muôn màu vẻ đẹp thân hình phái nữ</span>.</p>
 
   <hr>
 
