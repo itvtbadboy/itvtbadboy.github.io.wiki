@@ -1,67 +1,89 @@
-<img src="https://www.itvtbadboy.com/wiki/images/0/0e/Podcast.jpg" align="right" width="58px" height="58px" alt="It vũng tàu badboy thời trang công nghệ lập trình di động miễn phí dịch vụ bảo mật thương hiệu quảng cáo áo dài quần vớ váy đầm tuổi trẻ" />
-<img src="https://www.itvtbadboy.com/wiki/images/b/bd/Thuong-hieu-itvtbadboy.jpg" align="right" width="58px" height="58px" alt="Thương hiệu it badboy là bước đệm quan trọng itvtbadboy thông qua chiến lược tiếp thị podcast bẻ khóa mọi mảnh ghép bí mật seo google carousel trao tay đối tác, tổng hợp thành tích nhắm thẳng google bing coccoc lấy về lợi ích cho mạng lưới" />
-<img src="https://www.itvtbadboy.com/wiki/images/c/ce/Oracle-brvt-security-header.jpg" align="right" width="58px" height="58px" alt="Bảo mật it badboy là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm phát triển nền tảng điện toán đám mây tiếp thị toàn cầu sử dụng 100% tài nguyên miễn phí (web server apache, bách khoa wiki, tin tức, cửa hàng bootstrap, bảo mật parrot, mạng xã hội)" />
-<img src="https://www.itvtbadboy.com/wiki/images/0/06/Oracle-brvt-ssllab.jpg" align="right" width="58px" height="58px" alt="Bảng vàng it badboy là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc, điểm A+ là chìa khóa vàng giúp itvtbadboy kéo giãn các chính sách tiếp cận hiệu ứng seo cho phép triển khai ma trận cdn backend hiển thị theo nhiều khía cạnh" />
-<img src="https://www.itvtbadboy.com/wiki/images/e/e2/Oracle-brvt-load-balancer.jpg" align="right" width="58px" height="58px" alt="Tên miền it badboy có dung lượng lưu trữ chênh lệch từ 30GB tới 100GB, itvtbadboy chọn lọc ra 2 nền tảng tiêu chuẩn giúp trải nghiệm thực hành và hoàn hảo cho xây dựng kinh doanh từ 4 thương hiệu đứng đầu thế giới (google ce - oracle cloud - amazon aws - microsoft azure)" />
-<img src="https://i.pinimg.com/originals/c5/2f/3e/c52f3ee68a4a7cc9c52bbd7cb30fd558.jpg" align="right" width="58px" height="58px" alt="Giải trí it badboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương, Tokyo Square, Nguyễn Hưng và phim kiếm hiệp kim dung" />
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/it-vung-tau-badboy.jpg" width="100%" height="490px"/>
 
-## it vũng tàu badboy&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/pinterest.svg)](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![it vũng tàu badboy](https://www.itvtbadboy.com/image/youtube.svg)](https://www.youtube.com/@thuongmaibrvt)
-> ✯ It vũng tàu badboy chuyên gia điện toán đám mây cloud engine 869 202 254.<br>
-> ✯ Phát triển tiềm năng di động amp mobile quảng bá thương hiệu toàn cầu.<br>
-> ✯ Tối ưu website bootstrap v4 và media wiki khai thác ma trận cdn backend.<br>
-> ✯ Sử dụng linux parrot security giám sát an ninh mạng web server cục bộ.
+## itvtbadboy&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/pinterest.svg "Pinterest")](https://www.pinterest.com/itvtbadboy/)&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/youtube.svg "Youtube")](https://www.youtube.com/@thuongmaibrvt)
+<p>Itvtbadboy (0869.202.254) chuyên viên an ninh mạng parrot bảo mật công nghệ điện toán đám mây kỹ thuật lập trình tối ưu trang di động amp và bootstrap v4 đột phá hiệu ứng tiềm năng từ khóa thời trang dịch vụ bảo mật thương hiệu.</p>
 
-<hr />
+> Itvtbadboy chuyên viên điện toán đám mây Oracle cloud instance vm.<br/>
+> Phát triển tiềm năng di động amp dev quảng bá thương hiệu toàn cầu.<br/>
+> Tối ưu trang bootstrap v4 và bách khoa wiki mở rộng ma trận từ khóa.<br/>
+> Sử dụng linux parrot security giám sát an ninh mạng web server mitm.
 
-[[https://www.itvtbadboy.com/wiki/images/b/bd/Thuong-hieu-itvtbadboy.jpg|thuong hieu top it]]
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
 
-### thương hiệu it badboy&nbsp;&nbsp;&nbsp;[![thương hiệu it badboy](https://www.itvtbadboy.com/image/google.svg)](https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw)
-> ✯ Thương hiệu it badboy là bước đệm quan trọng itvtbadboy thông qua chiến lược tiếp thị podcast bẻ khóa mọi mảnh ghép bí mật seo google carousel trao tay đối tác, tổng hợp thành tích nhắm thẳng google bing coccoc lấy về lợi ích cho mạng lưới.
-- bảo mật hai lớp
-- cân bằng tải x2
-- tiếp thị podcast
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/news/dam-may-oracle.jpg" width="100%" height="490px"/>
 
-<hr />
+### đám mây oracle&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Oracle Vietnam")](https://www.oracle.com/vn/)
+<p>Đám mây Oracle thương hiệu công nghệ đặt tại Mỹ, itvtbadboy xây dựng quản lý và làm việc trực tuyến tại Việt Nam, đám mây Oracle dùng cho thương mại rất thích hợp hỗ trợ doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
 
-[[https://www.itvtbadboy.com/wiki/images/c/ce/Oracle-brvt-security-header.jpg|baomat mang it]]
+> điều hành Linux CenOS v7.<br/>
+> ổ cứng 100GB 48MB/s x2.<br/>
+> AMD-V 32-core 1996MHz.<br/>
+> <a href="https://wiki.thuongmai.blog/" title="itvtbadboy: it vũng tàu badboy" target="_blank">bách khoa</a> tri thức v1.39.6.<br/>
+> máy chủ apache cân bằng.<br/>
+> <a href="https://wiki.thuongmai.blog/amp/thuong-mai-di-dong.amp.html" title="itvtbadboy: it vũng tàu badboy" target="_blank">di động</a> top news amp dev.
 
-### bảo mật it badboy&nbsp;&nbsp;&nbsp;[![bảo mật it badboy](https://www.itvtbadboy.com/image/google.svg)](https://groups.google.com/g/itvtbadboy)
-> ✯ Bảo mật it badboy là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm phát triển nền tảng điện toán đám mây tiếp thị toàn cầu sử dụng 100% tài nguyên miễn phí (web server apache, bách khoa wiki, tin tức, cửa hàng bootstrap, bảo mật parrot, mạng xã hội).
-- điện toán đám mây
-- web server apache
-- top seo bách khoa
-- top tin tức miễn phí
-- cửa hàng bootstrap
-- bảo mật web parrot
-- top mạng xã hội ảo
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
 
-<hr />
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/news/bootstrap-v4.jpg" width="100%" height="490px"/>
 
-[[https://www.itvtbadboy.com/wiki/images/0/06/Oracle-brvt-ssllab.jpg|bang vang hang it]]
+### di động bootstrap&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Github")](https://github.com/itvtbadboy)
+<p>Di động bootstrap itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
 
-### bảng vàng it badboy&nbsp;&nbsp;&nbsp;[![bảng vàng it badboy](https://www.itvtbadboy.com/image/google.svg)](https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k)
-> ✯ Bảng vàng it badboy là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc, điểm A+ là chìa khóa vàng giúp itvtbadboy kéo giãn các chính sách tiếp cận hiệu ứng seo cho phép triển khai ma trận cdn backend hiển thị theo nhiều khía cạnh.
-- lets encrypt 2048bit
-- giảm tấn công mitm
-- certificate authority
+> chứng chỉ bảo mật Github <a href="https://github.com/itvtbadboy/itvtbadboy.github.io/blob/master/LICENSE" title="itvtbadboy: it vũng tàu badboy" target="_blank">GNU Public</a>.<br/>
+> <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/pnjq3vp25x?form_factor=desktop" title="itvtbadboy: it vũng tàu badboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
+> tiếp thị thương hiệu audio <a href="https://podcasts.google.com/feed/aHR0cHM6Ly93aWtpLnRodW9uZ21haS5ibG9nL3NpdGVtYXAvcG9kY2FzdC54bWw" title="itvtbadboy: it vũng tàu badboy" target="_blank">mp3 podcast</a>.
 
-<hr />
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
 
-[[https://www.itvtbadboy.com/wiki/images/e/e2/Oracle-brvt-load-balancer.jpg|ten mien top it]]
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/news/bao-mat-webserver.jpg" width="100%" height="490px"/>
 
-### tên miền it badboy&nbsp;&nbsp;&nbsp;[![tên miền it badboy](https://www.itvtbadboy.com/image/google.svg)](https://didong.itvtbadboy.com/)
-> ✯ Tên miền it badboy có dung lượng lưu trữ chênh lệch từ 30GB tới 100GB, itvtbadboy chọn lọc ra 2 nền tảng tiêu chuẩn giúp trải nghiệm thực hành và hoàn hảo cho xây dựng kinh doanh từ 4 thương hiệu đứng đầu thế giới (google ce - oracle cloud - amazon aws - microsoft azure).
-- google 30GB linux
-- oracle 100GB linux
+### bảo mật tuyệt đối&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Thảo luận")](https://github.com/itvtbadboy/itvtbadboy.github.io/discussions/1)
+<p>Bảo mật tuyệt đối là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
 
-<hr />
+> X-Frame-Options.<br/>
+> Strict-Transport-Security.<br/>
+> Referrer-Policy.<br/>
+> X-Content-Type-Options.<br/>
+> X-XSS-Protection.<br/>
+> Content-Security-Policy.<br/>
+> Permissions-Policy.
 
-[[https://i.pinimg.com/originals/c5/2f/3e/c52f3ee68a4a7cc9c52bbd7cb30fd558.jpg|alt=nhac chon loc]]
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
 
-### giải trí it badboy&nbsp;&nbsp;&nbsp;[![giải trí it badboy](https://www.itvtbadboy.com/image/google.svg)](https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon)
-> ✯ Giải trí it badboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương, Tokyo Square, Nguyễn Hưng và phim kiếm hiệp kim dung.
-- nhạc trẻ
-- nhạc hoa
-- quốc tế
-- hòa tấu
-- kiếm hiệp
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/news/ten-mien-mat-bao.jpg" width="100%" height="490px"/>
+
+### tên miền khởi nghiệp&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Khởi nghiệp")](https://matbao.com/)
+<p>Tên miền khởi nghiệp có hai tư duy rất quan trọng itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
+
+> GoDaddy.<br/>
+> Mắt bão.
+
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+
+<img alt="itvtbadboy" src="https://wiki.thuongmai.blog/images/news/bang-vang-quang-cao.jpg" width="100%" height="490px"/>
+
+### bảng vàng quảng cáo&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Quảng cáo")](https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5mZWVkYnVybmVyLmNvbS9pdHZ1bmd0YXViYWRib3k)
+<p>Bảng vàng quảng cáo là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
+
+> <a href="https://www.pinterest.com/itvtbadboy/" title="itvtbadboy: it vũng tàu badboy" target="_blank">Pinterest</a> top rss.<br/>
+> Google <a href="https://podcasts.google.com/feed/aHR0cHM6Ly93aWtpLnRodW9uZ21haS5ibG9nL3NpdGVtYXAvcG9kY2FzdC54bWw" title="itvtbadboy: it vũng tàu badboy" target="_blank">podcast</a>.<br/>
+> Google <a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw?hl=vi-VN&gl=VN&ceid=VN:vi" title="itvtbadboy: it vũng tàu badboy" target="_blank">publisher</a>.<br/>
+> <a href="https://youtu.be/suRI7-LfoKA?si=lbWhkRT17iXUUjma" title="itvtbadboy: it vũng tàu badboy" target="_blank">Youtube</a> podcast.<br/>
+> <a href="https://sg.linkedin.com/showcase/thuongmai/" title="itvtbadboy: it vũng tàu badboy" target="_blank">LinkedIn</a> articles.<br/>
+> <a href="https://www.threads.net/@khuongitvtbadboy8383" title="itvtbadboy: it vũng tàu badboy" target="_blank">Instagram</a> social.<br/>
+> <a href="https://www.slideshare.net/MrBadBoy" title="itvtbadboy: it vũng tàu badboy" target="_blank">SlideShare</a> library.<br/>
+> <a href="https://www.facebook.com/profile.php?id=100089607512698" title="itvtbadboy: it vũng tàu badboy" target="_blank">Facebook</a> market.
+
+<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+
+<img alt="itvtbadboy" src="https://i.pinimg.com/originals/c5/2f/3e/c52f3ee68a4a7cc9c52bbd7cb30fd558.jpg" width="100%" height="490px"/>
+
+### giải trí nhạc phim&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Giải trí")](https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon)
+<p>Giải trí nhạc phim itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
+
+> nhạc trẻ.<br/>
+> nhạc hoa.<br/>
+> quốc tế.<br/>
+> hòa tấu.<br/>
+> kiếm hiệp.<br/>
+> đọc truyện.
