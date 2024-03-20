@@ -32,5 +32,5 @@
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/wikibadboy.jpg" align="center" width="100%" height="250px" alt="itvtbadboy" />
-<h3><a href="#" target="_blank" title="thương mại">bảo mật</a></h3>
-<p>Bảo mật đám mây google oracle cloud chia sẻ bài viết lĩnh vực công nghệ thông tin liên quan máy chủ apache cenos chứng chỉ tên miền cân bằng tải.</p>
+<h3>diễn đàn</h3>
+<p><a href="https://github.com/itvtbadboy/itvtbadboy.github.io/discussions/1" target="_blank" title="thương mại">Diễn đàn</a> hỏi đáp thắc mắc xoay quanh đám mây google oracle cloud chia sẻ bài viết lĩnh vực công nghệ thông tin liên quan máy chủ apache cenos chứng chỉ tên miền cân bằng tải.</p>
