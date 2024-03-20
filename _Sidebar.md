@@ -20,14 +20,14 @@
 <hr>
 
 <img src="https://i.pinimg.com/564x/d2/b8/19/d2b819a0ae605f62807c7dc5526ffd34.jpg" align="center" width="100%" height="300px" alt="itvtbadboy" />
-<h3><a href="https://blog.itvtbadboy.io.vn/" target="_blank" title="thương mại">thời trang</a></h3>
-<p>Thời trang áo dài áo bà ba áo khoác quần tây quần jean quần short vớ da váy ngắn đầm ngủ đầm dạ hội tiệc tùng đồ lót đồ ngủ legging bodysuit.</p>
+<h3>thời trang</h3>
+<p><a href="https://blog.itvtbadboy.io.vn/search/label/thoi%20trang" target="_blank" title="thương mại">Thời trang</a> độc quyền blogger tiếp thị áo dài áo bà ba áo khoác quần tây quần jean quần short vớ da váy ngắn đầm ngủ đầm dạ hội tiệc tùng đồ lót đồ ngủ legging bodysuit.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/didong/didong-dau-goi-buoi-sudung.jpg" align="center" width="100%" height="300px" alt="itvtbadboy" />
-<h3><a href="#" target="_blank" title="thương mại">dịch vụ</a></h3>
-<p>Dịch vụ diệt mối siêu thị điện máy du lịch bất động sản quán chay bán lẻ thực phẩm mỹ phẩm làm đẹp linh kiện phụ kiện di động máy tính xách tay toàn quốc.</p>
+<h3>dịch vụ</h3>
+<p><a href="https://blog.itvtbadboy.io.vn/search/label/doi%20tac" target="_blank" title="thương mại">Dịch vụ</a> quảng cáo không lợi nhuận dành cho đối tác diệt mối siêu thị điện máy du lịch bất động sản quán chay bán lẻ thực phẩm mỹ phẩm làm đẹp linh kiện phụ kiện di động máy tính xách tay toàn quốc.</p>
 
 <hr>
 
