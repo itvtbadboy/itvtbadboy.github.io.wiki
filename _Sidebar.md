@@ -6,14 +6,14 @@
 	<a rel="tag" href="https://www.google.com/search?q=itvtbadboy" target="_blank" title="itvtbadboy">Itvtbadboy</a> quản lý bảo mật mạng thương mại mediawiki, là lập trình viên thiết kế giao diện cửa hàng sử dụng bootstrap v4 và tối ưu từ khóa thương hiệu thời trang dịch vụ siêu thị bán lẻ.
 	<ul>
 		<li><a href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
-		<li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="itvtbadboy">thương mại pinterest</a></li>
-		<li><a href="https://www.youtube.com/playlist?list=PL508lSlTVoJJSlNFmcrRYAeLH9ZWIcjCD" target="_blank" title="itvtbadboy">thương mại youtube</a></li>
-		<li><a href="https://sg.linkedin.com/showcase/thuongmai/" target="_blank" title="itvtbadboy">thương mại linkedin</a></li>
-		<li><a href="https://www.facebook.com/profile.php?id=100089607512698" target="_blank" title="itvtbadboy">thương mại facebook</a></li>
-		<li><a href="https://podcasts.google.com/feed/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2todW9uZy1pdHZ0YmFkYm95LTgzODMuYXBwc3BvdC5jb20vcG9kY2FzdC9ibG9nZ2VyL3Rob2ktdHJhbmcueG1s" target="_blank" title="itvtbadboy">thương mại podcast</a></li>
-		<li><a href="https://www.instagram.com/khuongitvtbadboy8383" target="_blank" title="itvtbadboy">thương mại instagram</a></li>
-		<li><a href="https://music.amazon.com/podcasts/60717db6-99e6-485c-a62d-45489c242a7b/thuong-mai-ltd" target="_blank" title="itvtbadboy">thương mại amazon</a></li>
-		<li><a href="https://news.google.com/publications/CAAqBwgKMLO6rAwwwLq4BA?hl=vi-VN&gl=VN&ceid=VN:vi" target="_blank" title="itvtbadboy">thương mại top news</a></li>
+		<li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="itvtbadboy">itvtbadboy pinterest</a></li>
+		<li><a href="https://www.youtube.com/playlist?list=PL508lSlTVoJJSlNFmcrRYAeLH9ZWIcjCD" target="_blank" title="itvtbadboy">itvtbadboy youtube</a></li>
+		<li><a href="https://sg.linkedin.com/showcase/thuongmai/" target="_blank" title="itvtbadboy">itvtbadboy linkedin</a></li>
+		<li><a href="https://www.facebook.com/profile.php?id=100089607512698" target="_blank" title="itvtbadboy">itvtbadboy facebook</a></li>
+		<li><a href="https://podcasts.google.com/feed/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2todW9uZy1pdHZ0YmFkYm95LTgzODMuYXBwc3BvdC5jb20vcG9kY2FzdC9ibG9nZ2VyL3Rob2ktdHJhbmcueG1s" target="_blank" title="itvtbadboy">itvtbadboy podcast</a></li>
+		<li><a href="https://www.instagram.com/khuongitvtbadboy8383" target="_blank" title="itvtbadboy">itvtbadboy instagram</a></li>
+		<li><a href="https://music.amazon.com/podcasts/60717db6-99e6-485c-a62d-45489c242a7b/thuong-mai-ltd" target="_blank" title="itvtbadboy">itvtbadboy amazon</a></li>
+		<li><a href="https://news.google.com/publications/CAAqBwgKMLO6rAwwwLq4BA?hl=vi-VN&gl=VN&ceid=VN:vi" target="_blank" title="itvtbadboy">itvtbadboy top news</a></li>
 	</ul>
 </p>
 
