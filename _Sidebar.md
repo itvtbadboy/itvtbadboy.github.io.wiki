@@ -3,7 +3,7 @@
 <img src="https://wiki.thuongmai.blog/images/a/a8/Wikibadboy-acb.png" align="center" width="100%" height="250px" alt="itvtbadboy" />
 <h3>itvtbadboy</h3>
 <p>
-	<a rel="tag" href="https://www.google.com/search?q=itvtbadboy" target="_blank" title="itvtbadboy">It vũng tàu badboy</a> quản lý bảo mật mạng thương mại mediawiki, là lập trình viên thiết kế giao diện cửa hàng sử dụng bootstrap v4 và tối ưu từ khóa thương hiệu thời trang dịch vụ siêu thị bán lẻ.
+	<a rel="tag" href="https://www.google.com/search?q=itvtbadboy" target="_blank" title="itvtbadboy">Itvtbadboy</a> quản lý bảo mật mạng thương mại mediawiki, là lập trình viên thiết kế giao diện cửa hàng sử dụng bootstrap v4 và tối ưu từ khóa thương hiệu thời trang dịch vụ siêu thị bán lẻ.
 	<ul>
 		<li><a href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
 		<li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="itvtbadboy">thương mại pinterest</a></li>
