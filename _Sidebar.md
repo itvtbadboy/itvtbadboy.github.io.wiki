@@ -3,13 +3,11 @@
 <img src="https://wiki.thuongmai.blog/images/a/a8/Wikibadboy-acb.png" align="center" width="100%" height="250px" alt="itvtbadboy" />
 <h3><a rel="tag" href="https://www.google.com/maps/d/embed?mid=1rfsk8yS_48loWG2bHMvQ11fipwxhq6xK&ehbc=2E312F" target="_blank" title="itvtbadboy">thương mại</a></h3>
 <p>
-	Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.
+	Thương mại bách khoa toàn thư mediawiki nhanh nhẹ đảm bảo chiến lược quảng cáo chi phí 1111đ lâu dài.
 	<ul>
-		<li>khương itvtbadboy</li>
-		<li><a rel="bookmark" href="https://blog.itvtbadboy.io.vn/" target="_blank" title="itvtbadboy">top thời trang satin</a></li>
-		<li>Nguyễn hữu huân</li>
-		<li><a rel="bookmark" href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
-		<li><a rel="bookmark" href="mailto:itvtbadboy@gmail.com" target="_blank" title="itvtbadboy">it vũng tàu badboy</a></li>
+		<li><a href="https://zalo.me/0869202254" target="_blank" title="itvtbadboy">(+84) 869-202-254</a></li>
+		<li><a href="https://www.pinterest.com/itvtbadboy/" target="_blank" title="itvtbadboy">thương mại pinterest</a></li>
+		<li><a href="https://www.youtube.com/playlist?list=PL508lSlTVoJJSlNFmcrRYAeLH9ZWIcjCD" target="_blank" title="itvtbadboy">thương mại youtube</a></li>
 	</ul>
 </p>
 
