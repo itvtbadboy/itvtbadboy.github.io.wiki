@@ -20,13 +20,13 @@
 
 <img src="https://wiki.thuongmai.blog/images/8/8a/Do-ngu-satin-trang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Đồ ngủ</h3>
-<p>Đồ ngủ từ xa xưa được coi là vấn đề động phòng riêng tư tế nhị chỉ được phép mặc trong nhà vì vậy khá ít tư liệu ghi chép một cách chi tiết về đồ ngủ tuy nhiên thật may mắn là lịch sử vẫn để lại nhiều mảnh ghép giúp thương mại BRVT.</p>
+<p>Đồ ngủ từ xa xưa được coi là vấn đề động phòng riêng tư tế nhị chỉ được phép mặc trong nhà vì vậy khá ít tư liệu ghi chép một cách chi tiết về đồ ngủ tuy nhiên thật may mắn là lịch sử vẫn để lại nhiều mảnh ghép.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/9/92/Vay-ngan-satin-vang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Váy ngắn</h3>
-<p>Váy ngắn là chiếc váy có đường viền cao trên đầu gối thường dài đến giữa đùi không quá 10 cm dưới mông khác váy ngắn siêu nhỏ bằng hay ngay dưới đáy quần hoặc đồ lót, váy ngắn là một trong những loại trang phục có tuổi đời lâu nhất trong lịch sử.</p>
+<p>Váy ngắn là chiếc váy có đường viền cao trên đầu gối thường dài đến giữa đùi không quá 10 cm dưới mông khác váy ngắn siêu nhỏ bằng hay ngay dưới đáy quần hoặc đồ lót, váy ngắn là một trong những loại trang phục có tuổi đời lâu.</p>
 
 <hr>
 
@@ -38,7 +38,7 @@
 
 <img src="https://wiki.thuongmai.blog/images/d/d1/Vo-da-luoi-trang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Vớ da</h3>
-<p>Vớ da là loại phụ kiện thời trang làm tôn lên vẻ đẹp của người phụ nữ khi mang vào chân kết hợp với váy ngắn đầm ngủ hay quần short, vớ da có nguồn gốc từ vớ hay bít tất để giữ ấm chống lạnh chân tránh phải tiếp xúc trực tiếp với sàn nhà vào mùa lạnh.</p>
+<p>Vớ da là loại phụ kiện thời trang làm tôn lên vẻ đẹp của người phụ nữ khi mang vào chân kết hợp với váy ngắn đầm ngủ hay quần short, vớ da giữ ấm chống lạnh chân tránh phải tiếp xúc trực tiếp với sàn nhà vào mùa lạnh.</p>
 
 <hr>
 
