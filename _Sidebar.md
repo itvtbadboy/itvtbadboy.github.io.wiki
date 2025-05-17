@@ -48,5 +48,5 @@
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/d/d8/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3><a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw?hl=vi-VN&gl=VN&ceid=VN:vi" target="_blank" title="Bách khoa">tin tức</a> thương mại</h3>
+<img src="https://wiki.thuongmai.blog/images/5/5b/Khai-phong-ky-an.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
+<h3>Kiếm hiệp</h3>
