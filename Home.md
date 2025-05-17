@@ -1,4 +1,4 @@
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="256px"/>
+<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/82/Itvtbadboy.jpg" width="100%" height="256px"/>
 
 ## Khương Itvtbadboy
 <p>Khương Itvtbadboy tiếp thị thời trang áo dài vớ da váy ngắn đầm ngủ đồ lót đồ ngủ legging bodysuit... tiềm năng vượt trội. Địa chỉ 56 Nguyễn Hữu Huân, làm việc 08:00 - 15:30 và 08:00 - 17:00.</p>
@@ -8,7 +8,7 @@
 > Tối ưu trang bootstrap v4 và bách khoa wiki mở rộng ma trận từ khóa.<br/>
 > Sử dụng linux parrot security giám sát an ninh mạng web server mitm.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div><hr>
+<hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/e/ee/Dam-may-oracle.jpg" width="100%" height="256px"/>
 
@@ -22,7 +22,7 @@
 > máy chủ apache cân bằng.<br/>
 > <a href="https://wiki.thuongmai.blog/amp/thuong-mai-di-dong.amp.html" title="itvtbadboy" target="_blank">di động</a> top news amp dev.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/a/ab/Bootstrap-v4.jpg" width="100%" height="256px"/>
 
@@ -33,7 +33,7 @@
 > <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/pnjq3vp25x?form_factor=desktop" title="itvtbadboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
 > tiếp thị thương hiệu audio <a href="https://podcasts.google.com/feed/aHR0cHM6Ly93aWtpLnRodW9uZ21haS5ibG9nL3NpdGVtYXAvcG9kY2FzdC54bWw" title="itvtbadboy" target="_blank">mp3 podcast</a>.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/c/c9/Bao-mat-github.jpg" width="100%" height="256px"/>
 
@@ -48,7 +48,7 @@
 > Content-Security-Policy.<br/>
 > Permissions-Policy.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/6/6c/Ten-mien-mat-bao.jpg" width="100%" height="256px"/>
 
@@ -58,7 +58,7 @@
 > GoDaddy.<br/>
 > Mắt bão.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/f/fc/Bang-vang-quang-cao.jpg" width="100%" height="256px"/>
 
@@ -74,9 +74,9 @@
 > <a href="https://www.slideshare.net/MrBadBoy" title="itvtbadboy" target="_blank">SlideShare</a> library.<br/>
 > <a href="https://www.facebook.com/groups/744087330470028" title="itvtbadboy" target="_blank">Facebook</a> market.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<hr>
 
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/d/db/Giai-tri-nhac-phim.jpg" width="100%" height="256px"/>
+<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="256px"/>
 
 ### giải trí nhạc phim&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Giải trí")](https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon)
 <p>Giải trí nhạc phim itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
