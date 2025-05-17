@@ -1,8 +1,9 @@
 <h2>Bách khoa</h2>
+<p>Bách khoa thương mại tiếp thị thời trang áo dài áo bà ba áo khoác quần tây quần jean quần short vớ da váy ngắn đầm ngủ đầm dạ hội tiệc tùng đồ lót đồ ngủ legging bodysuit.</p>
 
 <img src="https://wiki.thuongmai.blog/images/d/d8/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Mắt kính</h3>
-<p>Mắt kính là loại phụ kiện gồm các thấu kính thủy tinh đặt trong khung làm bằng nhựa cứng để đeo trước mắt, mắt kính có một mối nối qua mũi với hai thanh tựa vào hai tai được dùng chữa các tật khúc xạ của mắt như cận thị loạn thị viễn thị hoặc đeo hoàn toàn cho mục đích thời trang thẩm mỹ.</p>
+<p>Mắt kính là loại phụ kiện gồm các thấu kính thủy tinh đặt trong khung làm bằng nhựa cứng để đeo trước mắt, mắt kính có một mối nối qua mũi với hai thanh tựa vào hai tai được dùng chữa các tật khúc xạ của mắt như cận thị loạn thị viễn thị.</p>
 
 <hr>
 
