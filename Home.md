@@ -12,7 +12,7 @@
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/e/ee/Dam-may-oracle.jpg" width="100%" height="410px"/>
 
-### công nghệ đám mây
+### Công nghệ đám mây
 <p><a href="https://www.oracle.com/vn/" title="Khương Itvtbadboy" target="_blank">Công nghệ đám mây</a> Oracle thương hiệu công nghệ đặt tại Mỹ, itvtbadboy xây dựng quản lý và làm việc trực tuyến tại Việt Nam, đám mây Oracle dùng cho thương mại rất thích hợp hỗ trợ doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
 
 > điều hành Linux CenOS v7.<br/>
@@ -20,18 +20,18 @@
 > AMD-V 32-core 1996MHz.<br/>
 > <a href="https://wiki.thuongmai.blog/" title="Khương Itvtbadboy" target="_blank">bách khoa</a> tri thức v1.39.6.<br/>
 > máy chủ apache cân bằng.<br/>
-> <a href="https://wiki.thuongmai.blog/amp/thuong-mai-di-dong.amp.html" title="Khương Itvtbadboy" target="_blank">di động</a> top news amp dev.
+> <a href="https://www.itvtbadboy.io.vn/" title="Khương Itvtbadboy" target="_blank">di động</a> top news amp dev.
 
 <hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/a/ab/Bootstrap-v4.jpg" width="100%" height="410px"/>
 
-### lập trình di động&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Github")](https://github.com/itvtbadboy)
-<p>Lập trình di động bootstrap itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
+### Lập trình di động
+<p><a href="https://amp.dev/documentation/components/" title="Khương Itvtbadboy" target="_blank">Lập trình di động</a> bootstrap itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
 
 > chứng chỉ bảo mật Github <a href="https://github.com/itvtbadboy/itvtbadboy.github.io/blob/master/LICENSE" title="Khương Itvtbadboy" target="_blank">GNU Public</a>.<br/>
-> <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/pnjq3vp25x?form_factor=desktop" title="Khương Itvtbadboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
-> tiếp thị thương hiệu audio <a href="https://podcasts.google.com/feed/aHR0cHM6Ly93aWtpLnRodW9uZ21haS5ibG9nL3NpdGVtYXAvcG9kY2FzdC54bWw" title="Khương Itvtbadboy" target="_blank">mp3 podcast</a>.
+> <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/kih74w5j3t?form_factor=mobile" title="Khương Itvtbadboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
+> tiếp thị thương hiệu audio <a href="https://www.youtube.com/@thuongmaibrvt/podcasts" title="Khương Itvtbadboy" target="_blank">mp3 podcast</a>.
 
 <hr>
 
