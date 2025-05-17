@@ -13,32 +13,38 @@
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/b/ba/Do-lot-satin-xanh.jpg" align="center" width="100%" height="300px" alt="bach khoa" />
-<h3>thương mại <a href="https://www.youtube.com/playlist?list=PL508lSlTVoJIFkLgHyQTfq6uYzjSCb9wx" target="_blank" title="Bách khoa">youtube</a></h3>
+<h3>Đồ lót</h3>
+<p>Đồ lót là một loại trang phục nội y bao gồm áo lót quần lót và đôi khi có cả đồ ngủ dạng mảnh nhỏ, đồ lót thường có độ thoáng mỏng nhẹ dễ chịu với chất liệu lụa satin ren sợi tổng hợp phù hợp cho mục đích mặc bó sát vào cơ thể.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/8/8a/Do-ngu-satin-trang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>thương mại <a href="https://www.facebook.com/profile.php?id=100089607512698" target="_blank" title="Bách khoa">facebook</a></h3>
+<h3>Đồ ngủ</h3>
+<p>Đồ ngủ từ xa xưa được coi là vấn đề động phòng riêng tư tế nhị chỉ được phép mặc trong nhà vì vậy khá ít tư liệu ghi chép một cách chi tiết về đồ ngủ tuy nhiên thật may mắn là lịch sử vẫn để lại nhiều mảnh ghép giúp thương mại BRVT.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/9/92/Vay-ngan-satin-vang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>thương mại <a href="https://sg.linkedin.com/showcase/thuongmai" target="_blank" title="Bách khoa">linkedin</a></h3>
+<h3>Váy ngắn</h3>
+<p>Váy ngắn là chiếc váy có đường viền cao trên đầu gối thường dài đến giữa đùi không quá 10 cm dưới mông khác váy ngắn siêu nhỏ bằng hay ngay dưới đáy quần hoặc đồ lót, váy ngắn là một trong những loại trang phục có tuổi đời lâu nhất trong lịch sử.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/6/6e/Bodysuit-satin-xam.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>thương mại <a href="https://www.slideshare.net/MrBadBoy" target="_blank" title="Bách khoa">slideshare</a></h3>
+<h3>Bodysuit</h3>
+<p>Bodysuit là trang phục chất liệu cotton ren nylon thiết kế liền mảnh bó sát che thân có thể gồm tay áo dây đeo vai cổ áo với phần mở ở đáy quần, bodysuit dạng thể thao năng động thường được mặc như đồ lót nền kết hợp với quần hay váy.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/d/d1/Vo-da-luoi-trang.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>thương mại <a href="https://www.instagram.com/khuongitvtbadboy8383" target="_blank" title="Bách khoa">instagram</a></h3>
+<h3>Vớ da</h3>
+<p>Vớ da là loại phụ kiện thời trang làm tôn lên vẻ đẹp của người phụ nữ khi mang vào chân kết hợp với váy ngắn đầm ngủ hay quần short, vớ da có nguồn gốc từ vớ hay bít tất để giữ ấm chống lạnh chân tránh phải tiếp xúc trực tiếp với sàn nhà vào mùa lạnh.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/1/1b/Legging-satin-xam.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>thương mại <a href="https://soundcloud.com/khuongitvtbadboy" target="_blank" title="Bách khoa">soundcloud</a></h3>
+<h3>Quần bó</h3>
+<p>Legging là loại quần áo bó sát co giãn được làm bằng da vải len quấn quanh chân xuống đến mắt cá chân, legging thường dùng cho phụ nữ chẳng hạn như vớ da dài hoặc quần bó có thể kết hợp với áo khoác.</p>
 
 <hr>
 
