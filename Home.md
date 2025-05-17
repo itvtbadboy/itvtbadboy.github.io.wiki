@@ -13,7 +13,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/e/ee/Dam-may-oracle.jpg" width="100%" height="410px"/>
 
 ### Công nghệ đám mây
-<p><a href="https://www.oracle.com/vn/" title="Khương Itvtbadboy" target="_blank">Công nghệ đám mây</a> Oracle thương hiệu công nghệ đặt tại Mỹ, itvtbadboy xây dựng quản lý và làm việc trực tuyến tại Việt Nam, đám mây Oracle dùng cho thương mại rất thích hợp hỗ trợ doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
+<p><a href="https://www.oracle.com/vn/" title="Khương Itvtbadboy" target="_blank">Công nghệ đám mây</a> Oracle thương hiệu công nghệ đặt tại Mỹ, Khương Itvtbadboy xây dựng quản lý và làm việc trực tuyến tại Việt Nam, đám mây Oracle dùng cho thương mại rất thích hợp hỗ trợ doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
 
 > điều hành Linux CenOS v7.<br/>
 > ổ cứng 100GB 48MB/s x2.<br/>
@@ -27,7 +27,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/a/ab/Bootstrap-v4.jpg" width="100%" height="410px"/>
 
 ### Lập trình di động
-<p><a href="https://amp.dev/documentation/components/" title="Khương Itvtbadboy" target="_blank">Lập trình di động</a> bootstrap itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
+<p><a href="https://amp.dev/documentation/components/" title="Khương Itvtbadboy" target="_blank">Lập trình di động</a> bootstrap Khương Itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
 
 > chứng chỉ bảo mật Github <a href="https://github.com/itvtbadboy/itvtbadboy.github.io/blob/master/LICENSE" title="Khương Itvtbadboy" target="_blank">GNU Public</a>.<br/>
 > <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/kih74w5j3t?form_factor=mobile" title="Khương Itvtbadboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
@@ -38,7 +38,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/c/c9/Bao-mat-github.jpg" width="100%" height="410px"/>
 
 ### Bảo mật thương hiệu
-<p><a href="https://www.immuniweb.com/websec/" title="Khương Itvtbadboy" target="_blank">Bảo mật thương hiệu</a> tuyệt đối là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
+<p><a href="https://www.immuniweb.com/websec/" title="Khương Itvtbadboy" target="_blank">Bảo mật thương hiệu</a> tuyệt đối là tư duy thương mại sạch được Khương Itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
 
 > X-Frame-Options.<br/>
 > Strict-Transport-Security.<br/>
@@ -53,7 +53,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/6/6c/Ten-mien-mat-bao.jpg" width="100%" height="410px"/>
 
 ### Tên miền khởi nghiệp
-<p><a href="https://matbao.com/" title="Khương Itvtbadboy" target="_blank">Tên miền khởi nghiệp</a> có hai tư duy rất quan trọng itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
+<p><a href="https://matbao.com/" title="Khương Itvtbadboy" target="_blank">Tên miền khởi nghiệp</a> có hai tư duy rất quan trọng Khương Itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
 
 > GoDaddy.<br/>
 > Mắt bão.
@@ -63,7 +63,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/f/fc/Bang-vang-quang-cao.jpg" width="100%" height="410px"/>
 
 ### Bảng vàng quảng cáo
-<p><a href="https://www.youtube.com/@thuongmaibrvt" title="Khương Itvtbadboy" target="_blank">Bảng vàng quảng cáo</a> là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
+<p><a href="https://www.youtube.com/@thuongmaibrvt" title="Khương Itvtbadboy" target="_blank">Bảng vàng quảng cáo</a> là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc Khương Itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
 
 > Pinterest top rss.<br/>
 > Google podcast.<br/>
@@ -79,7 +79,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="410px"/>
 
 ### Giải trí nhạc phim
-<p><a href="https://www.itvtbadboy.io.vn/giaitri/" title="Khương Itvtbadboy" target="_blank">Giải trí nhạc phim</a> itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
+<p><a href="https://www.itvtbadboy.io.vn/giaitri/" title="Khương Itvtbadboy" target="_blank">Giải trí nhạc phim</a> Khương Itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
 
 > nhạc trẻ.<br/>
 > nhạc hoa.<br/>
