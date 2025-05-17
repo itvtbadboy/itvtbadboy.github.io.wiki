@@ -45,7 +45,7 @@
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/1/1b/Legging-satin-xam.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
+<img src="https://wiki.thuongmai.blog/images/f/ff/Thoi-trang-legging.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Quần bó</h3>
 <p>Legging là loại quần áo bó sát co giãn được làm bằng da vải len quấn quanh chân xuống đến mắt cá chân, legging thường dùng cho phụ nữ chẳng hạn như vớ da dài hoặc quần bó có thể kết hợp với áo khoác.</p>
 
