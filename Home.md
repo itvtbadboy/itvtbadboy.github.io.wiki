@@ -78,8 +78,8 @@
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="410px"/>
 
-### giải trí nhạc phim&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Giải trí")](https://soundcloud.com/khuongitvtbadboy/sets/nhac-hoa-tuyen-chon)
-<p>Giải trí nhạc phim itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
+### Giải trí nhạc phim
+<p><a href="https://www.itvtbadboy.io.vn/giaitri/" title="Khương Itvtbadboy" target="_blank">Giải trí nhạc phim</a> itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
 
 > nhạc trẻ.<br/>
 > nhạc hoa.<br/>
