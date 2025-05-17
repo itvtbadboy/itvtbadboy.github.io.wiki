@@ -1,7 +1,7 @@
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="256px"/>
 
 ## Khương Itvtbadboy
-<p>Itvtbadboy (0869.202.254) chuyên viên an ninh mạng parrot bảo mật công nghệ điện toán đám mây kỹ thuật lập trình tối ưu trang di động amp và bootstrap v4 đột phá hiệu ứng tiềm năng từ khóa thời trang dịch vụ bảo mật thương hiệu.</p>
+<p>Khương Itvtbadboy tiếp thị thời trang áo dài vớ da váy ngắn đầm ngủ đồ lót đồ ngủ legging bodysuit... tiềm năng vượt trội. Địa chỉ 56 Nguyễn Hữu Huân, làm việc 08:00 - 15:30 và 08:00 - 17:00.</p>
 
 > Itvtbadboy chuyên viên điện toán đám mây Oracle cloud instance vm.<br/>
 > Phát triển tiềm năng di động amp dev quảng bá thương hiệu toàn cầu.<br/>
