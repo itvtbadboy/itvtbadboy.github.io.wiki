@@ -37,8 +37,8 @@
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/c/c9/Bao-mat-github.jpg" width="100%" height="410px"/>
 
-### bảo mật thương hiệu&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Thảo luận")](https://github.com/itvtbadboy/itvtbadboy.github.io/discussions/1)
-<p>Bảo mật thương hiệu tuyệt đối là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
+### Bảo mật thương hiệu
+<p><a href="https://www.immuniweb.com/websec/" title="Khương Itvtbadboy" target="_blank">Bảo mật thương hiệu</a> tuyệt đối là tư duy thương mại sạch được itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
 
 > X-Frame-Options.<br/>
 > Strict-Transport-Security.<br/>
@@ -52,8 +52,8 @@
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/6/6c/Ten-mien-mat-bao.jpg" width="100%" height="410px"/>
 
-### tên miền khởi nghiệp&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Khởi nghiệp")](https://matbao.com/)
-<p>Tên miền khởi nghiệp có hai tư duy rất quan trọng itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
+### Tên miền khởi nghiệp
+<p><a href="https://matbao.com/" title="Khương Itvtbadboy" target="_blank">Tên miền khởi nghiệp</a> có hai tư duy rất quan trọng itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
 
 > GoDaddy.<br/>
 > Mắt bão.
@@ -62,17 +62,17 @@
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/f/fc/Bang-vang-quang-cao.jpg" width="100%" height="410px"/>
 
-### bảng vàng quảng cáo&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://www.itvtbadboy.io.vn/image/awesome.svg "Quảng cáo")](https://music.amazon.com/podcasts/6c25f7c0-aa43-4362-b83c-4b976b56df65/wiki-thuongmai-blog)
-<p>Bảng vàng quảng cáo là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
+### Bảng vàng quảng cáo
+<p><a href="https://www.youtube.com/@thuongmaibrvt" title="Khương Itvtbadboy" target="_blank">Bảng vàng quảng cáo</a> là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
 
-> <a href="https://www.pinterest.com/itvtbadboy/" title="Khương Itvtbadboy" target="_blank">Pinterest</a> top rss.<br/>
-> Google <a href="https://music.amazon.com/podcasts/6c25f7c0-aa43-4362-b83c-4b976b56df65/wiki-thuongmai-blog" title="Khương Itvtbadboy" target="_blank">podcast</a>.<br/>
-> Google <a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw?hl=vi-VN&gl=VN&ceid=VN:vi" title="Khương Itvtbadboy" target="_blank">publisher</a>.<br/>
-> <a href="https://youtu.be/suRI7-LfoKA?si=lbWhkRT17iXUUjma" title="Khương Itvtbadboy" target="_blank">Youtube</a> podcast.<br/>
-> <a href="https://www.linkedin.com/company/khuongitvtbadboy" title="Khương Itvtbadboy" target="_blank">LinkedIn</a> articles.<br/>
-> <a href="https://www.threads.net/@khuongitvtbadboy8383" title="Khương Itvtbadboy" target="_blank">Instagram</a> social.<br/>
-> <a href="https://www.slideshare.net/MrBadBoy" title="Khương Itvtbadboy" target="_blank">SlideShare</a> library.<br/>
-> <a href="https://www.facebook.com/groups/744087330470028" title="Khương Itvtbadboy" target="_blank">Facebook</a> market.
+> Pinterest top rss.<br/>
+> Google podcast.<br/>
+> Google publisher.<br/>
+> Youtube podcast.<br/>
+> LinkedIn articles.<br/>
+> Instagram social.<br/>
+> SlideShare library.<br/>
+> Facebook market.
 
 <hr>
 
