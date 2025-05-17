@@ -1,13 +1,14 @@
 <h2>Bách khoa</h2>
 
 <img src="https://wiki.thuongmai.blog/images/d/d8/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3><a href="https://wiki.thuongmai.blog/" target="_blank" title="Bách khoa">Thương mại</a></h3>
-<p>Thương mại do Khương Itvtbadboy xây dựng và quản lý trên công nghệ điện toán đám mây oracle đặt tại Mỹ và làm việc trực tuyến tại Việt Nam, thương mại rất thích hợp cho doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
+<h3>Thương mại</h3>
+<p>Thương mại do Khương Itvtbadboy xây dựng và quản lý trên công nghệ điện toán đám mây oracle đặt tại Mỹ và làm việc trực tuyến tại Việt Nam, thương mại rất thích hợp cho doanh nghiệp quảng bá thương hiệu ra thế giới.</p>
 
 <hr>
 
 <img src="https://wiki.thuongmai.blog/images/6/66/Ao-dai-satin-trang.jpg" align="center" width="100%" height="300px" alt="bach khoa" />
-<h3>thương mại <a href="https://www.pinterest.com/itvtbadboy/thuongmai/" target="_blank" title="Bách khoa">pinterest</a></h3>
+<h3>Áo dài</h3>
+<p>Áo dài là một trang phục được cách tân theo hướng tây hóa từ áo ngũ thân lập lĩnh với dáng áo bó hai tà thẳng trước sau và hai bên, thiết kế áo dài mang theo hoa văn truyền thống dân tộc hoặc chỉ dựa vào màu sắc.</p>
 
 <hr>
 
