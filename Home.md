@@ -8,7 +8,7 @@
 > Tối ưu trang bootstrap v4 và bách khoa wiki mở rộng ma trận từ khóa.<br/>
 > Sử dụng linux parrot security giám sát an ninh mạng web server mitm.
 
-<div style="padding-top: 30px; padding-bottom: 30px;"></div>
+<div style="padding-top: 30px; padding-bottom: 30px;"></div><hr>
 
 <img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/e/ee/Dam-may-oracle.jpg" width="100%" height="256px"/>
 
