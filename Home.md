@@ -1,4 +1,4 @@
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/82/Itvtbadboy.jpg" width="100%" height="256px"/>
+<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/82/Itvtbadboy.jpg" width="100%" height="300px"/>
 
 ## Khương Itvtbadboy
 <p>Khương Itvtbadboy tiếp thị thời trang áo dài vớ da váy ngắn đầm ngủ đồ lót đồ ngủ legging bodysuit... tiềm năng vượt trội. Địa chỉ 56 Nguyễn Hữu Huân, làm việc 08:00 - 15:30 và 08:00 - 17:00.</p>
