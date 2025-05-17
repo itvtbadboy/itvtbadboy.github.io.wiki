@@ -1,8 +1,8 @@
 <h2>Bách khoa</h2>
 
 <img src="https://wiki.thuongmai.blog/images/d/d8/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
-<h3>Thương mại</h3>
-<p>Thương mại do Khương Itvtbadboy xây dựng và quản lý trên công nghệ điện toán đám mây oracle đặt tại Mỹ và làm việc trực tuyến tại Việt Nam, thương mại rất thích hợp cho doanh nghiệp quảng bá thương hiệu ra thế giới.</p>
+<h3>Mắt kính</h3>
+<p>Mắt kính là loại phụ kiện gồm các thấu kính thủy tinh đặt trong khung làm bằng nhựa cứng để đeo trước mắt, mắt kính có một mối nối qua mũi với hai thanh tựa vào hai tai được dùng chữa các tật khúc xạ của mắt như cận thị loạn thị viễn thị hoặc đeo hoàn toàn cho mục đích thời trang thẩm mỹ.</p>
 
 <hr>
 
