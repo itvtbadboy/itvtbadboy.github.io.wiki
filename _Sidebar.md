@@ -50,4 +50,4 @@
 
 <img src="https://wiki.thuongmai.blog/images/2/2f/My-pham.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Mỹ phẩm</h3>
-<p>Mỹ phẩm là sản phẩm được dùng để trang điểm hay thay đổi diện mạo mùi hương cơ thể phụ nữ phổ biến gồm son môi mascara phấn mắt kem nền phấn má hồng phấn phủ sữa rửa mặt sữa dưỡng thể dầu gội sản phẩm tạo kiểu tóc nước hoa thường là hỗn hợp các chất hóa học một số xuất phát từ thiên nhiên một số được tổng hợp.</p>
+<p>Mỹ phẩm là sản phẩm được dùng để trang điểm hay thay đổi diện mạo mùi hương cơ thể phụ nữ phổ biến gồm son môi mascara phấn mắt kem nền phấn má hồng phấn phủ sữa rửa mặt sữa dưỡng thể dầu gội sản phẩm tạo kiểu tóc.</p>
