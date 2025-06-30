@@ -1,4 +1,4 @@
-## Kinh Sách
+## Kinh Sách Trực Tuyến
 <table style="font-family: Roboto; width: 100%;">
 <tr>
 	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/cha-giang-tran.jpg" width="100%" height="auto"/></td>
@@ -17,7 +17,7 @@
 
 <hr>
 
-## Giải Pháp
+## Giải Pháp Chép Kinh
 <table style="font-family: Roboto; width: 100%;">
 <tr>
 	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/cach-chep-kinh-bang-google-site.jpg" width="100%" height="auto"/></td>
