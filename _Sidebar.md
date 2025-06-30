@@ -9,6 +9,10 @@
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/42-thu-nhan-an-phap.html" target="_blank" title="Kinh Sách Trực Tuyến">42 thủ nhãn</a></li>
 </ul>
 <p>Kênh <a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="Kinh Sách Trực Tuyến">youtube</a> lưu trữ đầy đủ kinh sách, đồng đạo truy cập sẽ nghe được tất cả các bài Pháp hoặc đọc tại <form><a href="https://site.itvtbadboy.io.vn/" target="_blank" title="Kinh Sách Trực Tuyến">trang kinh</a></form> google site.</p>
+<form method="get" class="mt-3" action="https://www.google.com/search" target="_blank">
+<input type="search" name="q" placeholder="tìm kiếm" style="width: 100%; font-size: 15px; text-align: center;" />
+<input name="as_sitesearch" type="hidden" value="itvtbadboy.io.vn" />
+</form>
 
 <hr>
 
