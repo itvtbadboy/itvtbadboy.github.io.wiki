@@ -30,8 +30,8 @@
 <img src="https://thuvien.itvtbadboy.io.vn/image/1280/youtube-studio.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
-	<li>Lưu trữ kinh</li>
-	<li>Tạo trang kinh</li>
-	<li>Trao đổi kinh</li>
+	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-youtube-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Youtube lưu kinh</a></li>
+	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-o-cung-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Ổ cứng lưu kinh</a></li>
+	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-chep-kinh-bang-google-site" target="_blank" title="Kinh Sách Trực Tuyến">Kinh google site</a></li>
 </ul>
 <p>Chia sẽ tài nguyên chép và lưu trữ kinh sách mục đích hỗ trợ tương lai truyền bá đến cộng đồng.</p>
