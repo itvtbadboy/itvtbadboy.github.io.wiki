@@ -2,6 +2,10 @@
 
 <ul>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu</a></li>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao-phan-2.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu P2</a></li>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao-phan-3.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu P3</a></li>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/chu-dai-bi.html" target="_blank" title="Kinh Sách Trực Tuyến">Chú đại bi</a></li>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/bat-nha-tam-kinh.html" target="_blank" title="Kinh Sách Trực Tuyến">Bát nhã kinh</a></li>
 </ul>
 
 <hr>
