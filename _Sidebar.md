@@ -17,11 +17,11 @@
 <img src="https://thuvien.itvtbadboy.io.vn/image/cafe.png" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
-	<li>Lập trình viên</li>
-	<li>Thiết kế trang</li>
-	<li>Bảo mật mạng</li>
+	<li><a href="https://site.itvtbadboy.io.vn/nhom-chep-kinh#h.j7o1qzonpqni" target="_blank" title="Kinh Sách Trực Tuyến">Lập trình viên</a></li>
+	<li><a href="https://site.itvtbadboy.io.vn/nhom-chep-kinh#h.6uvjj1oead0e" target="_blank" title="Kinh Sách Trực Tuyến">Thiết kế trang</a></li>
+	<li><a href="https://site.itvtbadboy.io.vn/nhom-chep-kinh#h.202hjm18lysl" target="_blank" title="Kinh Sách Trực Tuyến">Bảo mật mạng</a></li>
 </ul>
-<p>Nhóm chép kinh có những giải pháp truyền bá kinh sách đến bạn đọc tốt như mạng thương mại toàn cầu.</p>
+<p>Lập trình viên là nhóm thành viên chủ chốt vừa chép kinh xuất bản nhiều định dạng, thiết kế trang là nhóm thành viên chuyên tìm kiếm giao diện, bảo mật mạng là nhóm thành viên thành thạo hệ điều hành Parrot Sec và Kali Linux biết cách thăm dò lỗi trên trang kinh.</p>
 
 <hr>
 
@@ -34,4 +34,4 @@
 	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-o-cung-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Ổ cứng lưu kinh</a></li>
 	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-chep-kinh-bang-google-site" target="_blank" title="Kinh Sách Trực Tuyến">Kinh google site</a></li>
 </ul>
-<p>Chia sẽ tài nguyên chép và lưu trữ kinh sách mục đích hỗ trợ tương lai truyền bá đến cộng đồng.</p>
+<p>Lưu trữ kinh định dạng âm thanh với tài nguyên đám mây Google Cloud Bucket, tạo trang kinh là việc không dễ với đồng đạo chẳng rành lập trình nhưng sao phải bận tâm khi Google hỗ trợ Blogger thoải mái viết kinh, trao đổi kinh dễ hiểu là dùng tài nguyên nhắn tin miễn phí có khả năng gửi và đăng kinh sách thông qua hộp thư hoặc số điện thoại.</p>
