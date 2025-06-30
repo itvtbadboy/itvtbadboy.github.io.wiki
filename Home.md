@@ -29,6 +29,6 @@
 
 > Chép vì cộng đồng.<br>
 > Công đức vô lượng.<br>
-> Đừng bán lấy tiền.
+> Không bán lấy tiền.
 
 <p>Chép kinh sách hành Đạo bố thí cho cộng đồng công đức vô lượng nhưng chớ có hiểu lầm đem kinh sách mà bán lấy tiền dù giá bao nhiêu, sinh thời đức Phật thuyết Pháp độ thế không một lần rao bán, cùng tham gia kênh hỏi đáp nếu gặp khó khăn.</p>
