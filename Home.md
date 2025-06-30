@@ -27,7 +27,7 @@
 
 <p><a href="https://www.itvtbadboy.io.vn/#chepkinhhanhdao" title="Kinh Sách Trực Tuyến" target="_blank">Giải Pháp</a> chép và truyền bá kinh sách như hệ thống thương mại trực tuyến.</p>
 
-> Chép in cộng đồng.<br>
+> Chép vì cộng đồng.<br>
 > Công đức vô lượng.<br>
 > Đừng bán lấy tiền.
 
