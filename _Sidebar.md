@@ -1,6 +1,8 @@
 <h2>Tủ Kinh Sách</h2>
-<iframe height="560" src="https://www.itvtbadboy.io.vn/maps/map-thuong-mai.html" width="100%"></iframe>
-<p>Bách khoa thương mại tiếp thị thời trang áo dài áo bà ba áo khoác quần tây quần jean quần short vớ da váy ngắn đầm ngủ đầm dạ hội tiệc tùng đồ lót đồ ngủ legging bodysuit.</p>
+
+<ul>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu</a></li>
+</ul>
 
 <hr>
 
