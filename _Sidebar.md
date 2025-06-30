@@ -34,4 +34,4 @@
 	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-o-cung-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Ổ cứng lưu kinh</a></li>
 	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-chep-kinh-bang-google-site" target="_blank" title="Kinh Sách Trực Tuyến">Kinh google site</a></li>
 </ul>
-<p>Lưu trữ kinh định dạng âm thanh với tài nguyên đám mây Google Cloud Bucket, tạo trang kinh là việc không dễ với đồng đạo chẳng rành lập trình nhưng sao phải bận tâm khi Google hỗ trợ Blogger thoải mái viết kinh, trao đổi kinh dễ hiểu là dùng tài nguyên nhắn tin miễn phí có khả năng gửi và đăng kinh sách thông qua hộp thư hoặc số điện thoại.</p>
+<p>Chia sẽ tài nguyên chép và lưu trữ kinh sách mục đích hỗ trợ tương lai truyền bá đến cộng đồng.</p>
