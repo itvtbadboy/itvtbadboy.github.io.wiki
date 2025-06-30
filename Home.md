@@ -1,89 +1,35 @@
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/82/Itvtbadboy.jpg" width="100%" height="410px"/>
+## Kinh Sách
+<table style="font-family: Roboto; width: 100%;">
+<tr>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/cha-giang-tran.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/dia-tang-bo-tat.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/quan-am-bo-tat.jpg" width="100%" height="auto"/></td>
+</tr>
+</table>
 
-## Khương Itvtbadboy
-<p>Khương Itvtbadboy tiếp thị thời trang áo dài vớ da váy ngắn đầm ngủ đồ lót đồ ngủ legging bodysuit... tiềm năng vượt trội. Địa chỉ 56 Nguyễn Hữu Huân, làm việc 08:00 - 15:30 và 08:00 - 17:00.</p>
+<p><a href="https://www.itvtbadboy.io.vn/#dockinhnghephap" title="Kinh Sách Trực Tuyến" target="_blank">Đọc kinh</a> nghe pháp tiếp thu trí tuệ giữ vững lòng tin sống cuộc đời Chánh Đạo.</p>
 
-> Itvtbadboy chuyên viên điện toán đám mây Oracle cloud instance vm.<br/>
-> Phát triển tiềm năng di động amp dev quảng bá thương hiệu toàn cầu.<br/>
-> Tối ưu trang bootstrap v4 và bách khoa wiki mở rộng ma trận từ khóa.<br/>
-> Sử dụng linux parrot security giám sát an ninh mạng web server mitm.
+> <a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao.html" title="Kinh Sách Trực Tuyến" target="_blank">Cha giáng trần dạy tu</a>.
+> <a href="https://www.itvtbadboy.io.vn/doc-kinh/bat-nha-tam-kinh.html" title="Kinh Sách Trực Tuyến" target="_blank">Bát nhã tâm kinh</a>.
+> <a href="https://www.itvtbadboy.io.vn/doc-kinh/42-thu-nhan-an-phap.html" title="Kinh Sách Trực Tuyến" target="_blank">42 thủ nhãn ấn Pháp</a>.
 
-<hr>
+<p>Kinh sách trực tuyến giúp cộng đồng đọc kinh nghe pháp tiếp thu trí tuệ giữ vững lòng tin sống đời Chánh Đạo. Khương Itvtbadboy không chỉ truyền bá mà còn hướng dẫn đồng đạo tự mình chép kinh tích lũy âm đức cho mình và người thân gia đình.</p>
 
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/e/ee/Dam-may-oracle.jpg" width="100%" height="410px"/>
+<hr style="padding-top: 30px; padding-bottom: 30px;"></hr>
 
-### Công nghệ đám mây
-<p><a href="https://www.oracle.com/vn/" title="Khương Itvtbadboy" target="_blank">Công nghệ đám mây</a> Oracle thương hiệu công nghệ đặt tại Mỹ, Khương Itvtbadboy xây dựng quản lý và làm việc trực tuyến tại Việt Nam, đám mây Oracle dùng cho thương mại rất thích hợp hỗ trợ doanh nghiệp quảng bá thương hiệu Vietnam ra thế giới.</p>
+## Giải Pháp
+<table style="font-family: Roboto; width: 100%;">
+<tr>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/cach-chep-kinh-bang-google-site.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/mat-kinh.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/ung-dung-lap-trinh-firebase.jpg" width="100%" height="auto"/></td>
+</tr>
+</table>
 
-> điều hành Linux CenOS v7.<br/>
-> ổ cứng 100GB 48MB/s x2.<br/>
-> AMD-V 32-core 1996MHz.<br/>
-> <a href="https://wiki.thuongmai.blog/" title="Khương Itvtbadboy" target="_blank">bách khoa</a> tri thức v1.39.6.<br/>
-> máy chủ apache cân bằng.<br/>
-> <a href="https://www.itvtbadboy.io.vn/" title="Khương Itvtbadboy" target="_blank">di động</a> top news amp dev.
+<p><a href="https://www.itvtbadboy.io.vn/#chepkinhhanhdao" title="Kinh Sách Trực Tuyến" target="_blank">Giải Pháp</a> chép và truyền bá kinh sách như hệ thống thương mại trực tuyến.</p>
 
-<hr>
+> <a href="https://www.itvtbadboy.io.vn/chep-kinh/cach-chep-kinh-bang-google-site.html" title="Kinh Sách Trực Tuyến" target="_blank">Chép kinh google</a>.
+> <a href="https://www.itvtbadboy.io.vn/chep-kinh/cach-dung-youtube-luu-kinh.html" title="Kinh Sách Trực Tuyến" target="_blank">Youtube lưu kinh</a>.
+> <a href="https://www.itvtbadboy.io.vn/chep-kinh/cach-dung-o-cung-luu-kinh.html" title="Kinh Sách Trực Tuyến" target="_blank">Ổ cứng lưu kinh</a>.
 
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/a/ab/Bootstrap-v4.jpg" width="100%" height="410px"/>
-
-### Lập trình di động
-<p><a href="https://amp.dev/documentation/components/" title="Khương Itvtbadboy" target="_blank">Lập trình di động</a> bootstrap Khương Itvtbadboy dùng Github làm tâm điểm đột phá giới hạn hiệu ứng Google Bing Coccoc, quảng cáo bách khoa tri thức wiki 1111đ mỗi ngày đảo ngược vòng lặp ma trận từ khóa, tiếp thị miễn phí Pinterest Youtube podcast tin tức LinkedIn Blogger Instagram Twitter Facebook... giảm tình trạng vượt mặt rớt hạng, đây là bước đệm quan trọng trước khi thực hiện định dạng cấu trúc dữ liệu data highlighter lấy về lợi ích cho mạng lưới đối tác doanh nghiệp.</p>
-
-> chứng chỉ bảo mật Github <a href="https://github.com/itvtbadboy/itvtbadboy.github.io/blob/master/LICENSE" title="Khương Itvtbadboy" target="_blank">GNU Public</a>.<br/>
-> <a href="https://pagespeed.web.dev/analysis/https-www-itvtbadboy-io-vn/kih74w5j3t?form_factor=mobile" title="Khương Itvtbadboy" target="_blank">cân bằng</a> Oracle và Github siêu nhanh.<br/>
-> tiếp thị thương hiệu audio <a href="https://www.youtube.com/@thuongmaibrvt/podcasts" title="Khương Itvtbadboy" target="_blank">mp3 podcast</a>.
-
-<hr>
-
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/c/c9/Bao-mat-github.jpg" width="100%" height="410px"/>
-
-### Bảo mật thương hiệu
-<p><a href="https://www.immuniweb.com/websec/" title="Khương Itvtbadboy" target="_blank">Bảo mật thương hiệu</a> tuyệt đối là tư duy thương mại sạch được Khương Itvtbadboy đặt làm trọng tâm bảo vệ cửa hàng trực tuyến dưới thủ đoạn cạnh tranh phá hoại nội dung uy tín thương hiệu sử dụng 100% tài nguyên miễn phí đủ sức chống tấn công MITM.</p>
-
-> X-Frame-Options.<br/>
-> Strict-Transport-Security.<br/>
-> Referrer-Policy.<br/>
-> X-Content-Type-Options.<br/>
-> X-XSS-Protection.<br/>
-> Content-Security-Policy.<br/>
-> Permissions-Policy.
-
-<hr>
-
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/6/6c/Ten-mien-mat-bao.jpg" width="100%" height="410px"/>
-
-### Tên miền khởi nghiệp
-<p><a href="https://matbao.com/" title="Khương Itvtbadboy" target="_blank">Tên miền khởi nghiệp</a> có hai tư duy rất quan trọng Khương Itvtbadboy mong doanh nghiệp hiểu rõ trước khi đặt mua, chi phí tên miền khởi nghiệp rất rẻ nhưng nếu đảo ngược sẽ mất đi tiềm năng do ảnh hưởng của khu vực (DNS Zone), doanh nghiệp đem sản phẩm Việt ra thế giới thì chọn mua tên miền từ các nhà cung cấp danh tiếng nhất trên thế giới còn ngược lại các nhà đầu tư nước ngoài vào Vietnam thì chọn thương hiệu Việt.</p>
-
-> GoDaddy.<br/>
-> Mắt bão.
-
-<hr>
-
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/f/fc/Bang-vang-quang-cao.jpg" width="100%" height="410px"/>
-
-### Bảng vàng quảng cáo
-<p><a href="https://www.youtube.com/@thuongmaibrvt" title="Khương Itvtbadboy" target="_blank">Bảng vàng quảng cáo</a> là vị trí thực tế trên bảng xếp hạng seo ranking google bing coccoc Khương Itvtbadboy nói rõ chỉ có bách khoa tri thức mediawiki mới có khả năng khai thác quảng cáo Google với chi phí 1111đ mỗi ngày, tất cả tư duy đều từ doanh nghiệp lựa chọn như Google Business Youtube Facebook.</p>
-
-> Pinterest top rss.<br/>
-> Google podcast.<br/>
-> Google publisher.<br/>
-> Youtube podcast.<br/>
-> LinkedIn articles.<br/>
-> Instagram social.<br/>
-> SlideShare library.<br/>
-> Facebook market.
-
-<hr>
-
-<img alt="khuong itvtbadboy" src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" width="100%" height="410px"/>
-
-### Giải trí nhạc phim
-<p><a href="https://www.itvtbadboy.io.vn/giai-tri/" title="Khương Itvtbadboy" target="_blank">Giải trí nhạc phim</a> Khương Itvtbadboy chia sẻ nhạc hoa nhạc quốc tế nhạc trẻ nhạc hòa tấu sáo trúc top 1 thời tứ đại thiên vương Tokyo Square Nguyễn Hưng, phim kiếm hiệp Kim Dung và đọc truyện đêm khuya.</p>
-
-> nhạc trẻ.<br/>
-> nhạc hoa.<br/>
-> quốc tế.<br/>
-> hòa tấu.<br/>
-> kiếm hiệp.<br/>
-> đọc truyện.
+<p>Chép kinh sách hành Đạo bố thí cho cộng đồng công đức vô lượng nhưng chớ có hiểu lầm đem kinh sách mà bán lấy tiền dù giá bao nhiêu, sinh thời đức Phật thuyết Pháp độ thế không một lần rao bán, cùng tham gia kênh hỏi đáp nếu gặp khó khăn.</p>
