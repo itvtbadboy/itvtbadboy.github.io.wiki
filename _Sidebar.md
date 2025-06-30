@@ -6,6 +6,7 @@
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu</a></li>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/chu-dai-bi.html" target="_blank" title="Kinh Sách Trực Tuyến">Chú đại bi</a></li>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/bat-nha-tam-kinh.html" target="_blank" title="Kinh Sách Trực Tuyến">Bát nhã kinh</a></li>
+	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/42-thu-nhan-an-phap.html" target="_blank" title="Kinh Sách Trực Tuyến">42 Thủ nhãn</a></li>
 </ul>
 
 <hr>
