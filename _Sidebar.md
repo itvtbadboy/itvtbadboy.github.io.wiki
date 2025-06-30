@@ -1,4 +1,4 @@
-## Tủ Kinh Sách
+## Trang Kinh Sách
 
 <img src="https://thuvien.itvtbadboy.io.vn/image/kinh/cover.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
