@@ -1,7 +1,7 @@
 ## Tủ Kinh Sách
 
 <img src="https://thuvien.itvtbadboy.io.vn/image/kinh/cover.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
-<br></br>
+<br>
 <ul>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/cha-giang-tran-day-tu-dao.html" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu</a></li>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/chu-dai-bi.html" target="_blank" title="Kinh Sách Trực Tuyến">Chú đại bi</a></li>
