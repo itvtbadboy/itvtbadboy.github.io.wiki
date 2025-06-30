@@ -17,8 +17,21 @@
 <img src="https://thuvien.itvtbadboy.io.vn/image/cafe.png" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
-	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-youtube-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Youtube lưu kinh</a></li>
-	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-chep-kinh-bang-google-site" target="_blank" title="Kinh Sách Trực Tuyến">Kinh google site</a></li>
-	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-o-cung-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Ổ cứng lưu kinh</a></li>
+	<li>Lập trình viên</li>
+	<li>Thiết kế trang</li>
+	<li>Bảo mật mạng</li>
 </ul>
-<p>Mắt kính là loại phụ kiện gồm các thấu kính thủy tinh đặt trong khung làm bằng nhựa cứng để đeo trước mắt, mắt kính có một mối nối qua mũi với hai thanh tựa vào hai tai được dùng chữa các tật khúc xạ của mắt như cận thị loạn thị viễn thị.</p>
+<p>Nhóm chép kinh có những giải pháp truyền bá kinh sách đến bạn đọc tốt như mạng thương mại toàn cầu.</p>
+
+<hr>
+
+## Tài Nguyên Free
+
+<img src="https://thuvien.itvtbadboy.io.vn/image/1280/youtube-studio.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
+<br><br>
+<ul>
+	<li>Lưu trữ kinh</li>
+	<li>Tạo trang kinh</li>
+	<li>Trao đổi kinh</li>
+</ul>
+<p>Chia sẽ tài nguyên chép và lưu trữ kinh sách mục đích hỗ trợ tương lai truyền bá đến cộng đồng.</p>
