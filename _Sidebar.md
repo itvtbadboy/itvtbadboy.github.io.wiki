@@ -8,7 +8,7 @@
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/bat-nha-tam-kinh.html" target="_blank" title="Kinh Sách Trực Tuyến">Bát nhã kinh</a></li>
 	<li><a href="https://www.itvtbadboy.io.vn/doc-kinh/42-thu-nhan-an-phap.html" target="_blank" title="Kinh Sách Trực Tuyến">42 thủ nhãn</a></li>
 </ul>
-<p>Kênh <a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="Kinh Sách Trực Tuyến">youtube</a> lưu trữ đầy đủ kinh sách, đồng đạo truy cập sẽ nghe được tất cả các bài Pháp hoặc đọc tại <a href="https://site.itvtbadboy.io.vn/_/search?query=*&scope=site&showCloudSearchTab=false" target="_blank" title="Kinh Sách Trực Tuyến">trang kinh</a> google site.</p>
+<p>Kênh <a href="https://www.youtube.com/@thuongmaibrvt" target="_blank" title="Kinh Sách Trực Tuyến">youtube</a> lưu trữ đầy đủ kinh sách, đồng đạo truy cập sẽ nghe được tất cả các bài Pháp hoặc đọc tại <a href="https://site.itvtbadboy.io.vn/search?query=*&scope=site&showCloudSearchTab=false" target="_blank" title="Kinh Sách Trực Tuyến">trang kinh</a> google site.</p>
 
 <hr>
 
