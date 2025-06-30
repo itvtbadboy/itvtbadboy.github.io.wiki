@@ -10,7 +10,7 @@
 
 <hr>
 
-<img src="https://thuvien.itvtbadboy.io.vn/image/512/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
+<img src="https://thuvien.itvtbadboy.io.vn/image/512/mat-kinh.jpg" align="center" width="100%" height="250px" alt="bach khoa" />
 <h3>Mắt kính</h3>
 <p>Mắt kính là loại phụ kiện gồm các thấu kính thủy tinh đặt trong khung làm bằng nhựa cứng để đeo trước mắt, mắt kính có một mối nối qua mũi với hai thanh tựa vào hai tai được dùng chữa các tật khúc xạ của mắt như cận thị loạn thị viễn thị.</p>
 
