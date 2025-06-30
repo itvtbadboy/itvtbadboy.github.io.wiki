@@ -9,10 +9,8 @@
 
 <p><a href="https://www.itvtbadboy.io.vn/#dockinhnghephap" title="Kinh Sách Trực Tuyến" target="_blank">Đọc kinh</a> nghe pháp tiếp thu trí tuệ giữ vững lòng tin sống cuộc đời Chánh Đạo.</p>
 
-> Đọc kinh.<br>
-> Nghe Pháp.<br>
-> Lòng tin.<br>
-> Chánh Đạo.
+> Đọc kinh nghe Pháp.<br>
+> Lòng tin chánh Đạo.
 
 <p>Kinh sách trực tuyến giúp cộng đồng đọc kinh nghe pháp tiếp thu trí tuệ giữ vững lòng tin sống đời Chánh Đạo. Khương Itvtbadboy không chỉ truyền bá mà còn hướng dẫn đồng đạo tự mình chép kinh tích lũy âm đức cho mình và người thân gia đình.</p>
 
