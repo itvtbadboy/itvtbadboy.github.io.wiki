@@ -1,9 +1,9 @@
 ## Kinh Sách Trực Tuyến
 <table style="font-family: Roboto; width: 100%;">
 <tr>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/cha-giang-tran.jpg" width="100%" height="auto"/></td>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/dia-tang-bo-tat.jpg" width="100%" height="auto"/></td>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/kinh/quan-am-bo-tat.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/kinh/cha-giang-tran.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/kinh/dia-tang-bo-tat.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/kinh/quan-am-bo-tat.jpg" width="100%" height="auto"/></td>
 </tr>
 </table>
 
@@ -19,9 +19,9 @@
 ## Giải Pháp Chép Kinh
 <table style="font-family: Roboto; width: 100%;">
 <tr>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/cach-chep-kinh-bang-google-site.jpg" width="100%" height="auto"/></td>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/mat-kinh.jpg" width="100%" height="auto"/></td>
-	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://thuvien.itvtbadboy.io.vn/image/512/ung-dung-lap-trinh-firebase.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/512/cach-chep-kinh-bang-google-site.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/512/mat-kinh.jpg" width="100%" height="auto"/></td>
+	<td style="width: 33%;"><img alt="kinh sach truc tuyen" src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/512/ung-dung-lap-trinh-firebase.jpg" width="100%" height="auto"/></td>
 </tr>
 </table>
 
