@@ -1,6 +1,6 @@
 ## Trang Kinh Sách
 
-<img src="https://thuvien.itvtbadboy.io.vn/image/kinh/cover.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
+<img src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/kinh/cover.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
 	<li><a href="https://site.itvtbadboy.io.vn/home/cha-giang-tran-day-tu" target="_blank" title="Kinh Sách Trực Tuyến">Cha dạy tu</a></li>
@@ -14,7 +14,7 @@
 
 ## Nhóm Chép Kinh
 
-<img src="https://thuvien.itvtbadboy.io.vn/image/cafe.png" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
+<img src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/cafe.png" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
 	<li><a href="https://site.itvtbadboy.io.vn/nhom-chep-kinh#h.j7o1qzonpqni" target="_blank" title="Kinh Sách Trực Tuyến">Lập trình viên</a></li>
@@ -27,7 +27,7 @@
 
 ## Tài Nguyên Free
 
-<img src="https://thuvien.itvtbadboy.io.vn/image/1280/youtube-studio.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
+<img src="https://storage.googleapis.com/khuong-itvtbadboy-8383.appspot.com/oracle/1280/youtube-studio.jpg" align="center" width="100%" height="auto" alt="kinh sach truc tuyen" />
 <br><br>
 <ul>
 	<li><a href="https://site.itvtbadboy.io.vn/giai-phap-chep-kinh/cach-dung-youtube-luu-kinh" target="_blank" title="Kinh Sách Trực Tuyến">Youtube lưu kinh</a></li>
